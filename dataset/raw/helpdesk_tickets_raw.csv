@@ -1,0 +1,1011 @@
+ticket_id,created_at,first_response_at,resolved_at,final_resolved_at,closed_at,priority,category,status,assigned_team,assigned_agent,reopened_count,description
+TKT0001,2026-09-06 07:53:23,2026-09-06 11:06:23,2026-09-06 21:53:23,2026-09-06 21:53:23,2026-09-07 00:51:23,High,Printer,Closed,Service Desk,Agent_02,0,Printer issue reported by employee
+TKT0002,2026-08-18 07:47:20,2026-08-18 10:26:20,2026-08-18 11:47:20,2026-08-18 11:47:20,2026-08-18 14:15:20,Medium,Network,Closed,Network Operations,Agent_12,0,Network issue reported by employee
+TKT0003,2026-09-10 09:21:43,2026-09-10 12:53:43,2026-09-10 10:21:43,2026-09-10 10:21:43,2026-09-10 11:06:43,Medium,,Closed,Application Support,Agent_06,0,Email issue reported by employee
+TKT0004,2026-04-18 21:56:55,2026-04-18 22:25:55,2026-04-20 19:56:55,2026-04-20 19:56:55,2026-04-20 21:29:55,High,Security,Closed,Service Desk,Agent_05,0,Security issue reported by employee
+TKT0005,2026-01-17 20:59:14,2026-01-17 21:24:14,2026-01-20 19:59:14,2026-01-21 05:59:14,2026-01-21 08:44:14,Medium,Access Management,Closed,Service Desk,Agent_15,1,Access Management issue reported by employee
+TKT0006,2026-05-21 10:40:57,2026-05-21 14:02:57,2026-05-23 00:40:57,2026-05-23 00:40:57,2026-05-23 01:05:57,Medium,Printer,Closed,Network Operations,Agent_14,0,Printer issue reported by employee
+TKT0007,2026-02-09 05:24:05,2026-02-09 07:03:05,2026-02-11 03:24:05,2026-02-11 03:24:05,,Medium,Email,Resolved,Network Operations,Agent_11,0,Email issue reported by employee
+TKT0008,2026-04-14 16:24:49,2026-04-14 17:12:49,2026-04-17 13:24:49,2026-04-17 13:24:49,,Medium,Printer,Resolved,Network Operations,Agent_03,0,Printer issue reported by employee
+TKT0009,2026-06-29 12:34:38,2026-06-29 14:02:38,2026-06-29 20:34:38,2026-06-29 20:34:38,,Medium,Printer,Resolved,Network Operations,Agent_14,0,Printer issue reported by employee
+TKT0010,2026-01-13 11:11:45,2026-01-13 13:41:45,2026-01-15 04:11:45,2026-01-15 04:11:45,2026-01-15 05:10:45,Low,Email,Closed,Application Support,Agent_07,0,Email issue reported by employee
+TKT0011,2026-09-07 15:48:49,2026-09-07 18:10:49,2026-09-09 01:48:49,2026-09-09 01:48:49,2026-09-09 04:22:49,Medium,Software,Closed,Application Support,Agent_15,0,Software issue reported by employee
+TKT0012,2026-08-15 14:55:15,2026-08-15 17:06:15,,,,Medium,Hardware,Pending,IT Support,Agent_13,0,Hardware issue reported by employee
+TKT0013,2026-01-19 07:09:23,2026-01-19 09:02:23,2026-01-22 12:09:23,2026-01-22 12:09:23,,Low,Hardware,Resolved,IT Support,Agent_07,0,Hardware issue reported by employee
+TKT0014,2026-05-29 04:56:58,2026-05-29 08:41:58,2026-05-29 06:56:58,2026-05-31 02:56:58,,Medium,Email,Resolved,IT Support,Agent_11,2,Email issue reported by employee
+TKT0015,2026-07-28 12:55:34,2026-07-28 14:51:34,2026-07-29 09:55:34,2026-07-29 09:55:34,,Low,Security,Resolved,Application Support,Agent_01,0,Security issue reported by employee
+TKT0016,2026-10-08 10:23:08,2026-10-08 12:37:08,,,,Low,Software,Pending,IT Support,Agent_14,0,Software issue reported by employee
+TKT0017,2026-08-31 20:13:12,2026-08-31 21:53:12,2026-09-01 17:13:12,2026-09-01 17:13:12,2026-09-01 19:36:12,High,Printer,Closed,Service Desk,Agent_15,0,Printer issue reported by employee
+TKT0018,2026-01-01 05:19:49,2026-01-01 09:08:49,2026-01-02 21:19:49,2026-01-03 05:19:49,2026-01-03 05:38:49,Medium,Email,Closed,Network Operations,Agent_15,1,Email issue reported by employee
+TKT0019,2026-08-09 08:08:59,2026-08-09 11:27:59,,,,Low,Network,Open,Service Desk,Agent_13,0,Network issue reported by employee
+TKT0020,2026-02-18 20:10:22,2026-02-18 22:30:22,,,,High,Email,Pending,Service Desk,Agent_07,0,Email issue reported by employee
+TKT0021,2026-03-24 06:06:08,2026-03-24 07:30:08,,,,Low,Security,Open,Application Support,Agent_11,0,Security issue reported by employee
+TKT0022,2026-09-10 09:18:09,2026-09-10 09:39:09,2026-09-12 05:18:09,2026-09-12 05:18:09,2026-09-12 05:28:09,Medium,Access Management,Closed,Service Desk,Agent_09,0,Access Management issue reported by employee
+TKT0023,2026-03-31 08:49:29,2026-03-31 09:52:29,2026-03-31 17:49:29,2026-03-31 17:49:29,2026-03-31 18:02:29,Medium,Network,Closed,Infrastructure,Agent_02,0,Network issue reported by employee
+TKT0024,2026-07-19 16:16:56,2026-07-19 19:26:56,2026-07-22 18:16:56,2026-07-22 18:16:56,2026-07-22 20:48:56,High,Printer,Closed,Application Support,Agent_04,0,Printer issue reported by employee
+TKT0025,2026-07-03 16:25:38,2026-07-03 18:00:38,2026-07-05 23:25:38,2026-07-05 23:25:38,2026-07-06 01:15:38,Low,Hardware,Closed,Application Support,Agent_14,0,Hardware issue reported by employee
+TKT0026,2026-10-11 03:28:46,2026-10-11 05:16:46,,,,Critical,Printer,Pending,Infrastructure,Agent_13,0,Printer issue reported by employee
+TKT0027,2026-02-12 10:27:40,2026-02-12 11:18:40,2026-02-13 22:27:40,2026-02-13 22:27:40,,High,Hardware,Resolved,Application Support,Agent_04,0,Hardware issue reported by employee
+TKT0028,2026-01-30 06:38:17,2026-01-30 09:29:17,,,,Medium,Security,In Progress,Service Desk,Agent_14,0,Security issue reported by employee
+TKT0029,2026-01-06 17:33:11,2026-01-06 19:42:11,,,,Low,Security,In Progress,Application Support,Agent_04,0,Security issue reported by employee
+TKT0030,2026-06-05 17:57:59,2026-06-05 19:09:59,2026-06-08 04:57:59,2026-06-09 00:57:59,2026-06-09 02:50:59,Low,Hardware,Closed,Service Desk,Agent_11,2,Hardware issue reported by employee
+TKT0031,2026-10-07 00:03:01,2026-10-07 02:36:01,2026-10-09 22:03:01,2026-10-10 02:03:01,2026-10-10 03:28:01,Medium,Hardware,Closed,IT Support,Agent_01,2,Hardware issue reported by employee
+TKT0032,2026-08-15 20:55:47,2026-08-15 23:10:47,2026-08-16 07:55:47,2026-08-16 07:55:47,,Medium,Security,Resolved,Network Operations,Agent_02,0,Security issue reported by employee
+TKT0033,2026-08-20 02:07:45,2026-08-20 05:59:45,2026-08-23 03:07:45,2026-08-23 03:07:45,2026-08-23 04:15:45,Critical,Security,Closed,Service Desk,Agent_10,0,Security issue reported by employee
+TKT0034,2026-01-16 10:25:08,2026-01-16 11:50:08,2026-01-17 20:25:08,2026-01-17 20:25:08,,Medium,Email,Resolved,Network Operations,Agent_11,0,Email issue reported by employee
+TKT0035,2026-10-06 03:23:29,2026-10-06 04:44:29,2026-10-08 14:23:29,2026-10-08 14:23:29,2026-10-08 15:48:29,Medium,Software,Closed,IT Support,Agent_01,0,Software issue reported by employee
+TKT0036,2026-06-27 23:31:50,2026-06-28 00:30:50,,,,Medium,Access Management,Pending,Service Desk,Agent_05,0,Access Management issue reported by employee
+TKT0037,2026-02-21 10:35:04,2026-02-21 11:20:04,,,,Low,Network,In Progress,Application Support,Agent_14,0,Network issue reported by employee
+TKT0038,2026-07-30 23:09:30,2026-07-31 01:29:30,,,,Medium,Access Management,Pending,IT Support,Agent_11,0,Access Management issue reported by employee
+TKT0039,2026-08-04 09:16:04,2026-08-04 10:28:04,2026-08-05 00:16:04,2026-08-05 04:16:04,2026-08-05 06:42:04,High,Printer,Closed,Network Operations,Agent_05,1,Printer issue reported by employee
+TKT0040,2026-04-20 10:09:31,2026-04-20 13:52:31,2026-04-21 20:09:31,2026-04-21 20:09:31,2026-04-21 22:23:31,Medium,Printer,Closed,Application Support,Agent_05,0,Printer issue reported by employee
+TKT0041,2026-01-20 17:28:48,2026-01-20 18:58:48,,,,High,Email,In Progress,Network Operations,Agent_11,0,Email issue reported by employee
+TKT0042,2026-04-12 17:36:00,2026-04-12 17:43:00,2026-04-13 08:36:00,2026-04-13 08:36:00,,High,Email,Resolved,IT Support,Agent_15,0,Email issue reported by employee
+TKT0043,2026-09-26 08:46:10,2026-09-26 11:12:10,2026-09-27 03:46:10,2026-09-27 03:46:10,2026-09-27 05:41:10,Low,Access Management,Closed,Network Operations,Agent_01,0,Access Management issue reported by employee
+TKT0044,2026-04-30 17:10:33,2026-04-30 18:46:33,,,,Medium,Security,Pending,Network Operations,Agent_11,0,Security issue reported by employee
+TKT0045,2026-04-07 21:47:08,2026-04-07 23:36:08,,,,Medium,Software,Open,Service Desk,Agent_12,0,Software issue reported by employee
+TKT0046,2026-03-02 00:32:29,2026-03-02 04:04:29,,,,Low,,In Progress,Network Operations,Agent_15,0,Hardware issue reported by employee
+TKT0047,2026-06-10 02:51:44,2026-06-10 04:41:44,,,,Critical,Printer,Pending,Network Operations,Agent_05,0,Printer issue reported by employee
+TKT0048,2026-03-03 19:49:53,2026-03-03 21:54:53,2026-03-05 00:49:53,2026-03-05 00:49:53,2026-03-05 01:45:53,Low,Network,Closed,Application Support,Agent_06,0,Network issue reported by employee
+TKT0049,2026-04-29 12:35:06,2026-04-29 13:29:06,2026-05-01 16:35:06,2026-05-01 16:35:06,2026-05-01 18:04:06,Low,Security,Closed,Infrastructure,Agent_14,0,Security issue reported by employee
+TKT0050,2026-01-27 23:02:53,2026-01-28 02:00:53,2026-01-30 20:02:53,2026-01-30 20:02:53,2026-01-30 21:31:53,Low,Software,Closed,IT Support,Agent_02,0,Software issue reported by employee
+TKT0051,2026-04-12 10:42:07,2026-04-12 12:15:07,2026-04-14 03:42:07,2026-04-14 03:42:07,2026-04-14 05:38:07,High,Software,Closed,Service Desk,Agent_09,0,Software issue reported by employee
+TKT0052,2026-02-14 21:53:48,2026-02-14 23:49:48,2026-02-14 22:53:48,2026-02-14 22:53:48,2026-02-15 01:11:48,Medium,Access Management,Closed,Service Desk,Agent_11,0,Access Management issue reported by employee
+TKT0053,2026-10-07 09:34:24,2026-10-07 09:56:24,2026-10-10 23:34:24,2026-10-10 23:34:24,,Low,Printer,Resolved,Infrastructure,Agent_10,0,Printer issue reported by employee
+TKT0054,2026-05-02 21:54:21,2026-05-02 23:18:21,,,,Medium,Network,Open,Application Support,Agent_06,0,Network issue reported by employee
+TKT0055,2026-06-06 06:38:36,2026-06-06 08:20:36,2026-06-09 21:38:36,2026-06-09 21:38:36,2026-06-09 22:27:36,Medium,Access Management,Closed,Service Desk,Agent_10,0,Access Management issue reported by employee
+TKT0056,2026-04-27 21:03:22,2026-04-27 22:58:22,2026-05-01 00:03:22,2026-05-01 00:03:22,2026-05-01 02:43:22,Medium,Security,Closed,Infrastructure,Agent_08,0,Security issue reported by employee
+TKT0057,2026-06-21 13:44:38,2026-06-21 17:12:38,2026-06-22 11:44:38,2026-06-22 11:44:38,2026-06-22 14:37:38,Medium,Hardware,Closed,IT Support,Agent_05,0,Hardware issue reported by employee
+TKT0058,2026-07-20 04:21:39,2026-07-20 07:38:39,2026-07-21 11:21:39,2026-07-21 11:21:39,2026-07-21 14:18:39,Medium,Access Management,Closed,Infrastructure,Agent_04,0,Access Management issue reported by employee
+TKT0059,2026-03-19 08:01:31,2026-03-19 11:43:31,2026-03-19 18:01:31,2026-03-19 18:01:31,2026-03-19 20:02:31,High,Network,Closed,Application Support,Agent_15,0,Network issue reported by employee
+TKT0060,2026-09-02 13:50:19,2026-09-02 14:57:19,2026-09-03 08:50:19,2026-09-03 08:50:19,,Medium,Printer,Resolved,IT Support,Agent_15,0,Printer issue reported by employee
+TKT0061,2026-10-19 15:29:46,2026-10-19 18:59:46,,,,Low,Network,Open,Service Desk,Agent_08,0,Network issue reported by employee
+TKT0062,2026-01-20 12:04:09,2026-01-20 14:07:09,2026-01-24 02:04:09,2026-01-24 02:04:09,2026-01-24 04:24:09,Medium,Security,Closed,Service Desk,Agent_10,0,Security issue reported by employee
+TKT0063,2026-05-04 05:25:52,2026-05-04 07:39:52,2026-05-06 12:25:52,2026-05-06 12:25:52,,Low,Email,Resolved,Service Desk,Agent_08,0,Email issue reported by employee
+TKT0064,2026-03-03 19:27:33,2026-03-03 23:07:33,2026-03-07 05:27:33,2026-03-07 05:27:33,2026-03-07 06:42:33,Medium,Email,Closed,Service Desk,Agent_08,0,Email issue reported by employee
+TKT0065,2026-09-01 09:43:07,2026-09-01 10:57:07,2026-09-03 04:43:07,2026-09-03 04:43:07,2026-09-03 06:09:07,High,Email,Closed,Service Desk,Agent_02,0,Email issue reported by employee
+TKT0066,2026-02-23 17:44:23,2026-02-23 18:05:23,2026-02-25 23:44:23,2026-02-25 23:44:23,,High,Email,Resolved,Application Support,Agent_06,0,Email issue reported by employee
+TKT0067,2026-07-30 17:30:08,2026-07-30 21:26:08,2026-08-02 20:30:08,2026-08-02 20:30:08,2026-08-02 20:40:08,Medium,Network,Closed,Service Desk,Agent_07,0,Network issue reported by employee
+TKT0068,2026-07-05 05:46:24,2026-07-05 09:39:24,2026-07-07 11:46:24,2026-07-07 11:46:24,2026-07-07 14:08:24,Critical,Software,Closed,Service Desk,Agent_13,0,Software issue reported by employee
+TKT0069,2026-08-23 06:43:17,2026-08-23 06:55:17,2026-08-25 08:43:17,2026-08-25 08:43:17,2026-08-25 10:14:17,Low,Email,Closed,Application Support,Agent_12,0,Email issue reported by employee
+TKT0070,2026-03-06 02:19:42,2026-03-06 06:16:42,,,,Low,,Pending,Application Support,Agent_10,0,Hardware issue reported by employee
+TKT0071,2026-08-08 04:30:52,2026-08-08 06:33:52,2026-08-09 04:30:52,2026-08-09 04:30:52,,Medium,Network,Resolved,IT Support,Agent_05,0,Network issue reported by employee
+TKT0072,2026-05-28 05:30:14,2026-05-28 07:12:14,2026-05-29 17:30:14,2026-05-29 17:30:14,2026-05-29 19:22:14,Medium,Email,Closed,Infrastructure,Agent_14,0,Email issue reported by employee
+TKT0073,2026-02-01 19:25:17,2026-02-01 20:59:17,2026-02-03 00:25:17,2026-02-05 15:25:17,,Medium,Printer,Resolved,IT Support,Agent_13,3,Printer issue reported by employee
+TKT0074,2026-09-11 02:47:37,2026-09-11 02:57:37,,,,Critical,Network,Pending,Service Desk,Agent_03,0,Network issue reported by employee
+TKT0075,2026-04-03 15:24:00,2026-04-03 17:28:00,2026-04-07 09:24:00,2026-04-07 18:24:00,2026-04-07 20:03:00,High,Printer,Closed,Network Operations,Agent_10,1,Printer issue reported by employee
+TKT0076,2026-08-24 19:57:24,2026-08-24 21:21:24,2026-08-25 09:57:24,2026-08-25 09:57:24,2026-08-25 12:30:24,Low,Printer,Closed,IT Support,Agent_15,0,Printer issue reported by employee
+TKT0077,2026-05-02 03:39:08,2026-05-02 04:03:08,2026-05-05 07:39:08,2026-05-05 07:39:08,2026-05-05 10:24:08,Medium,Email,Closed,Network Operations,Agent_02,0,Email issue reported by employee
+TKT0078,2026-09-28 18:18:35,2026-09-28 21:46:35,2026-10-01 19:18:35,2026-10-01 19:18:35,,Low,Security,Resolved,IT Support,Agent_06,0,Security issue reported by employee
+TKT0079,2026-07-26 21:32:44,2026-07-26 21:40:44,2026-07-29 03:32:44,2026-07-29 03:32:44,2026-07-29 05:42:44,Medium,Software,Closed,IT Support,Agent_07,0,Software issue reported by employee
+TKT0080,2026-05-21 15:50:13,2026-05-21 16:40:13,2026-05-24 10:50:13,2026-05-24 10:50:13,2026-05-24 13:41:13,Medium,Security,Closed,Infrastructure,Agent_10,0,Security issue reported by employee
+TKT0081,2026-07-29 00:08:06,2026-07-29 01:21:06,2026-07-30 18:08:06,2026-07-30 18:08:06,2026-07-30 19:15:06,Low,Email,Closed,IT Support,Agent_05,0,Email issue reported by employee
+TKT0082,2026-06-25 01:46:45,2026-06-25 03:17:45,2026-06-25 05:46:45,2026-06-25 05:46:45,,High,Email,Resolved,Application Support,Agent_14,0,Email issue reported by employee
+TKT0083,2026-05-07 05:21:05,2026-05-07 06:37:05,2026-05-10 10:21:05,2026-05-10 10:21:05,2026-05-10 11:36:05,High,Hardware,Closed,Service Desk,Agent_01,0,Hardware issue reported by employee
+TKT0084,2026-07-20 15:18:53,2026-07-20 17:45:53,2026-07-21 22:18:53,2026-07-21 22:18:53,2026-07-22 00:24:53,Low,Network,Closed,Application Support,Agent_08,0,Network issue reported by employee
+TKT0085,2026-01-07 16:43:07,2026-01-07 19:37:07,2026-01-10 19:43:07,2026-01-10 19:43:07,2026-01-10 21:22:07,High,Hardware,Closed,Application Support,Agent_09,0,Hardware issue reported by employee
+TKT0086,2026-07-26 04:33:03,2026-07-26 06:34:03,2026-07-27 15:33:03,2026-07-27 15:33:03,,Medium,Printer,Resolved,Infrastructure,Agent_05,0,Printer issue reported by employee
+TKT0087,2026-03-31 12:46:13,2026-03-31 16:06:13,2026-04-04 05:46:13,2026-04-04 05:46:13,2026-04-04 06:38:13,High,Hardware,Closed,Network Operations,Agent_04,0,Hardware issue reported by employee
+TKT0088,2026-10-14 20:17:39,2026-10-14 22:54:39,2026-10-16 09:17:39,2026-10-16 09:17:39,,Medium,Printer,Resolved,IT Support,Agent_14,0,Printer issue reported by employee
+TKT0089,2026-03-17 09:18:25,2026-03-17 11:39:25,2026-03-18 02:18:25,2026-03-18 02:18:25,2026-03-18 03:33:25,High,Software,Closed,IT Support,Agent_01,0,Software issue reported by employee
+TKT0090,2026-08-03 21:40:45,2026-08-03 22:11:45,2026-08-03 23:40:45,2026-08-03 23:40:45,,High,Hardware,Resolved,Service Desk,Agent_05,0,Hardware issue reported by employee
+TKT0091,2026-07-02 07:05:47,2026-07-02 10:50:47,2026-07-04 21:05:47,2026-07-04 21:05:47,2026-07-04 21:39:47,Medium,Software,Closed,IT Support,Agent_07,0,Software issue reported by employee
+TKT0092,2026-07-10 23:24:36,2026-07-11 02:56:36,2026-07-14 00:24:36,2026-07-14 00:24:36,,Critical,Printer,Resolved,Infrastructure,Agent_02,0,Printer issue reported by employee
+TKT0093,2026-04-07 09:18:26,2026-04-07 12:01:26,2026-04-08 14:18:26,2026-04-08 14:18:26,2026-04-08 16:36:26,High,Security,Closed,Application Support,Agent_08,0,Security issue reported by employee
+TKT0094,2026-06-21 22:27:31,2026-06-22 01:10:31,,,,High,Access Management,Pending,IT Support,Agent_10,0,Access Management issue reported by employee
+TKT0095,2026-10-15 10:07:56,2026-10-15 13:01:56,2026-10-15 21:07:56,2026-10-15 21:07:56,2026-10-15 21:52:56,High,Security,Closed,Network Operations,Agent_03,0,Security issue reported by employee
+TKT0096,2026-08-03 08:56:26,2026-08-03 11:01:26,2026-08-04 22:56:26,2026-08-04 22:56:26,2026-08-04 23:09:26,Critical,Network,Closed,Network Operations,Agent_05,0,Network issue reported by employee
+TKT0097,2026-10-02 13:18:21,2026-10-02 14:30:21,2026-10-05 22:18:21,2026-10-05 22:18:21,2026-10-06 00:53:21,High,Security,Closed,Network Operations,Agent_07,0,Security issue reported by employee
+TKT0098,2026-02-14 13:47:33,2026-02-14 14:28:33,2026-02-14 23:47:33,2026-02-14 23:47:33,2026-02-15 00:07:33,Medium,Printer,Closed,Network Operations,Agent_13,0,Printer issue reported by employee
+TKT0099,2026-04-30 11:08:59,2026-04-30 11:44:59,2026-05-02 23:08:59,2026-05-02 23:08:59,,Medium,Security,Resolved,Infrastructure,Agent_12,0,Security issue reported by employee
+TKT0100,2026-06-06 07:39:04,2026-06-06 10:17:04,2026-06-06 13:39:04,2026-06-06 13:39:04,,Low,Access Management,Resolved,Application Support,Agent_12,0,Access Management issue reported by employee
+TKT0101,2026-05-06 04:15:17,2026-05-06 07:54:17,2026-05-09 06:15:17,2026-05-10 20:15:17,2026-05-10 20:25:17,Medium,Network,Closed,Infrastructure,Agent_10,2,Network issue reported by employee
+TKT0102,2026-01-16 14:59:10,2026-01-16 18:58:10,2026-01-18 02:59:10,2026-01-18 02:59:10,2026-01-18 03:50:10,Low,Hardware,Closed,Service Desk,Agent_07,0,Hardware issue reported by employee
+TKT0103,2026-09-04 12:37:20,2026-09-04 14:04:20,2026-09-08 02:37:20,2026-09-08 02:37:20,2026-09-08 03:08:20,Low,Network,Closed,Network Operations,Agent_06,0,Network issue reported by employee
+TKT0104,2026-06-09 20:48:37,2026-06-10 00:07:37,2026-06-12 19:48:37,2026-06-12 19:48:37,,Medium,Software,Resolved,IT Support,Agent_08,0,Software issue reported by employee
+TKT0105,2026-02-04 04:46:36,2026-02-04 08:32:36,2026-02-06 22:46:36,2026-02-06 22:46:36,2026-02-06 22:51:36,Medium,Software,Closed,Service Desk,Agent_08,0,Software issue reported by employee
+TKT0106,2026-06-10 11:44:47,2026-06-10 14:29:47,2026-06-12 20:44:47,2026-06-12 20:44:47,2026-06-12 21:02:47,Critical,Access Management,Closed,Network Operations,Agent_05,0,Access Management issue reported by employee
+TKT0107,2026-08-02 07:05:53,2026-08-02 07:41:53,2026-08-02 11:05:53,2026-08-02 11:05:53,2026-08-02 13:51:53,High,Software,Closed,Service Desk,Agent_13,0,Software issue reported by employee
+TKT0108,2026-04-03 22:24:50,2026-04-03 22:52:50,2026-04-05 03:24:50,2026-04-05 03:24:50,,Medium,Software,Resolved,IT Support,Agent_08,0,Software issue reported by employee
+TKT0109,2026-02-15 14:51:49,2026-02-15 17:06:49,2026-02-17 01:51:49,2026-02-17 01:51:49,2026-02-17 03:42:49,Medium,Hardware,Closed,Application Support,Agent_08,0,Hardware issue reported by employee
+TKT0110,2026-04-05 15:44:12,2026-04-05 17:59:12,2026-04-06 09:44:12,2026-04-06 12:44:12,2026-04-06 13:59:12,Medium,Hardware,Closed,Application Support,Agent_06,1,Hardware issue reported by employee
+TKT0111,2026-07-17 04:27:29,2026-07-17 07:02:29,2026-07-20 07:27:29,2026-07-20 07:27:29,2026-07-20 10:20:29,High,Network,Closed,Application Support,Agent_14,0,Network issue reported by employee
+TKT0112,2026-02-27 17:00:34,2026-02-27 19:24:34,2026-03-01 18:00:34,2026-03-01 18:00:34,2026-03-01 20:01:34,Medium,Email,Closed,Infrastructure,Agent_14,0,Email issue reported by employee
+TKT0113,2026-03-15 06:22:03,2026-03-15 09:45:03,2026-03-17 11:22:03,2026-03-17 11:22:03,,Low,Hardware,Resolved,IT Support,Agent_06,0,Hardware issue reported by employee
+TKT0114,2026-10-17 05:09:18,2026-10-17 08:36:18,2026-10-20 17:09:18,2026-10-21 03:09:18,2026-10-21 05:20:18,Medium,Security,Closed,IT Support,Agent_03,2,Security issue reported by employee
+TKT0115,2026-07-15 01:41:34,2026-07-15 03:38:34,,,,Low,Software,In Progress,IT Support,Agent_09,0,Software issue reported by employee
+TKT0116,2026-06-27 10:52:42,2026-06-27 11:36:42,2026-06-27 20:52:42,2026-06-27 20:52:42,2026-06-27 22:57:42,Critical,Hardware,Closed,Infrastructure,Agent_06,0,Hardware issue reported by employee
+TKT0117,2026-08-31 01:11:55,2026-08-31 04:08:55,2026-09-02 22:11:55,2026-09-02 22:11:55,2026-09-02 23:53:55,Medium,Printer,Closed,Infrastructure,Agent_11,0,Printer issue reported by employee
+TKT0118,2026-10-07 02:55:54,2026-10-07 03:17:54,,,,Low,Email,In Progress,Network Operations,Agent_11,0,Email issue reported by employee
+TKT0119,2026-09-23 19:03:58,2026-09-23 19:33:58,,,,Low,Hardware,Open,IT Support,Agent_08,0,Hardware issue reported by employee
+TKT0120,2026-03-06 14:37:55,2026-03-06 15:57:55,2026-03-08 12:37:55,2026-03-08 12:37:55,2026-03-08 14:17:55,Medium,Network,Closed,Application Support,Agent_03,0,Network issue reported by employee
+TKT0121,2026-04-05 20:05:06,2026-04-05 20:54:06,2026-04-06 07:05:06,2026-04-06 07:05:06,,Medium,Access Management,Resolved,Service Desk,Agent_14,0,Access Management issue reported by employee
+TKT0122,2026-05-29 13:34:16,2026-05-29 14:38:16,2026-06-01 01:34:16,2026-06-01 01:34:16,2026-06-01 04:22:16,Medium,Hardware,Closed,Infrastructure,Agent_08,0,Hardware issue reported by employee
+TKT0123,2026-04-10 03:49:02,2026-04-10 06:13:02,2026-04-11 00:49:02,2026-04-11 00:49:02,2026-04-11 01:12:02,Medium,Security,Closed,Application Support,Agent_06,0,Security issue reported by employee
+TKT0124,2026-08-17 04:33:54,2026-08-17 05:55:54,2026-08-18 06:33:54,2026-08-18 06:33:54,,High,Email,Resolved,Application Support,Agent_14,0,Email issue reported by employee
+TKT0125,2026-07-07 15:49:32,2026-07-07 18:53:32,2026-07-09 05:49:32,2026-07-09 05:49:32,,High,Email,Resolved,IT Support,Agent_14,0,Email issue reported by employee
+TKT0126,2026-09-13 15:08:47,2026-09-13 18:23:47,2026-09-13 22:08:47,2026-09-13 22:08:47,,Medium,,Resolved,Service Desk,Agent_12,0,Network issue reported by employee
+TKT0127,2026-07-12 21:50:01,2026-07-13 01:20:01,,,,Low,Software,Open,Infrastructure,Agent_04,0,Software issue reported by employee
+TKT0128,2026-09-05 05:42:31,2026-09-05 08:35:31,2026-09-08 21:42:31,2026-09-08 21:42:31,,High,Software,Resolved,Network Operations,Agent_11,0,Software issue reported by employee
+TKT0129,2026-02-07 17:38:00,2026-02-07 17:51:00,2026-02-10 20:38:00,2026-02-10 20:38:00,2026-02-10 22:16:00,Low,Printer,Closed,Network Operations,Agent_02,0,Printer issue reported by employee
+TKT0130,2026-04-25 14:37:43,2026-04-25 17:00:43,2026-04-27 13:37:43,2026-04-27 13:37:43,2026-04-27 15:57:43,Medium,Email,Closed,Service Desk,Agent_15,0,Email issue reported by employee
+TKT0131,2026-04-16 20:08:20,2026-04-16 23:39:20,,,,Low,Software,In Progress,Infrastructure,Agent_12,0,Software issue reported by employee
+TKT0132,2026-05-12 13:03:17,2026-05-12 14:05:17,,,,Low,Email,Pending,Application Support,Agent_14,0,Email issue reported by employee
+TKT0133,2026-08-05 10:31:48,2026-08-05 11:07:48,2026-08-07 21:31:48,2026-08-07 21:31:48,2026-08-07 23:10:48,Medium,Security,Closed,Infrastructure,Agent_10,0,Security issue reported by employee
+TKT0134,2026-05-28 23:24:54,2026-05-28 23:35:54,2026-06-01 07:24:54,2026-06-01 07:24:54,2026-06-01 09:52:54,Low,Software,Closed,Infrastructure,Agent_15,0,Software issue reported by employee
+TKT0135,2026-08-25 22:22:41,2026-08-26 01:26:41,2026-08-27 13:22:41,2026-08-27 13:22:41,,High,Network,Resolved,Application Support,Agent_02,0,Network issue reported by employee
+TKT0136,2026-02-24 06:48:58,,2026-02-25 13:48:58,2026-02-25 13:48:58,2026-02-25 16:10:58,Critical,Network,Closed,Network Operations,Agent_07,0,Network issue reported by employee
+TKT0137,2026-06-26 04:15:58,2026-06-26 06:50:58,2026-06-27 00:15:58,2026-06-27 00:15:58,,Medium,Printer,Resolved,Application Support,Agent_11,0,Printer issue reported by employee
+TKT0138,2026-02-08 10:56:54,2026-02-08 11:09:54,2026-02-12 03:56:54,2026-02-13 03:56:54,2026-02-13 04:56:54,Low,Access Management,Closed,Application Support,Agent_08,2,Access Management issue reported by employee
+TKT0139,2026-04-02 16:43:45,2026-04-02 20:38:45,,,,Low,Network,Pending,Infrastructure,Agent_01,0,Network issue reported by employee
+TKT0140,2026-06-04 14:55:49,2026-06-04 15:23:49,,,,High,Network,Pending,Network Operations,Agent_11,0,Network issue reported by employee
+TKT0141,2026-09-06 08:30:21,2026-09-06 09:07:21,2026-09-09 09:30:21,2026-09-09 09:30:21,2026-09-09 10:27:21,Medium,Network,Closed,IT Support,Agent_14,0,Network issue reported by employee
+TKT0142,2026-10-25 03:47:01,,2026-10-25 22:47:01,2026-10-26 18:47:01,2026-10-26 18:52:01,Medium,Access Management,Closed,Infrastructure,Agent_14,1,Access Management issue reported by employee
+TKT0143,2026-02-26 04:35:22,2026-02-26 07:29:22,2026-02-26 08:35:22,2026-02-26 08:35:22,2026-02-26 09:13:22,Low,Access Management,Closed,IT Support,Agent_06,0,Access Management issue reported by employee
+TKT0144,2026-04-03 09:40:59,2026-04-03 12:54:59,2026-04-05 15:40:59,2026-04-05 15:40:59,2026-04-05 17:59:59,Medium,Network,Closed,IT Support,Agent_12,0,Network issue reported by employee
+TKT0145,2026-01-25 16:24:13,2026-01-25 18:24:13,2026-01-28 09:24:13,2026-01-28 09:24:13,2026-01-28 10:25:13,Medium,Security,Closed,Service Desk,Agent_01,0,Security issue reported by employee
+TKT0146,2026-10-10 10:23:45,2026-10-10 13:12:45,2026-10-10 14:23:45,2026-10-10 14:23:45,,Low,Security,Resolved,IT Support,Agent_08,0,Security issue reported by employee
+TKT0147,2026-06-05 23:20:38,2026-06-05 23:43:38,2026-06-06 10:20:38,2026-06-06 21:20:38,2026-06-07 00:00:38,Medium,Network,Closed,Network Operations,Agent_02,1,Network issue reported by employee
+TKT0148,2026-02-19 00:11:27,2026-02-19 01:53:27,2026-02-22 05:11:27,2026-02-22 05:11:27,,High,Printer,Resolved,Service Desk,Agent_05,0,Printer issue reported by employee
+TKT0149,2026-06-26 04:56:03,2026-06-26 08:39:03,2026-06-29 16:56:03,2026-06-29 16:56:03,2026-06-29 19:47:03,Medium,Email,Closed,Service Desk,Agent_12,0,Email issue reported by employee
+TKT0150,2026-03-25 12:09:36,2026-03-25 13:56:36,2026-03-27 18:09:36,2026-03-28 18:09:36,2026-03-28 18:38:36,Medium,Hardware,Closed,Infrastructure,Agent_07,1,Hardware issue reported by employee
+TKT0151,2026-05-02 08:55:50,2026-05-02 11:01:50,,,,Medium,Software,Pending,IT Support,Agent_02,0,Software issue reported by employee
+TKT0152,2026-02-03 03:39:12,2026-02-03 04:17:12,,,,High,Network,Open,Service Desk,Agent_01,0,Network issue reported by employee
+TKT0153,INVALID_DATE,2026-08-16 19:50:02,2026-08-20 08:15:02,2026-08-20 08:15:02,2026-08-20 10:08:02,Low,Access Management,Closed,IT Support,Agent_05,0,Access Management issue reported by employee
+TKT0154,2026-08-22 04:13:39,2026-08-22 07:06:39,2026-08-24 18:13:39,2026-08-24 18:13:39,,Medium,Network,Resolved,Network Operations,Agent_14,0,Network issue reported by employee
+TKT0155,2026-02-12 00:40:06,2026-02-12 03:11:06,2026-02-13 05:40:06,2026-02-13 05:40:06,2026-02-13 07:34:06,Medium,Access Management,Closed,Service Desk,Agent_13,0,Access Management issue reported by employee
+TKT0156,2026-08-30 10:53:09,2026-08-30 13:46:09,2026-09-03 03:53:09,2026-09-03 03:53:09,,Medium,Printer,Resolved,Infrastructure,Agent_01,0,Printer issue reported by employee
+TKT0157,2026-03-12 01:35:58,2026-03-12 01:41:58,2026-03-13 01:35:58,2026-03-13 01:35:58,2026-03-13 02:16:58,High,Security,Closed,Service Desk,Agent_11,0,Security issue reported by employee
+TKT0158,2026-06-05 15:34:51,2026-06-05 18:50:51,2026-06-08 11:34:51,2026-06-08 11:34:51,,Critical,Printer,Resolved,Network Operations,Agent_07,0,Printer issue reported by employee
+TKT0159,2026-06-13 01:07:20,2026-06-13 04:30:20,2026-06-16 02:07:20,2026-06-16 02:07:20,2026-06-16 04:44:20,Medium,Hardware,Closed,IT Support,Agent_15,0,Hardware issue reported by employee
+TKT0160,2026-01-21 10:20:59,2026-01-21 11:34:59,2026-01-23 19:20:59,2026-01-23 19:20:59,,High,Security,Resolved,Application Support,Agent_08,0,Security issue reported by employee
+TKT0161,2026-08-24 18:21:30,2026-08-24 19:54:30,2026-08-27 02:21:30,2026-08-27 02:21:30,2026-08-27 02:54:30,Medium,Software,Closed,Infrastructure,Agent_11,0,Software issue reported by employee
+TKT0162,2026-09-21 11:57:00,2026-09-21 13:43:00,2026-09-24 16:57:00,2026-09-24 16:57:00,,Medium,Access Management,Resolved,IT Support,Agent_01,0,Access Management issue reported by employee
+TKT0163,2026-03-21 09:21:41,2026-03-21 10:40:41,,,,Medium,Hardware,Open,Infrastructure,Agent_02,0,Hardware issue reported by employee
+TKT0164,2026-01-04 00:02:52,2026-01-04 03:07:52,2026-01-05 06:02:52,2026-01-05 06:02:52,2026-01-05 08:15:52,Medium,Email,Closed,Service Desk,Agent_14,0,Email issue reported by employee
+TKT0165,2026-09-17 10:39:36,2026-09-17 12:35:36,2026-09-17 13:39:36,2026-09-17 13:39:36,2026-09-17 15:41:36,Low,Network,Closed,IT Support,Agent_14,0,Network issue reported by employee
+TKT0166,2026-05-02 13:56:11,2026-05-02 15:15:11,2026-05-03 04:56:11,2026-05-03 04:56:11,2026-05-03 06:44:11,Medium,Access Management,Closed,IT Support,Agent_06,0,Access Management issue reported by employee
+TKT0167,2026-03-08 17:58:26,2026-03-08 19:35:26,2026-03-09 05:58:26,2026-03-09 05:58:26,2026-03-09 07:54:26,Low,Access Management,Closed,IT Support,Agent_04,0,Access Management issue reported by employee
+TKT0168,2026-06-19 04:47:58,2026-06-19 08:02:58,2026-06-21 00:47:58,2026-06-21 08:47:58,2026-06-21 10:17:58,Medium,Access Management,Closed,Network Operations,Agent_02,1,Access Management issue reported by employee
+TKT0169,2026-07-18 06:02:56,2026-07-18 07:36:56,2026-07-20 03:02:56,2026-07-21 03:02:56,2026-07-21 05:52:56,Medium,Access Management,Closed,Network Operations,Agent_04,1,Access Management issue reported by employee
+TKT0170,2026-02-09 22:12:27,2026-02-10 01:31:27,2026-02-13 10:12:27,2026-02-13 10:12:27,2026-02-13 10:36:27,High,Hardware,Closed,Network Operations,Agent_13,0,Hardware issue reported by employee
+TKT0171,2026-09-01 20:54:24,2026-09-01 23:53:24,2026-09-04 21:54:24,2026-09-04 21:54:24,,Medium,Security,Resolved,Service Desk,Agent_06,0,Security issue reported by employee
+TKT0172,2026-09-01 14:05:23,2026-09-01 15:27:23,2026-09-03 02:05:23,2026-09-03 02:05:23,2026-09-03 04:41:23,Medium,Email,Closed,IT Support,Agent_06,0,Email issue reported by employee
+TKT0173,2026-07-17 00:43:21,2026-07-17 04:20:21,2026-07-18 13:43:21,2026-07-18 13:43:21,2026-07-18 14:07:21,Critical,Email,Closed,IT Support,Agent_10,0,Email issue reported by employee
+TKT0174,2026-08-19 17:13:30,2026-08-19 20:27:30,2026-08-19 23:13:30,2026-08-21 05:13:30,,Medium,Email,Resolved,Service Desk,Agent_11,2,Email issue reported by employee
+TKT0175,2026-03-15 02:31:08,2026-03-15 04:31:08,2026-03-15 16:31:08,2026-03-16 14:31:08,2026-03-16 14:57:08,Medium,Email,Closed,Service Desk,Agent_11,2,Email issue reported by employee
+TKT0176,2026-03-09 00:21:56,2026-03-09 02:39:56,2026-03-12 07:21:56,2026-03-12 07:21:56,2026-03-12 08:06:56,Critical,Printer,Closed,Infrastructure,Agent_06,0,Printer issue reported by employee
+TKT0177,2026-04-20 20:45:33,2026-04-21 00:12:33,2026-04-24 05:45:33,2026-04-24 05:45:33,2026-04-24 08:35:33,Medium,Security,Closed,Infrastructure,Agent_02,0,Security issue reported by employee
+TKT0178,2026-05-09 00:56:26,2026-05-09 04:39:26,2026-05-12 13:56:26,2026-05-12 13:56:26,2026-05-12 16:35:26,High,Printer,Closed,Network Operations,Agent_06,0,Printer issue reported by employee
+TKT0179,2026-02-01 15:39:12,2026-02-01 18:31:12,,,,Medium,Hardware,In Progress,Application Support,Agent_03,0,Hardware issue reported by employee
+TKT0180,2026-08-20 02:11:10,2026-08-20 05:38:10,2026-08-21 21:11:10,2026-08-21 21:11:10,2026-08-21 21:48:10,Medium,Network,Closed,Service Desk,Agent_02,0,Network issue reported by employee
+TKT0181,2026-09-08 21:23:15,2026-09-08 22:14:15,2026-09-10 01:23:15,2026-09-10 01:23:15,2026-09-10 02:55:15,Medium,Access Management,Closed,Application Support,Agent_04,0,Access Management issue reported by employee
+TKT0182,2026-03-29 23:32:03,2026-03-30 00:02:03,2026-04-01 16:32:03,2026-04-02 10:32:03,2026-04-02 12:51:03,Low,Hardware,Closed,IT Support,Agent_11,1,Hardware issue reported by employee
+TKT0183,2026-05-11 18:52:17,2026-05-11 19:38:17,2026-05-12 18:52:17,2026-05-12 18:52:17,2026-05-12 21:36:17,Low,Access Management,Closed,Network Operations,Agent_12,0,Access Management issue reported by employee
+TKT0184,2026-06-19 23:24:42,2026-06-20 01:22:42,2026-06-23 06:24:42,2026-06-23 06:24:42,,Critical,Software,Resolved,Infrastructure,Agent_13,0,Software issue reported by employee
+TKT0185,2026-10-18 16:51:57,2026-10-18 20:23:57,2026-10-21 05:51:57,2026-10-21 05:51:57,,Low,Hardware,Resolved,Network Operations,Agent_06,0,Hardware issue reported by employee
+TKT0186,2026-09-21 10:16:40,2026-09-21 11:58:40,2026-09-24 03:16:40,2026-09-24 03:16:40,2026-09-24 05:36:40,Low,Email,Closed,Application Support,Agent_03,0,Email issue reported by employee
+TKT0187,2026-03-19 13:19:03,2026-03-19 15:27:03,,,,Low,Hardware,In Progress,Infrastructure,Agent_09,0,Hardware issue reported by employee
+TKT0188,2026-02-09 20:12:20,2026-02-09 23:32:20,,,,Medium,,In Progress,Network Operations,Agent_05,0,Access Management issue reported by employee
+TKT0189,2026-06-24 11:57:31,2026-06-24 15:55:31,,,,Low,Hardware,In Progress,Network Operations,Agent_14,0,Hardware issue reported by employee
+TKT0190,2026-06-25 04:49:03,2026-06-25 06:29:03,2026-06-26 11:49:03,2026-06-26 11:49:03,2026-06-26 13:32:03,Low,Network,Closed,IT Support,Agent_06,0,Network issue reported by employee
+TKT0191,2026-03-29 04:51:10,2026-03-29 08:18:10,,,,Critical,Network,In Progress,Network Operations,Agent_03,0,Network issue reported by employee
+TKT0192,2026-01-15 21:00:41,2026-01-16 00:19:41,2026-01-18 10:00:41,2026-01-19 01:00:41,2026-01-19 03:42:41,High,Security,Closed,IT Support,Agent_15,1,Security issue reported by employee
+TKT0193,2026-01-31 18:26:15,2026-01-31 21:37:15,,,,Critical,Hardware,In Progress,Service Desk,Agent_09,0,Hardware issue reported by employee
+TKT0194,2026-06-14 09:01:13,2026-06-14 10:07:13,2026-06-16 15:01:13,2026-06-16 15:01:13,2026-06-16 17:49:13,High,Software,Closed,Service Desk,Agent_08,0,Software issue reported by employee
+TKT0195,2026-01-25 09:24:18,2026-01-25 11:40:18,2026-01-28 11:24:18,2026-01-28 11:24:18,,High,Email,Resolved,Network Operations,Agent_12,0,Email issue reported by employee
+TKT0196,2026-02-25 18:13:59,2026-02-25 20:04:59,2026-02-26 18:13:59,2026-02-26 18:13:59,,High,Network,Resolved,IT Support,Agent_09,0,Network issue reported by employee
+TKT0197,2026-05-21 01:04:14,2026-05-21 03:18:14,2026-05-24 00:04:14,2026-05-24 00:04:14,,Critical,Access Management,Resolved,IT Support,Agent_07,0,Access Management issue reported by employee
+TKT0198,2026-07-02 13:58:35,2026-07-02 14:07:35,,,,Critical,Email,Pending,Infrastructure,Agent_13,0,Email issue reported by employee
+TKT0199,2026-01-27 05:42:02,2026-01-27 08:15:02,2026-01-29 00:42:02,2026-01-29 00:42:02,,Medium,Printer,Resolved,Network Operations,Agent_01,0,Printer issue reported by employee
+TKT0200,2026-05-17 19:39:54,2026-05-17 22:39:54,2026-05-20 07:39:54,2026-05-21 06:39:54,,Medium,Security,Resolved,Application Support,Agent_11,1,Security issue reported by employee
+TKT0201,2026-03-12 18:57:14,2026-03-12 19:11:14,,,,Low,Network,Open,Infrastructure,Agent_04,0,Network issue reported by employee
+TKT0202,2026-01-18 00:18:14,2026-01-18 02:04:14,2026-01-20 22:18:14,2026-01-20 22:18:14,2026-01-21 00:24:14,Low,Network,Closed,Infrastructure,Agent_01,0,Network issue reported by employee
+TKT0203,2026-10-20 13:10:48,2026-10-20 16:56:48,2026-10-24 01:10:48,2026-10-24 01:10:48,2026-10-24 02:39:48,Medium,Software,Closed,Infrastructure,Agent_02,0,Software issue reported by employee
+TKT0204,2026-05-23 22:11:14,2026-05-23 23:54:14,,,,Medium,Email,Open,Infrastructure,Agent_03,0,Email issue reported by employee
+TKT0205,2026-07-12 16:56:57,2026-07-12 20:26:57,,,,Medium,Software,Pending,IT Support,Agent_12,0,Software issue reported by employee
+TKT0206,2026-06-14 20:37:25,2026-06-14 21:57:25,,,,Critical,Access Management,Pending,Infrastructure,Agent_02,0,Access Management issue reported by employee
+TKT0207,2026-02-01 02:17:46,2026-02-01 04:11:46,2026-02-02 00:17:46,2026-02-02 00:17:46,2026-02-02 02:15:46,Medium,Software,Closed,Infrastructure,Agent_08,0,Software issue reported by employee
+TKT0208,2026-01-17 10:46:43,2026-01-17 13:34:43,2026-01-17 18:46:43,2026-01-17 18:46:43,,Medium,Software,Resolved,IT Support,Agent_11,0,Software issue reported by employee
+TKT0209,2026-09-05 14:02:51,2026-09-05 14:14:51,,,,Medium,Access Management,Open,Network Operations,Agent_14,0,Access Management issue reported by employee
+TKT0210,2026-08-24 22:59:23,2026-08-25 02:23:23,2026-08-28 09:59:23,2026-08-28 09:59:23,2026-08-28 11:37:23,Medium,Email,Closed,Infrastructure,Agent_07,0,Email issue reported by employee
+TKT0211,2026-08-09 07:06:11,2026-08-09 08:46:11,2026-08-11 16:06:11,2026-08-11 19:06:11,,Critical,Hardware,Resolved,Service Desk,Agent_03,1,Hardware issue reported by employee
+TKT0212,2026-07-25 14:55:25,2026-07-25 15:29:25,2026-07-25 18:55:25,2026-07-25 18:55:25,,Medium,Software,Resolved,Network Operations,Agent_08,0,Software issue reported by employee
+TKT0213,2026-07-21 01:44:08,2026-07-21 04:49:08,2026-07-23 11:44:08,2026-07-23 11:44:08,2026-07-23 12:43:08,Medium,Access Management,Closed,Service Desk,Agent_05,0,Access Management issue reported by employee
+TKT0214,2026-09-27 12:22:06,2026-09-27 12:45:06,2026-09-29 22:22:06,2026-09-29 22:22:06,2026-09-29 23:11:06,Low,Email,Closed,Application Support,Agent_02,0,Email issue reported by employee
+TKT0215,2026-09-22 20:02:28,2026-09-22 22:27:28,2026-09-25 18:02:28,2026-09-25 18:02:28,,Low,Software,Resolved,Infrastructure,Agent_15,0,Software issue reported by employee
+TKT0216,2026-04-27 11:47:55,2026-04-27 12:36:55,,,,Low,Printer,Open,Infrastructure,Agent_09,0,Printer issue reported by employee
+TKT0217,2026-03-29 02:05:00,2026-03-29 04:16:00,,,,High,Hardware,Open,IT Support,Agent_06,0,Hardware issue reported by employee
+TKT0218,2026-08-04 03:51:14,2026-08-04 06:32:14,,,,Medium,Email,Open,IT Support,Agent_02,0,Email issue reported by employee
+TKT0219,2026-05-01 02:47:54,2026-05-01 06:08:54,,,,Medium,Printer,Open,Application Support,Agent_14,0,Printer issue reported by employee
+TKT0220,2026-08-12 06:27:40,2026-08-12 09:26:40,2026-08-15 01:27:40,2026-08-15 01:27:40,,Critical,Software,Resolved,Infrastructure,Agent_03,0,Software issue reported by employee
+TKT0221,2026-10-31 00:34:39,2026-10-31 02:29:39,2026-11-02 17:34:39,2026-11-02 21:34:39,2026-11-02 22:10:39,Medium,,Closed,Service Desk,Agent_03,2,Access Management issue reported by employee
+TKT0222,2026-04-29 02:38:46,2026-04-29 04:55:46,,,,High,Software,Pending,Infrastructure,Agent_14,0,Software issue reported by employee
+TKT0223,2026-01-31 15:01:39,2026-01-31 17:46:39,,,,High,Printer,Pending,Infrastructure,Agent_10,0,Printer issue reported by employee
+TKT0224,2026-07-27 04:22:32,2026-07-27 05:06:32,2026-07-28 02:22:32,2026-07-29 00:22:32,2026-07-29 03:06:32,High,Printer,Closed,Service Desk,Agent_06,1,Printer issue reported by employee
+TKT0225,2026-08-07 21:18:03,2026-08-08 00:07:03,2026-08-10 23:18:03,2026-08-10 23:18:03,2026-08-11 00:30:03,Critical,Security,Closed,Network Operations,Agent_13,0,Security issue reported by employee
+TKT0226,2026-08-11 04:42:18,2026-08-11 07:06:18,2026-08-12 18:42:18,2026-08-13 15:42:18,2026-08-13 17:04:18,Medium,Printer,Closed,Application Support,Agent_04,1,Printer issue reported by employee
+TKT0227,2026-09-24 00:34:38,2026-09-24 02:31:38,2026-09-26 06:34:38,2026-09-26 06:34:38,2026-09-26 08:42:38,Medium,Email,Closed,Application Support,Agent_04,0,Email issue reported by employee
+TKT0228,2026-05-13 02:49:28,2026-05-13 06:34:28,,,,Medium,Software,In Progress,Infrastructure,Agent_07,0,Software issue reported by employee
+TKT0229,2026-02-20 18:49:43,2026-02-20 20:53:43,2026-02-21 10:49:43,2026-02-21 10:49:43,,Low,Access Management,Resolved,Infrastructure,Agent_08,0,Access Management issue reported by employee
+TKT0230,2026-04-07 06:46:17,2026-04-07 09:28:17,2026-04-09 12:46:17,2026-04-09 12:46:17,2026-04-09 13:54:17,High,Network,Closed,Network Operations,Agent_14,0,Network issue reported by employee
+TKT0231,2026-05-08 03:55:22,2026-05-08 06:07:22,2026-05-10 21:55:22,2026-05-10 21:55:22,2026-05-10 23:59:22,Low,Printer,Closed,Application Support,Agent_15,0,Printer issue reported by employee
+TKT0232,2026-04-30 19:48:20,2026-04-30 20:54:20,,,,Medium,Network,Pending,Network Operations,Agent_10,0,Network issue reported by employee
+TKT0233,2026-05-18 01:13:14,2026-05-18 04:05:14,2026-05-21 16:13:14,2026-05-22 08:13:14,2026-05-22 09:31:14,Critical,Software,Closed,Service Desk,Agent_01,1,Software issue reported by employee
+TKT0234,2026-02-11 17:56:43,2026-02-11 19:34:43,,,,Medium,Software,Open,IT Support,Agent_07,0,Software issue reported by employee
+TKT0235,2026-01-20 20:49:27,2026-01-20 22:32:27,2026-01-23 13:49:27,2026-01-23 13:49:27,2026-01-23 15:49:27,Medium,Hardware,Closed,Service Desk,Agent_05,0,Hardware issue reported by employee
+TKT0236,2026-08-31 01:01:57,2026-08-31 02:41:57,2026-09-01 21:01:57,2026-09-01 21:01:57,2026-09-01 23:28:57,Medium,Network,Closed,Infrastructure,Agent_13,0,Network issue reported by employee
+TKT0237,2026-02-26 00:40:09,2026-02-26 00:54:09,2026-02-26 18:40:09,2026-02-26 18:40:09,2026-02-26 20:10:09,High,Access Management,Closed,Application Support,Agent_09,0,Access Management issue reported by employee
+TKT0238,2026-06-27 11:26:31,2026-06-27 12:52:31,2026-06-28 08:26:31,2026-06-28 21:26:31,2026-06-29 00:08:31,High,Access Management,Closed,Infrastructure,Agent_10,1,Access Management issue reported by employee
+TKT0239,2026-05-11 15:13:40,2026-05-11 16:34:40,2026-05-14 04:13:40,2026-05-14 04:13:40,,Medium,Access Management,Resolved,IT Support,Agent_06,0,Access Management issue reported by employee
+TKT0240,2026-05-09 15:22:36,2026-05-09 18:32:36,2026-05-13 08:22:36,2026-05-13 08:22:36,,Medium,Email,Resolved,IT Support,Agent_10,0,Email issue reported by employee
+TKT0241,2026-07-04 07:30:05,2026-07-04 10:02:05,,,,High,Printer,Open,Network Operations,Agent_12,0,Printer issue reported by employee
+TKT0242,2026-01-20 22:39:53,2026-01-21 02:02:53,2026-01-22 23:39:53,2026-01-22 23:39:53,,Medium,Hardware,Resolved,Network Operations,Agent_14,0,Hardware issue reported by employee
+TKT0243,2026-09-22 08:50:04,2026-09-22 08:59:04,,,,High,Access Management,Pending,Application Support,Agent_06,0,Access Management issue reported by employee
+TKT0244,2026-06-12 15:18:55,2026-06-12 17:59:55,2026-06-15 04:18:55,2026-06-15 04:18:55,2026-06-15 04:38:55,High,Printer,Closed,Network Operations,Agent_09,0,Printer issue reported by employee
+TKT0245,2026-03-22 12:33:53,2026-03-22 13:22:53,2026-03-24 23:33:53,2026-03-24 23:33:53,2026-03-25 01:54:53,Medium,Printer,Closed,Infrastructure,Agent_09,0,Printer issue reported by employee
+TKT0246,2026-05-18 14:11:38,2026-05-18 17:13:38,,,,Medium,Security,Open,Infrastructure,Agent_10,0,Security issue reported by employee
+TKT0247,2026-07-08 00:53:08,2026-07-08 02:14:08,2026-07-09 13:53:08,2026-07-09 13:53:08,2026-07-09 14:51:08,High,Hardware,Closed,Application Support,Agent_06,0,Hardware issue reported by employee
+TKT0248,2026-07-06 08:05:31,2026-07-06 10:36:31,,,,Medium,Security,Open,Service Desk,Agent_07,0,Security issue reported by employee
+TKT0249,2026-06-03 05:18:32,2026-06-03 06:36:32,,,,Low,Security,Open,IT Support,Agent_06,0,Security issue reported by employee
+TKT0250,2026-06-21 19:14:39,2026-06-21 21:36:39,2026-06-23 06:14:39,2026-06-23 06:14:39,2026-06-23 08:42:39,Medium,Printer,Closed,Infrastructure,Agent_03,0,Printer issue reported by employee
+TKT0251,2026-02-12 10:03:55,2026-02-12 13:59:55,2026-02-15 06:03:55,2026-02-15 06:03:55,2026-02-15 07:05:55,Medium,Access Management,Closed,Network Operations,Agent_01,0,Access Management issue reported by employee
+TKT0252,2026-02-08 21:54:45,2026-02-08 22:34:45,2026-02-08 22:54:45,2026-02-08 22:54:45,2026-02-09 01:19:45,Medium,Printer,Closed,Network Operations,Agent_07,0,Printer issue reported by employee
+TKT0253,2026-09-11 13:24:06,2026-09-11 14:42:06,2026-09-13 07:24:06,2026-09-13 07:24:06,2026-09-13 08:42:06,Low,Email,Closed,IT Support,Agent_15,0,Email issue reported by employee
+TKT0254,2026-10-26 13:02:10,2026-10-26 16:44:10,2026-10-26 18:02:10,2026-10-26 18:02:10,2026-10-26 18:51:10,High,Access Management,Closed,Application Support,Agent_15,0,Access Management issue reported by employee
+TKT0255,2026-03-10 06:28:10,2026-03-10 08:39:10,,,,Low,Network,Pending,Network Operations,Agent_15,0,Network issue reported by employee
+TKT0256,2026-10-18 21:12:56,2026-10-18 23:42:56,,,,Low,Software,In Progress,Service Desk,Agent_02,0,Software issue reported by employee
+TKT0257,2026-05-11 02:49:07,2026-05-11 03:28:07,2026-05-13 19:49:07,2026-05-13 19:49:07,,High,Printer,Resolved,Application Support,Agent_05,0,Printer issue reported by employee
+TKT0258,2026-03-16 21:07:56,2026-03-16 22:17:56,2026-03-17 21:07:56,2026-03-17 21:07:56,2026-03-17 21:15:56,Low,Software,Closed,Infrastructure,Agent_13,0,Software issue reported by employee
+TKT0259,2026-04-25 13:49:31,2026-04-25 16:37:31,2026-04-27 17:49:31,2026-04-27 17:49:31,2026-04-27 19:43:31,Medium,Security,Closed,Service Desk,Agent_06,0,Security issue reported by employee
+TKT0260,2026-02-03 16:27:16,2026-02-03 17:54:16,2026-02-05 00:27:16,2026-02-05 00:27:16,2026-02-05 00:33:16,Medium,Network,Closed,Infrastructure,Agent_07,0,Network issue reported by employee
+TKT0261,2026-04-02 11:13:01,2026-04-02 14:23:01,,,,Medium,Software,Pending,Service Desk,Agent_01,0,Software issue reported by employee
+TKT0262,2026-04-12 13:51:07,2026-04-12 15:55:07,2026-04-14 05:51:07,2026-04-14 05:51:07,2026-04-14 06:36:07,Medium,Printer,Closed,Application Support,Agent_11,0,Printer issue reported by employee
+TKT0263,2026-07-15 03:49:48,2026-07-15 06:37:48,,,,Low,Printer,Open,Infrastructure,Agent_06,0,Printer issue reported by employee
+TKT0264,2026-08-27 16:43:27,2026-08-27 19:23:27,2026-08-29 16:43:27,2026-08-29 16:43:27,2026-08-29 18:34:27,High,Hardware,Closed,Service Desk,Agent_15,0,Hardware issue reported by employee
+TKT0265,2026-07-02 20:26:08,2026-07-02 21:34:08,2026-07-06 12:26:08,2026-07-06 12:26:08,,Low,Security,Resolved,Service Desk,Agent_14,0,Security issue reported by employee
+TKT0266,2026-02-01 19:05:11,2026-02-01 21:34:11,,,,Medium,Access Management,Open,IT Support,Agent_01,0,Access Management issue reported by employee
+TKT0267,2026-08-01 16:27:39,2026-08-01 17:55:39,2026-08-04 11:27:39,2026-08-04 11:27:39,,Low,Hardware,Resolved,Application Support,Agent_02,0,Hardware issue reported by employee
+TKT0268,2026-09-22 04:48:40,2026-09-22 06:47:40,2026-09-22 12:48:40,2026-09-23 03:48:40,2026-09-23 04:26:40,High,Access Management,Closed,Service Desk,Agent_07,1,Access Management issue reported by employee
+TKT0269,2026-06-27 09:40:13,2026-06-27 12:50:13,2026-06-27 12:40:13,2026-06-27 12:40:13,2026-06-27 14:26:13,Medium,Access Management,Closed,Infrastructure,Agent_14,0,Access Management issue reported by employee
+TKT0270,2026-01-02 04:06:22,2026-01-02 07:10:22,2026-01-02 13:06:22,2026-01-02 13:06:22,2026-01-02 15:29:22,Medium,Access Management,Closed,IT Support,Agent_15,0,Access Management issue reported by employee
+TKT0271,2026-01-27 19:18:18,2026-01-27 22:39:18,2026-01-28 13:18:18,2026-01-28 13:18:18,2026-01-28 16:07:18,Low,Email,Closed,Application Support,Agent_06,0,Email issue reported by employee
+TKT0272,2026-05-29 12:58:06,2026-05-29 15:52:06,2026-06-01 10:58:06,2026-06-01 10:58:06,2026-06-01 11:37:06,Medium,Email,Closed,Infrastructure,Agent_02,0,Email issue reported by employee
+TKT0273,2026-03-11 07:29:41,2026-03-11 08:31:41,2026-03-11 08:29:41,2026-03-11 08:29:41,,Low,Email,Resolved,IT Support,Agent_05,0,Email issue reported by employee
+TKT0274,2026-06-29 19:30:32,2026-06-29 20:33:32,2026-07-01 03:30:32,2026-07-01 03:30:32,2026-07-01 05:32:32,Medium,Access Management,Closed,Infrastructure,Agent_03,0,Access Management issue reported by employee
+TKT0275,2026-04-18 01:14:30,2026-04-18 04:08:30,,,,High,Printer,Open,Application Support,Agent_10,0,Printer issue reported by employee
+TKT0276,2026-10-25 12:08:08,2026-10-25 14:45:08,2026-10-25 17:08:08,2026-10-25 17:08:08,2026-10-25 19:07:08,Low,Network,Closed,Service Desk,Agent_11,0,Network issue reported by employee
+TKT0277,2026-10-01 03:06:11,2026-10-01 04:10:11,,,,Low,Hardware,Open,Service Desk,Agent_04,0,Hardware issue reported by employee
+TKT0278,2026-10-20 23:23:03,2026-10-21 00:27:03,2026-10-24 01:23:03,2026-10-25 10:23:03,2026-10-25 12:55:03,Low,Network,Closed,Service Desk,Agent_13,3,Network issue reported by employee
+TKT0279,2026-09-19 04:27:05,2026-09-19 07:21:05,2026-09-21 23:27:05,2026-09-21 23:27:05,2026-09-22 00:28:05,Low,Hardware,Closed,Application Support,Agent_05,0,Hardware issue reported by employee
+TKT0280,2026-04-17 20:37:13,2026-04-17 23:22:13,,,,Critical,Access Management,In Progress,Application Support,Agent_09,0,Access Management issue reported by employee
+TKT0281,2026-07-12 11:31:14,2026-07-12 14:57:14,,,,Critical,Software,Pending,Service Desk,Agent_06,0,Software issue reported by employee
+TKT0282,2026-09-28 10:03:53,2026-09-28 12:25:53,2026-09-30 23:03:53,2026-09-30 23:03:53,2026-10-01 00:09:53,Medium,Hardware,Closed,Network Operations,Agent_05,0,Hardware issue reported by employee
+TKT0283,2026-10-02 19:05:37,2026-10-02 20:56:37,,,,High,Email,In Progress,Service Desk,Agent_09,0,Email issue reported by employee
+TKT0284,2026-02-22 01:50:06,2026-02-22 03:50:06,2026-02-24 01:50:06,2026-02-24 01:50:06,2026-02-24 02:18:06,Medium,Software,Closed,Service Desk,Agent_12,0,Software issue reported by employee
+TKT0285,2026-03-15 23:25:02,2026-03-16 03:13:02,2026-03-16 09:25:02,2026-03-16 09:25:02,,Critical,Email,Resolved,Network Operations,Agent_13,0,Email issue reported by employee
+TKT0286,2026-10-23 19:31:30,2026-10-23 23:18:30,2026-10-25 14:31:30,2026-10-25 14:31:30,,Medium,Printer,Resolved,Infrastructure,Agent_15,0,Printer issue reported by employee
+TKT0287,2026-01-06 22:55:13,2026-01-07 02:13:13,,,,High,Hardware,Pending,Application Support,Agent_15,0,Hardware issue reported by employee
+TKT0288,2026-04-05 05:07:56,2026-04-05 07:33:56,2026-04-06 23:07:56,2026-04-07 09:07:56,2026-04-07 10:49:56,Medium,Printer,Closed,Application Support,Agent_09,1,Printer issue reported by employee
+TKT0289,2026-09-09 22:31:16,2026-09-10 00:35:16,2026-09-10 11:31:16,2026-09-11 11:31:16,2026-09-11 13:36:16,Medium,Software,Closed,Infrastructure,Agent_15,1,Software issue reported by employee
+TKT0290,2026-03-20 21:17:07,2026-03-21 00:31:07,2026-03-21 16:17:07,2026-03-21 17:17:07,2026-03-21 18:28:07,Medium,Email,Closed,Service Desk,Agent_15,1,Email issue reported by employee
+TKT0291,2026-08-15 19:34:18,2026-08-15 20:37:18,2026-08-17 20:34:18,2026-08-17 20:34:18,2026-08-17 23:04:18,Medium,,Closed,Network Operations,Agent_08,0,Email issue reported by employee
+TKT0292,2026-08-02 20:21:37,2026-08-02 22:31:37,2026-08-06 07:21:37,2026-08-06 07:21:37,2026-08-06 09:31:37,Medium,Printer,Closed,Application Support,Agent_03,0,Printer issue reported by employee
+TKT0293,2026-10-12 13:55:56,2026-10-12 14:47:56,2026-10-15 11:55:56,2026-10-15 11:55:56,2026-10-15 14:44:56,Low,Hardware,Closed,IT Support,Agent_09,0,Hardware issue reported by employee
+TKT0294,2026-01-14 03:15:36,2026-01-14 06:35:36,,,,Low,Network,Pending,IT Support,Agent_07,0,Network issue reported by employee
+TKT0295,2026-02-23 09:30:50,2026-02-23 10:30:50,2026-02-26 02:30:50,2026-02-26 02:30:50,2026-02-26 04:31:50,Low,Hardware,Closed,Infrastructure,Agent_01,0,Hardware issue reported by employee
+TKT0296,2026-08-28 22:38:30,2026-08-28 22:47:30,,,,Medium,Access Management,In Progress,IT Support,Agent_09,0,Access Management issue reported by employee
+TKT0297,2026-08-03 05:41:26,2026-08-03 06:59:26,2026-08-03 08:41:26,2026-08-03 08:41:26,,Medium,Network,Resolved,Service Desk,Agent_14,0,Network issue reported by employee
+TKT0298,2026-09-29 00:31:04,2026-09-29 04:31:04,,,,Medium,Security,Pending,IT Support,Agent_09,0,Security issue reported by employee
+TKT0299,2026-02-27 19:49:30,2026-02-27 21:02:30,2026-03-01 22:49:30,2026-03-01 22:49:30,,High,Access Management,Resolved,IT Support,Agent_06,0,Access Management issue reported by employee
+TKT0300,2026-06-07 16:26:59,2026-06-07 19:26:59,,,,Medium,Hardware,Pending,IT Support,Agent_11,0,Hardware issue reported by employee
+TKT0301,2026-09-10 09:27:19,2026-09-10 11:33:19,2026-09-10 17:27:19,2026-09-10 17:27:19,2026-09-10 20:15:19,Low,Network,Closed,IT Support,Agent_12,0,Network issue reported by employee
+TKT0302,2026-03-08 13:24:38,2026-03-08 15:53:38,2026-03-09 02:24:38,2026-03-09 02:24:38,2026-03-09 04:44:38,High,Security,Closed,IT Support,Agent_04,0,Security issue reported by employee
+TKT0303,2026-03-24 02:32:59,2026-03-24 02:48:59,,,,Low,Printer,In Progress,IT Support,Agent_11,0,Printer issue reported by employee
+TKT0304,2026-04-19 21:15:57,2026-04-20 00:57:57,2026-04-21 14:15:57,2026-04-21 14:15:57,,Low,Access Management,Resolved,IT Support,Agent_04,0,Access Management issue reported by employee
+TKT0305,2026-08-16 23:34:23,2026-08-16 23:58:23,,,,High,Security,Open,Infrastructure,Agent_03,0,Security issue reported by employee
+TKT0306,2026-08-08 00:28:17,2026-08-08 02:51:17,,,,High,Security,In Progress,Infrastructure,Agent_07,0,Security issue reported by employee
+TKT0307,2026-10-21 10:47:19,2026-10-21 13:00:19,,,,Medium,Security,Pending,Infrastructure,Agent_01,0,Security issue reported by employee
+TKT0308,2026-02-07 22:29:51,2026-02-08 01:11:51,2026-02-11 03:29:51,2026-02-11 03:29:51,2026-02-11 05:15:51,Medium,Security,Closed,Infrastructure,Agent_01,0,Security issue reported by employee
+TKT0309,2026-09-04 06:27:15,2026-09-04 08:08:15,2026-09-06 14:27:15,2026-09-06 14:27:15,2026-09-06 15:19:15,High,Email,Closed,Service Desk,Agent_11,0,Email issue reported by employee
+TKT0310,2026-05-28 14:32:04,2026-05-28 14:55:04,2026-05-29 01:32:04,2026-05-29 01:32:04,2026-05-29 02:45:04,High,Access Management,Closed,Network Operations,Agent_07,0,Access Management issue reported by employee
+TKT0311,2026-10-04 09:18:42,2026-10-04 09:50:42,,,,Low,Hardware,Open,IT Support,Agent_01,0,Hardware issue reported by employee
+TKT0312,2026-04-30 17:15:39,2026-04-30 18:07:39,2026-05-03 01:15:39,2026-05-03 01:15:39,2026-05-03 03:14:39,Medium,Security,Closed,Service Desk,Agent_09,0,Security issue reported by employee
+TKT0313,2026-07-19 00:17:41,2026-07-19 02:54:41,2026-07-22 05:17:41,2026-07-22 05:17:41,2026-07-22 06:45:41,Medium,,Closed,Application Support,Agent_01,0,Network issue reported by employee
+TKT0314,2026-04-24 08:12:52,2026-04-24 12:08:52,2026-04-25 16:12:52,2026-04-26 11:12:52,2026-04-26 13:30:52,Medium,Security,Closed,Network Operations,Agent_11,1,Security issue reported by employee
+TKT0315,2026-05-28 20:40:46,2026-05-28 21:01:46,2026-05-29 18:40:46,2026-05-29 18:40:46,2026-05-29 20:36:46,High,Software,Closed,Infrastructure,Agent_07,0,Software issue reported by employee
+TKT0316,2026-04-27 09:53:36,2026-04-27 13:02:36,2026-04-30 18:53:36,2026-05-01 10:53:36,2026-05-01 13:30:36,Medium,Network,Closed,Service Desk,Agent_04,1,Network issue reported by employee
+TKT0317,2026-06-27 19:34:47,2026-06-27 23:14:47,2026-07-01 03:34:47,2026-07-01 03:34:47,2026-07-01 05:16:47,High,Software,Closed,Infrastructure,Agent_08,0,Software issue reported by employee
+TKT0318,2026-05-10 23:58:03,2026-05-11 00:37:03,,,,,Security,In Progress,Infrastructure,Agent_06,0,Security issue reported by employee
+TKT0319,2026-08-23 06:20:11,2026-08-23 08:06:11,2026-08-24 23:20:11,2026-08-24 23:20:11,2026-08-25 00:39:11,Low,Hardware,Closed,Application Support,Agent_10,0,Hardware issue reported by employee
+TKT0320,2026-10-31 16:31:45,2026-10-31 18:09:45,2026-11-01 07:31:45,2026-11-01 07:31:45,2026-11-01 10:00:45,High,Email,Closed,Network Operations,Agent_10,0,Email issue reported by employee
+TKT0321,2026-07-31 21:37:54,2026-07-31 23:40:54,2026-08-02 00:37:54,2026-08-03 06:37:54,,High,Security,Resolved,Infrastructure,Agent_14,2,Security issue reported by employee
+TKT0322,2026-09-27 01:41:34,2026-09-27 03:53:34,,,,Critical,Security,Open,Network Operations,Agent_11,0,Security issue reported by employee
+TKT0323,2026-04-28 14:36:17,2026-04-28 16:17:17,2026-04-29 00:36:17,2026-04-29 00:36:17,2026-04-29 02:35:17,High,Printer,Closed,Service Desk,Agent_08,0,Printer issue reported by employee
+TKT0324,2026-08-15 02:54:27,2026-08-15 04:46:27,,,,Medium,Access Management,Pending,Service Desk,Agent_01,0,Access Management issue reported by employee
+TKT0325,2026-05-20 15:03:27,2026-05-20 15:29:27,2026-05-21 05:03:27,2026-05-21 05:03:27,,Medium,Security,Resolved,Network Operations,Agent_11,0,Security issue reported by employee
+TKT0326,2026-09-16 03:23:45,2026-09-16 06:13:45,2026-09-19 18:23:45,2026-09-19 18:23:45,,Medium,Printer,Resolved,Application Support,Agent_13,0,Printer issue reported by employee
+TKT0327,2026-05-09 18:42:18,2026-05-09 19:43:18,2026-05-12 12:42:18,2026-05-12 12:42:18,2026-05-12 14:59:18,Low,Email,Closed,Service Desk,Agent_10,0,Email issue reported by employee
+TKT0328,2026-09-25 01:29:48,2026-09-25 04:27:48,2026-09-28 05:29:48,2026-09-28 05:29:48,2026-09-28 07:42:48,Medium,Email,Closed,Network Operations,Agent_06,0,Email issue reported by employee
+TKT0329,2026-01-10 12:56:25,2026-01-10 13:30:25,2026-01-11 07:56:25,2026-01-12 07:56:25,2026-01-12 09:20:25,Medium,Software,Closed,Infrastructure,Agent_08,2,Software issue reported by employee
+TKT0330,2026-03-22 08:08:35,2026-03-22 11:11:35,2026-03-24 18:08:35,2026-03-24 18:08:35,2026-03-24 19:34:35,Medium,Software,Closed,IT Support,Agent_05,0,Software issue reported by employee
+TKT0331,2026-01-18 08:28:34,2026-01-18 09:00:34,2026-01-21 23:28:34,2026-01-21 23:28:34,2026-01-22 00:15:34,Low,Network,Closed,Network Operations,Agent_09,0,Network issue reported by employee
+TKT0332,2026-03-09 18:01:19,2026-03-09 19:05:19,2026-03-11 22:01:19,2026-03-13 16:01:19,,Medium,Software,Resolved,Network Operations,Agent_03,2,Software issue reported by employee
+TKT0333,2026-09-06 17:41:44,2026-09-06 18:36:44,2026-09-09 03:41:44,2026-09-09 03:41:44,2026-09-09 06:17:44,Medium,Email,Closed,Application Support,Agent_07,0,Email issue reported by employee
+TKT0334,INVALID_DATE,2026-01-02 20:56:38,2026-01-03 02:28:38,2026-01-03 02:28:38,2026-01-03 05:00:38,Medium,Hardware,Closed,IT Support,Agent_13,0,Hardware issue reported by employee
+TKT0335,2026-07-28 12:10:05,2026-07-28 15:06:05,2026-07-31 03:10:05,2026-07-31 03:10:05,2026-07-31 05:30:05,High,Software,Closed,Infrastructure,Agent_10,0,Software issue reported by employee
+TKT0336,2026-05-31 22:22:49,2026-06-01 00:24:49,2026-06-04 06:22:49,2026-06-04 06:22:49,2026-06-04 07:11:49,Medium,Access Management,Closed,Infrastructure,Agent_15,0,Access Management issue reported by employee
+TKT0337,2026-08-27 15:24:38,2026-08-27 16:47:38,2026-08-28 06:24:38,2026-08-28 06:24:38,2026-08-28 07:15:38,Medium,Printer,Closed,Infrastructure,Agent_12,0,Printer issue reported by employee
+TKT0338,2026-02-24 21:33:25,2026-02-24 23:26:25,2026-02-25 21:33:25,2026-02-25 21:33:25,,Medium,Email,Resolved,Application Support,Agent_11,0,Email issue reported by employee
+TKT0339,2026-07-28 16:44:16,2026-07-28 17:31:16,,,,Medium,Printer,Pending,Application Support,Agent_05,0,Printer issue reported by employee
+TKT0340,2026-02-24 11:39:30,2026-02-24 13:15:30,2026-02-24 13:39:30,2026-02-24 13:39:30,2026-02-24 15:48:30,High,Security,Closed,Network Operations,Agent_04,0,Security issue reported by employee
+TKT0341,2026-05-30 02:37:08,2026-05-30 04:47:08,2026-06-01 08:37:08,2026-06-01 08:37:08,,Low,Access Management,Resolved,Application Support,Agent_08,0,Access Management issue reported by employee
+TKT0342,2026-03-06 22:54:55,2026-03-06 23:07:55,,,,High,Network,Open,Infrastructure,Agent_04,0,Network issue reported by employee
+TKT0343,2026-07-28 18:52:31,2026-07-28 22:13:31,2026-07-31 10:52:31,2026-07-31 10:52:31,2026-07-31 13:17:31,High,Security,Closed,Service Desk,Agent_02,0,Security issue reported by employee
+TKT0344,2026-08-11 10:04:54,2026-08-11 12:27:54,2026-08-11 16:04:54,2026-08-14 16:04:54,,High,Security,Resolved,Application Support,Agent_09,3,Security issue reported by employee
+TKT0345,2026-03-26 20:57:30,2026-03-26 22:05:30,,,,Low,Network,Open,Infrastructure,Agent_14,0,Network issue reported by employee
+TKT0346,2026-01-13 12:24:32,2026-01-13 16:10:32,,,,,Software,In Progress,IT Support,Agent_13,0,Software issue reported by employee
+TKT0347,2026-04-03 00:29:50,2026-04-03 03:35:50,2026-04-06 07:29:50,2026-04-06 07:29:50,,High,Printer,Resolved,Application Support,Agent_03,0,Printer issue reported by employee
+TKT0348,2026-08-28 06:56:43,2026-08-28 09:26:43,,,,High,Hardware,Open,Infrastructure,Agent_09,0,Hardware issue reported by employee
+TKT0349,2026-04-20 03:54:08,2026-04-20 05:13:08,2026-04-23 05:54:08,2026-04-23 05:54:08,2026-04-23 07:07:08,Medium,Hardware,Closed,Service Desk,Agent_15,0,Hardware issue reported by employee
+TKT0350,2026-09-21 19:31:42,2026-09-21 23:31:42,,,,Low,Hardware,Pending,IT Support,Agent_05,0,Hardware issue reported by employee
+TKT0351,2026-09-12 17:23:47,2026-09-12 18:50:47,2026-09-14 01:23:47,2026-09-14 01:23:47,2026-09-14 04:21:47,High,Security,Closed,Application Support,Agent_08,0,Security issue reported by employee
+TKT0352,2026-02-25 05:08:08,2026-02-25 05:32:08,2026-02-28 15:08:08,2026-02-28 15:08:08,,Medium,Software,Resolved,IT Support,Agent_07,0,Software issue reported by employee
+TKT0353,2026-07-20 05:51:57,2026-07-20 08:00:57,,,,Medium,Printer,Pending,Infrastructure,Agent_10,0,Printer issue reported by employee
+TKT0354,2026-01-01 23:03:02,2026-01-02 01:05:02,,,,Low,Security,Open,Infrastructure,Agent_14,0,Security issue reported by employee
+TKT0355,2026-01-25 14:17:05,2026-01-25 15:16:05,2026-01-28 06:17:05,2026-01-28 06:17:05,2026-01-28 07:30:05,Low,Email,Closed,Infrastructure,Agent_14,0,Email issue reported by employee
+TKT0356,2026-04-21 03:16:44,2026-04-21 06:42:44,2026-04-22 23:16:44,2026-04-23 21:16:44,2026-04-23 21:33:44,Medium,Access Management,Closed,IT Support,Agent_02,1,Access Management issue reported by employee
+TKT0357,2026-09-01 04:24:58,2026-09-01 05:09:58,2026-09-03 13:24:58,2026-09-04 04:24:58,2026-09-04 04:29:58,Low,Email,Closed,Application Support,Agent_04,1,Email issue reported by employee
+TKT0358,2026-09-25 10:08:29,2026-09-25 13:57:29,2026-09-26 22:08:29,2026-09-27 01:08:29,2026-09-27 04:00:29,Low,,Closed,Infrastructure,Agent_05,1,Printer issue reported by employee
+TKT0359,2026-02-02 00:12:54,2026-02-02 01:35:54,2026-02-05 18:12:54,2026-02-05 18:12:54,2026-02-05 19:16:54,Medium,Printer,Closed,Application Support,Agent_11,0,Printer issue reported by employee
+TKT0360,2026-02-05 10:02:16,2026-02-05 12:38:16,2026-02-06 15:02:16,2026-02-06 15:02:16,2026-02-06 17:19:16,Medium,Network,Closed,Application Support,Agent_01,0,Network issue reported by employee
+TKT0361,2026-01-04 03:08:54,2026-01-04 06:10:54,2026-01-04 20:08:54,2026-01-05 12:08:54,2026-01-05 12:31:54,Medium,Security,Closed,Network Operations,Agent_07,1,Security issue reported by employee
+TKT0362,2026-02-04 16:37:33,2026-02-04 17:58:33,2026-02-05 10:37:33,2026-02-05 10:37:33,2026-02-05 12:19:33,Medium,Network,Closed,Network Operations,Agent_11,0,Network issue reported by employee
+TKT0363,2026-09-20 23:22:30,2026-09-21 00:09:30,2026-09-23 08:22:30,2026-09-23 08:22:30,,High,Access Management,Resolved,Infrastructure,Agent_12,0,Access Management issue reported by employee
+TKT0364,2026-03-24 17:49:14,2026-03-24 19:47:14,,,,Medium,Hardware,In Progress,Network Operations,Agent_02,0,Hardware issue reported by employee
+TKT0365,2026-02-09 00:24:09,2026-02-09 02:18:09,2026-02-10 17:24:09,2026-02-10 17:24:09,,High,Network,Resolved,Network Operations,Agent_04,0,Network issue reported by employee
+TKT0366,2026-04-18 13:31:32,2026-04-18 16:11:32,2026-04-20 02:31:32,2026-04-20 02:31:32,,Medium,Hardware,Resolved,IT Support,Agent_14,0,Hardware issue reported by employee
+TKT0367,2026-09-13 16:46:58,2026-09-13 20:02:58,2026-09-15 19:46:58,2026-09-15 19:46:58,2026-09-15 21:06:58,Low,Hardware,Closed,IT Support,Agent_13,0,Hardware issue reported by employee
+TKT0368,2026-04-03 22:49:13,2026-04-03 23:12:13,2026-04-06 18:49:13,2026-04-06 18:49:13,2026-04-06 18:57:13,Medium,Network,Closed,Infrastructure,Agent_15,0,Network issue reported by employee
+TKT0369,2026-05-03 21:44:20,2026-05-04 00:08:20,,,,High,Security,In Progress,Network Operations,Agent_13,0,Security issue reported by employee
+TKT0370,2026-07-02 22:10:28,2026-07-02 22:18:28,2026-07-04 08:10:28,2026-07-04 08:10:28,2026-07-04 09:10:28,Low,Security,Closed,IT Support,Agent_15,0,Security issue reported by employee
+TKT0371,2026-01-24 11:36:38,2026-01-24 13:49:38,2026-01-26 17:36:38,2026-01-26 17:36:38,2026-01-26 19:29:38,Low,Email,Closed,Application Support,Agent_02,0,Email issue reported by employee
+TKT0372,2026-09-06 18:14:24,2026-09-06 18:39:24,2026-09-09 12:14:24,2026-09-09 12:14:24,2026-09-09 13:11:24,Medium,Access Management,Closed,Network Operations,Agent_09,0,Access Management issue reported by employee
+TKT0373,2026-05-07 21:32:00,2026-05-08 00:21:00,,,,Medium,Printer,Open,IT Support,Agent_05,0,Printer issue reported by employee
+TKT0374,2026-09-29 08:07:52,2026-09-29 10:03:52,2026-09-29 23:07:52,2026-09-29 23:07:52,2026-09-30 01:08:52,Medium,Security,Closed,Service Desk,Agent_10,0,Security issue reported by employee
+TKT0375,2026-01-22 08:54:14,2026-01-22 09:02:14,2026-01-23 02:54:14,2026-01-23 02:54:14,,Medium,Printer,Resolved,IT Support,Agent_03,0,Printer issue reported by employee
+TKT0376,2026-07-12 18:54:13,2026-07-12 20:05:13,2026-07-13 16:54:13,2026-07-14 04:54:13,2026-07-14 05:31:13,Low,Access Management,Closed,Infrastructure,Agent_12,1,Access Management issue reported by employee
+TKT0377,2026-02-15 20:22:06,2026-02-15 22:41:06,2026-02-16 05:22:06,2026-02-16 05:22:06,2026-02-16 06:34:06,Low,Network,Closed,Service Desk,Agent_11,0,Network issue reported by employee
+TKT0378,2026-01-30 22:20:41,2026-01-31 00:50:41,2026-01-31 20:20:41,2026-01-31 20:20:41,2026-01-31 21:59:41,Medium,Access Management,Closed,Network Operations,Agent_05,0,Access Management issue reported by employee
+TKT0379,2026-10-28 07:56:53,2026-10-28 11:10:53,2026-10-31 01:56:53,2026-10-31 01:56:53,,High,Access Management,Resolved,IT Support,Agent_01,0,Access Management issue reported by employee
+TKT0380,2026-01-05 18:31:59,2026-01-05 19:21:59,2026-01-05 23:31:59,2026-01-06 17:31:59,2026-01-06 20:23:59,High,Email,Closed,Application Support,Agent_04,1,Email issue reported by employee
+TKT0381,2026-05-05 23:24:43,2026-05-06 01:55:43,2026-05-07 23:24:43,2026-05-08 03:24:43,2026-05-08 05:37:43,High,Printer,Closed,IT Support,Agent_03,1,Printer issue reported by employee
+TKT0382,2026-03-28 16:14:07,2026-03-28 18:18:07,,,,Low,Network,Pending,Infrastructure,Agent_13,0,Network issue reported by employee
+TKT0383,2026-05-01 15:54:47,2026-05-01 17:13:47,2026-05-04 16:54:47,2026-05-04 16:54:47,2026-05-04 18:16:47,Medium,Access Management,Closed,Service Desk,Agent_04,0,Access Management issue reported by employee
+TKT0384,2026-06-30 04:06:36,2026-06-30 07:18:36,,,,Medium,Email,Pending,Service Desk,Agent_13,0,Email issue reported by employee
+TKT0385,2026-04-06 04:44:53,2026-04-06 07:31:53,2026-04-09 21:44:53,2026-04-09 21:44:53,2026-04-09 21:51:53,High,Email,Closed,Infrastructure,Agent_01,0,Email issue reported by employee
+TKT0386,2026-10-22 17:43:56,2026-10-22 18:40:56,,,,Medium,Security,Open,Service Desk,Agent_04,0,Security issue reported by employee
+TKT0387,2026-06-13 00:58:02,2026-06-13 02:14:02,,,,,Network,Pending,IT Support,Agent_01,0,Network issue reported by employee
+TKT0388,2026-03-31 21:28:50,2026-03-31 23:30:50,2026-04-01 08:28:50,2026-04-02 03:28:50,2026-04-02 03:57:50,Low,Access Management,Closed,Service Desk,Agent_03,1,Access Management issue reported by employee
+TKT0389,2026-09-05 11:16:50,2026-09-05 14:10:50,2026-09-06 04:16:50,2026-09-06 04:16:50,,Low,Network,Resolved,Network Operations,Agent_05,0,Network issue reported by employee
+TKT0390,2026-04-12 08:36:42,2026-04-12 10:04:42,2026-04-14 01:36:42,2026-04-14 16:36:42,2026-04-14 17:50:42,Low,Security,Closed,Network Operations,Agent_02,1,Security issue reported by employee
+TKT0391,2026-03-20 17:25:07,2026-03-20 18:12:07,2026-03-23 03:25:07,2026-03-23 03:25:07,,High,Security,Resolved,Application Support,Agent_06,0,Security issue reported by employee
+TKT0392,2026-06-07 20:58:17,2026-06-07 22:21:17,,,,High,Software,Pending,Application Support,Agent_05,0,Software issue reported by employee
+TKT0393,2026-02-16 13:40:31,2026-02-16 16:43:31,2026-02-19 19:40:31,2026-02-19 21:40:31,,High,Security,Resolved,Network Operations,Agent_14,1,Security issue reported by employee
+TKT0394,2026-05-08 07:15:30,2026-05-08 09:31:30,2026-05-08 14:15:30,2026-05-08 14:15:30,2026-05-08 17:13:30,High,Printer,Closed,Infrastructure,Agent_05,0,Printer issue reported by employee
+TKT0395,2026-03-09 12:33:53,2026-03-09 14:58:53,,,,Critical,Email,In Progress,Network Operations,Agent_02,0,Email issue reported by employee
+TKT0396,2026-06-29 10:33:18,2026-06-29 14:10:18,2026-06-30 15:33:18,2026-06-30 15:33:18,2026-06-30 16:11:18,High,Security,Closed,Network Operations,Agent_14,0,Security issue reported by employee
+TKT0397,2026-06-05 13:41:35,2026-06-05 16:16:35,,,,Medium,Printer,Pending,Infrastructure,Agent_15,0,Printer issue reported by employee
+TKT0398,2026-01-30 02:55:52,2026-01-30 06:27:52,2026-01-30 19:55:52,2026-01-30 19:55:52,2026-01-30 20:23:52,Critical,Network,Closed,Infrastructure,Agent_02,0,Network issue reported by employee
+TKT0399,2026-01-17 13:57:30,2026-01-17 17:32:30,2026-01-19 16:57:30,2026-01-19 16:57:30,2026-01-19 19:09:30,Low,Network,Closed,IT Support,Agent_07,0,Network issue reported by employee
+TKT0400,2026-09-23 08:00:21,2026-09-23 09:16:21,2026-09-25 18:00:21,2026-09-25 18:00:21,2026-09-25 18:43:21,Medium,Software,Closed,IT Support,Agent_10,0,Software issue reported by employee
+TKT0401,2026-08-29 11:08:37,2026-08-29 13:33:37,2026-09-01 01:08:37,2026-09-01 01:08:37,2026-09-01 01:28:37,Medium,Printer,Closed,IT Support,Agent_05,0,Printer issue reported by employee
+TKT0402,2026-05-29 17:57:40,2026-05-29 19:05:40,2026-06-02 02:57:40,2026-06-02 02:57:40,,High,Hardware,Resolved,Service Desk,Agent_13,0,Hardware issue reported by employee
+TKT0403,2026-01-08 14:01:57,2026-01-08 17:26:57,,,,Low,Security,Open,Application Support,Agent_06,0,Security issue reported by employee
+TKT0404,2026-08-08 16:15:01,2026-08-08 18:52:01,2026-08-09 21:15:01,2026-08-09 21:15:01,2026-08-09 21:27:01,Medium,Email,Closed,Infrastructure,Agent_01,0,Email issue reported by employee
+TKT0405,2026-07-03 04:25:01,2026-07-03 05:10:01,2026-07-03 17:25:01,2026-07-03 17:25:01,,Medium,Security,Resolved,Network Operations,Agent_11,0,Security issue reported by employee
+TKT0406,2026-04-04 15:42:25,2026-04-04 19:02:25,,,,High,Security,Open,Network Operations,Agent_10,0,Security issue reported by employee
+TKT0407,2026-05-31 20:21:37,2026-05-31 21:26:37,,,,Medium,Security,Pending,Service Desk,Agent_06,0,Security issue reported by employee
+TKT0408,2026-10-14 15:38:17,2026-10-14 18:08:17,2026-10-17 16:38:17,2026-10-17 16:38:17,2026-10-17 17:19:17,Medium,Access Management,Closed,Service Desk,Agent_04,0,Access Management issue reported by employee
+TKT0409,2026-07-11 03:53:08,2026-07-11 04:57:08,2026-07-14 09:53:08,2026-07-14 09:53:08,2026-07-14 10:54:08,Medium,Hardware,Closed,IT Support,Agent_09,0,Hardware issue reported by employee
+TKT0410,2026-07-05 15:10:49,2026-07-05 18:18:49,2026-07-06 14:10:49,2026-07-06 14:10:49,2026-07-06 15:37:49,Critical,Access Management,Closed,IT Support,Agent_01,0,Access Management issue reported by employee
+TKT0411,2026-02-27 08:46:32,2026-02-27 12:31:32,,,,Medium,Hardware,Open,Infrastructure,Agent_02,0,Hardware issue reported by employee
+TKT0412,2026-05-26 02:07:06,2026-05-26 03:29:06,2026-05-27 20:07:06,2026-05-27 20:07:06,2026-05-27 20:46:06,Medium,Printer,Closed,Network Operations,Agent_12,0,Printer issue reported by employee
+TKT0413,2026-06-19 15:54:30,2026-06-19 18:22:30,2026-06-23 08:54:30,2026-06-23 08:54:30,,Low,Email,Resolved,Service Desk,Agent_13,0,Email issue reported by employee
+TKT0414,2026-05-19 13:51:18,2026-05-19 17:03:18,,,,High,Access Management,Open,Infrastructure,Agent_03,0,Access Management issue reported by employee
+TKT0415,2026-03-11 00:21:40,2026-03-11 03:43:40,,,,Medium,Printer,Pending,Service Desk,Agent_01,0,Printer issue reported by employee
+TKT0416,2026-03-12 17:07:29,2026-03-12 19:36:29,,,,Medium,Security,Pending,IT Support,Agent_15,0,Security issue reported by employee
+TKT0417,2026-07-12 16:46:47,2026-07-12 18:12:47,2026-07-13 14:46:47,2026-07-13 14:46:47,2026-07-13 17:33:47,High,Printer,Closed,IT Support,Agent_14,0,Printer issue reported by employee
+TKT0418,2026-10-03 08:02:25,2026-10-03 09:14:25,,,,Medium,Printer,In Progress,Network Operations,Agent_04,0,Printer issue reported by employee
+TKT0419,2026-09-27 04:52:09,2026-09-27 05:09:09,,,,Critical,Software,Open,Application Support,Agent_08,0,Software issue reported by employee
+TKT0420,2026-10-12 12:10:56,2026-10-12 13:51:56,,,,Medium,Hardware,In Progress,Infrastructure,Agent_09,0,Hardware issue reported by employee
+TKT0421,2026-05-26 18:29:34,2026-05-26 21:48:34,,,,High,Email,Open,Network Operations,Agent_03,0,Email issue reported by employee
+TKT0422,2026-06-25 06:18:13,2026-06-25 07:29:13,2026-06-25 20:18:13,2026-06-25 20:18:13,2026-06-25 20:41:13,Critical,Security,Closed,Infrastructure,Agent_03,0,Security issue reported by employee
+TKT0423,2026-05-26 19:31:16,2026-05-26 19:59:16,2026-05-28 15:31:16,2026-05-29 11:31:16,,High,Network,Resolved,Service Desk,Agent_15,1,Network issue reported by employee
+TKT0424,2026-07-07 11:25:58,2026-07-07 15:17:58,,,,Medium,Email,Pending,Application Support,Agent_03,0,Email issue reported by employee
+TKT0425,2026-01-21 19:10:32,2026-01-21 21:36:32,,,,High,Hardware,Pending,Service Desk,Agent_05,0,Hardware issue reported by employee
+TKT0426,2026-09-14 13:13:07,2026-09-14 15:38:07,2026-09-17 04:13:07,2026-09-17 04:13:07,2026-09-17 04:57:07,High,Hardware,Closed,IT Support,Agent_06,0,Hardware issue reported by employee
+TKT0427,2026-01-02 11:33:49,2026-01-02 13:40:49,,,,Medium,Software,In Progress,Network Operations,Agent_02,0,Software issue reported by employee
+TKT0428,2026-01-10 23:52:26,2026-01-11 03:33:26,2026-01-11 14:52:26,2026-01-11 14:52:26,2026-01-11 16:15:26,High,,Closed,Application Support,Agent_08,0,Printer issue reported by employee
+TKT0429,2026-07-09 22:42:45,2026-07-09 23:34:45,2026-07-11 22:42:45,2026-07-11 22:42:45,2026-07-12 00:24:45,Low,Software,Closed,Infrastructure,Agent_03,0,Software issue reported by employee
+TKT0430,2026-06-23 02:55:36,2026-06-23 04:08:36,2026-06-26 03:55:36,2026-06-26 03:55:36,2026-06-26 04:15:36,Critical,Email,Closed,Network Operations,Agent_13,0,Email issue reported by employee
+TKT0431,2026-09-28 11:34:47,2026-09-28 13:24:47,2026-10-01 15:34:47,2026-10-01 15:34:47,,Medium,Network,Resolved,Network Operations,Agent_09,0,Network issue reported by employee
+TKT0432,2026-01-24 16:24:34,2026-01-24 19:24:34,2026-01-27 05:24:34,2026-01-28 19:24:34,,Low,Security,Resolved,Network Operations,Agent_08,2,Security issue reported by employee
+TKT0433,2026-04-27 01:30:12,2026-04-27 05:25:12,,,,Critical,Security,Open,Service Desk,Agent_13,0,Security issue reported by employee
+TKT0434,2026-08-10 22:37:48,2026-08-11 00:36:48,2026-08-11 21:37:48,2026-08-12 03:37:48,2026-08-12 04:36:48,Medium,Access Management,Closed,Network Operations,Agent_03,1,Access Management issue reported by employee
+TKT0435,2026-01-17 13:46:05,2026-01-17 16:31:05,2026-01-18 08:46:05,2026-01-20 20:46:05,2026-01-20 21:57:05,Medium,Printer,Closed,Infrastructure,Agent_15,3,Printer issue reported by employee
+TKT0436,2026-10-10 09:05:28,2026-10-10 11:31:28,2026-10-12 03:05:28,2026-10-12 03:05:28,2026-10-12 04:20:28,Low,Network,Closed,Service Desk,Agent_08,0,Network issue reported by employee
+TKT0437,2026-01-05 19:14:20,2026-01-05 19:47:20,2026-01-08 01:14:20,2026-01-08 01:14:20,,Low,Access Management,Resolved,Network Operations,Agent_03,0,Access Management issue reported by employee
+TKT0438,2026-08-09 01:02:17,2026-08-09 01:34:17,,,,Medium,Security,Pending,Service Desk,Agent_13,0,Security issue reported by employee
+TKT0439,2026-02-09 05:17:56,2026-02-09 07:07:56,2026-02-10 15:17:56,2026-02-10 15:17:56,,Low,Security,Resolved,Application Support,Agent_11,0,Security issue reported by employee
+TKT0440,2026-07-08 13:58:41,2026-07-08 14:39:41,2026-07-11 21:58:41,2026-07-11 21:58:41,2026-07-12 00:38:41,Medium,Email,Closed,Application Support,Agent_01,0,Email issue reported by employee
+TKT0441,2026-06-03 17:03:20,2026-06-03 19:09:20,2026-06-05 04:03:20,2026-06-05 04:03:20,,Low,Software,Resolved,Infrastructure,Agent_01,0,Software issue reported by employee
+TKT0442,2026-05-12 05:08:24,2026-05-12 08:52:24,2026-05-15 23:08:24,2026-05-16 21:08:24,2026-05-16 21:38:24,Low,Software,Closed,Network Operations,Agent_03,1,Software issue reported by employee
+TKT0443,2026-04-27 16:40:50,2026-04-27 19:51:50,,,,Low,Email,Open,Application Support,Agent_10,0,Email issue reported by employee
+TKT0444,2026-09-08 17:00:25,2026-09-08 20:14:25,2026-09-11 08:00:25,2026-09-12 01:00:25,2026-09-12 02:40:25,High,Email,Closed,IT Support,Agent_09,1,Email issue reported by employee
+TKT0445,2026-03-03 17:43:50,2026-03-03 21:25:50,2026-03-06 13:43:50,2026-03-06 13:43:50,2026-03-06 16:13:50,Critical,Printer,Closed,IT Support,Agent_03,0,Printer issue reported by employee
+TKT0446,2026-03-16 20:41:07,2026-03-16 22:42:07,,,,Low,Hardware,In Progress,IT Support,Agent_15,0,Hardware issue reported by employee
+TKT0447,2026-05-20 22:56:21,2026-05-21 00:42:21,2026-05-24 08:56:21,2026-05-24 08:56:21,2026-05-24 09:32:21,Medium,Software,Closed,IT Support,Agent_04,0,Software issue reported by employee
+TKT0448,2026-05-25 15:38:30,2026-05-25 18:13:30,2026-05-28 14:38:30,2026-05-29 02:38:30,2026-05-29 04:11:30,Medium,Email,Closed,Network Operations,Agent_14,1,Email issue reported by employee
+TKT0449,2026-04-11 10:53:06,2026-04-11 11:10:06,2026-04-12 07:53:06,2026-04-12 07:53:06,2026-04-12 10:24:06,Medium,Printer,Closed,Network Operations,Agent_14,0,Printer issue reported by employee
+TKT0450,2026-03-27 23:08:29,2026-03-28 01:24:29,2026-03-28 02:08:29,2026-03-28 02:08:29,2026-03-28 05:07:29,Medium,Printer,Closed,IT Support,Agent_08,0,Printer issue reported by employee
+TKT0451,2026-02-21 09:15:24,2026-02-21 11:55:24,,,,Medium,Access Management,Open,Infrastructure,Agent_12,0,Access Management issue reported by employee
+TKT0452,2026-10-03 11:47:26,2026-10-03 13:49:26,,,,Medium,Email,In Progress,Infrastructure,Agent_04,0,Email issue reported by employee
+TKT0453,2026-07-01 05:56:26,2026-07-01 06:27:26,,,,Medium,Access Management,In Progress,IT Support,Agent_09,0,Access Management issue reported by employee
+TKT0454,2026-09-15 05:36:00,2026-09-15 08:16:00,2026-09-16 18:36:00,2026-09-16 18:36:00,2026-09-16 19:57:00,Low,Security,Closed,IT Support,Agent_08,0,Security issue reported by employee
+TKT0455,2026-01-25 19:00:16,2026-01-25 20:11:16,2026-01-29 07:00:16,2026-01-30 06:00:16,,Medium,Software,Resolved,Infrastructure,Agent_04,1,Software issue reported by employee
+TKT0456,2026-02-28 05:26:32,2026-02-28 08:56:32,,,,Medium,Hardware,In Progress,Service Desk,Agent_07,0,Hardware issue reported by employee
+TKT0457,2026-09-14 12:35:19,2026-09-14 13:55:19,,,,Medium,Hardware,Open,Infrastructure,Agent_15,0,Hardware issue reported by employee
+TKT0458,2026-06-12 13:18:53,2026-06-12 15:49:53,2026-06-13 14:18:53,2026-06-13 14:18:53,2026-06-13 15:50:53,Medium,Printer,Closed,Network Operations,Agent_11,0,Printer issue reported by employee
+TKT0459,2026-07-27 15:09:37,2026-07-27 17:23:37,,,,Medium,Email,In Progress,Infrastructure,Agent_14,0,Email issue reported by employee
+TKT0460,INVALID_DATE,2026-03-08 01:00:25,2026-03-09 10:23:25,2026-03-09 10:23:25,2026-03-09 12:51:25,Low,Access Management,Closed,Network Operations,Agent_11,0,Access Management issue reported by employee
+TKT0461,2026-05-11 08:19:16,,2026-05-13 14:19:16,2026-05-13 14:19:16,2026-05-13 15:48:16,Medium,Hardware,Closed,Infrastructure,Agent_05,0,Hardware issue reported by employee
+TKT0462,2026-08-16 09:54:52,2026-08-16 12:41:52,2026-08-19 12:54:52,2026-08-19 12:54:52,2026-08-19 15:27:52,High,Security,Closed,Service Desk,Agent_02,0,Security issue reported by employee
+TKT0463,2026-07-03 09:24:23,2026-07-03 11:44:23,2026-07-05 00:24:23,2026-07-05 00:24:23,2026-07-05 02:14:23,Low,Access Management,Closed,IT Support,Agent_14,0,Access Management issue reported by employee
+TKT0464,2026-02-28 13:21:25,2026-02-28 17:14:25,2026-03-03 00:21:25,2026-03-03 10:21:25,2026-03-03 11:46:25,,Hardware,Closed,Network Operations,Agent_13,2,Hardware issue reported by employee
+TKT0465,2026-02-01 09:13:02,2026-02-01 09:32:02,,,,Medium,Printer,Pending,IT Support,Agent_08,0,Printer issue reported by employee
+TKT0466,2026-04-17 05:27:52,2026-04-17 07:37:52,2026-04-17 17:27:52,2026-04-17 17:27:52,2026-04-17 18:05:52,High,Security,Closed,Service Desk,Agent_07,0,Security issue reported by employee
+TKT0467,2026-09-04 00:31:54,2026-09-04 00:45:54,,,,Medium,Email,Pending,Service Desk,Agent_04,0,Email issue reported by employee
+TKT0468,2026-10-11 18:14:10,2026-10-11 20:34:10,,,,Medium,Network,In Progress,Network Operations,Agent_01,0,Network issue reported by employee
+TKT0469,2026-09-20 19:44:59,2026-09-20 21:17:59,2026-09-22 11:44:59,2026-09-22 11:44:59,2026-09-22 12:22:59,Critical,Printer,Closed,IT Support,Agent_07,0,Printer issue reported by employee
+TKT0470,2026-07-15 11:26:09,2026-07-15 12:45:09,2026-07-17 22:26:09,2026-07-17 22:26:09,2026-07-18 00:44:09,Medium,Hardware,Closed,Service Desk,Agent_09,0,Hardware issue reported by employee
+TKT0471,2026-05-12 04:51:06,2026-05-12 08:46:06,,,,Medium,Printer,Pending,Application Support,Agent_06,0,Printer issue reported by employee
+TKT0472,2026-10-19 07:35:02,,2026-10-20 00:35:02,2026-10-20 00:35:02,2026-10-20 01:34:02,High,Security,Closed,IT Support,Agent_10,0,Security issue reported by employee
+TKT0473,2026-07-15 23:31:32,2026-07-16 01:12:32,,,,High,Software,Open,Infrastructure,Agent_13,0,Software issue reported by employee
+TKT0474,2026-07-27 16:04:36,2026-07-27 18:56:36,,,,Medium,Access Management,Pending,IT Support,Agent_01,0,Access Management issue reported by employee
+TKT0475,2026-09-25 20:56:01,2026-09-25 23:02:01,2026-09-29 14:56:01,2026-09-29 14:56:01,2026-09-29 15:40:01,High,Email,Closed,Network Operations,Agent_12,0,Email issue reported by employee
+TKT0476,2026-09-24 07:33:37,2026-09-24 09:51:37,2026-09-25 18:33:37,2026-09-25 18:33:37,2026-09-25 21:17:37,Medium,Software,Closed,Service Desk,Agent_12,0,Software issue reported by employee
+TKT0477,2026-02-23 06:27:24,2026-02-23 07:44:24,2026-02-23 21:27:24,2026-02-23 21:27:24,2026-02-23 21:59:24,Medium,Network,Closed,Application Support,Agent_04,0,Network issue reported by employee
+TKT0478,2026-08-25 12:18:29,2026-08-25 13:54:29,,,,High,Software,In Progress,Application Support,Agent_05,0,Software issue reported by employee
+TKT0479,2026-03-04 06:47:25,2026-03-04 08:55:25,,,,Critical,Email,In Progress,Infrastructure,Agent_04,0,Email issue reported by employee
+TKT0480,2026-01-02 01:31:12,2026-01-02 04:27:12,,,,Critical,Network,In Progress,Application Support,Agent_03,0,Network issue reported by employee
+TKT0481,2026-02-04 23:37:52,2026-02-05 00:47:52,,,,Low,Network,Open,Network Operations,Agent_08,0,Network issue reported by employee
+TKT0482,2026-04-25 23:07:36,2026-04-25 23:22:36,2026-04-27 13:07:36,2026-04-27 13:07:36,2026-04-27 14:44:36,High,Network,Closed,Infrastructure,Agent_07,0,Network issue reported by employee
+TKT0483,2026-10-14 19:41:36,2026-10-14 23:24:36,,,,High,Security,Open,Network Operations,Agent_11,0,Security issue reported by employee
+TKT0484,2026-09-09 08:19:42,2026-09-09 09:32:42,,,,High,Software,In Progress,IT Support,Agent_06,0,Software issue reported by employee
+TKT0485,2026-05-14 02:24:26,2026-05-14 06:02:26,2026-05-16 04:24:26,2026-05-16 04:24:26,2026-05-16 06:31:26,High,Email,Closed,Application Support,Agent_11,0,Email issue reported by employee
+TKT0486,2026-03-06 18:29:25,2026-03-06 22:10:25,,,,High,Printer,Open,Network Operations,Agent_02,0,Printer issue reported by employee
+TKT0487,2026-06-11 13:39:33,2026-06-11 14:30:33,,,,,Email,Open,Service Desk,Agent_07,0,Email issue reported by employee
+TKT0488,2026-10-30 14:20:15,2026-10-30 17:31:15,,,,Medium,Network,In Progress,Network Operations,Agent_08,0,Network issue reported by employee
+TKT0489,2026-07-09 13:38:02,2026-07-09 16:30:02,2026-07-11 06:38:02,2026-07-11 06:38:02,2026-07-11 06:46:02,High,Email,Closed,Service Desk,Agent_13,0,Email issue reported by employee
+TKT0490,2026-10-16 19:04:34,2026-10-16 22:52:34,2026-10-18 15:04:34,2026-10-20 01:04:34,2026-10-20 03:22:34,Medium,Access Management,Closed,Service Desk,Agent_02,2,Access Management issue reported by employee
+TKT0491,2026-06-18 02:26:05,2026-06-18 05:15:05,2026-06-20 04:26:05,2026-06-20 04:26:05,2026-06-20 05:09:05,Medium,Hardware,Closed,Service Desk,Agent_15,0,Hardware issue reported by employee
+TKT0492,2026-08-27 00:46:21,2026-08-27 02:51:21,,,,Critical,Printer,Pending,Application Support,Agent_14,0,Printer issue reported by employee
+TKT0493,2026-03-06 05:40:33,2026-03-06 06:56:33,2026-03-06 12:40:33,2026-03-06 12:40:33,2026-03-06 14:54:33,Critical,,Closed,Network Operations,Agent_09,0,Email issue reported by employee
+TKT0494,2026-09-07 20:09:07,2026-09-07 23:39:07,2026-09-10 22:09:07,2026-09-10 22:09:07,2026-09-11 00:08:07,Medium,Security,Closed,IT Support,Agent_14,0,Security issue reported by employee
+TKT0495,2026-07-13 13:56:52,2026-07-13 14:05:52,,,,Medium,Network,Pending,IT Support,Agent_07,0,Network issue reported by employee
+TKT0496,2026-06-10 03:16:25,2026-06-10 05:55:25,2026-06-13 11:16:25,2026-06-13 11:16:25,2026-06-13 14:04:25,Critical,Access Management,Closed,Infrastructure,Agent_15,0,Access Management issue reported by employee
+TKT0497,2026-07-17 10:03:04,2026-07-17 11:41:04,2026-07-17 17:03:04,2026-07-18 09:03:04,,Medium,Printer,Resolved,Application Support,Agent_06,2,Printer issue reported by employee
+TKT0498,2026-08-06 12:59:03,2026-08-06 16:07:03,2026-08-08 22:59:03,2026-08-08 22:59:03,2026-08-08 23:33:03,Low,Access Management,Closed,IT Support,Agent_13,0,Access Management issue reported by employee
+TKT0499,2026-09-13 21:29:19,2026-09-14 00:58:19,2026-09-15 11:29:19,2026-09-15 11:29:19,2026-09-15 13:54:19,High,Software,Closed,Service Desk,Agent_06,0,Software issue reported by employee
+TKT0500,2026-09-30 16:00:34,2026-09-30 19:15:34,2026-10-02 21:00:34,2026-10-03 01:00:34,2026-10-03 02:10:34,High,Hardware,Closed,Service Desk,Agent_04,1,Hardware issue reported by employee
+TKT0501,2026-03-14 20:01:52,2026-03-14 23:26:52,2026-03-15 21:01:52,2026-03-15 21:01:52,2026-03-15 22:32:52,High,,Closed,IT Support,Agent_13,0,Security issue reported by employee
+TKT0502,2026-06-10 23:08:37,2026-06-11 02:30:37,,,,Critical,Printer,In Progress,Application Support,Agent_08,0,Printer issue reported by employee
+TKT0503,2026-09-13 17:15:40,2026-09-13 19:35:40,2026-09-14 00:15:40,2026-09-14 00:15:40,2026-09-14 02:41:40,Medium,Access Management,Closed,Application Support,Agent_14,0,Access Management issue reported by employee
+TKT0504,2026-08-16 05:43:13,2026-08-16 08:45:13,,,,Medium,Access Management,Open,Service Desk,Agent_03,0,Access Management issue reported by employee
+TKT0505,2026-10-11 16:42:13,2026-10-11 20:32:13,2026-10-13 10:42:13,2026-10-13 10:42:13,2026-10-13 12:56:13,Low,Network,Closed,Application Support,Agent_07,0,Network issue reported by employee
+TKT0506,2026-08-25 12:13:57,2026-08-25 13:45:57,2026-08-27 02:13:57,2026-08-27 02:13:57,2026-08-27 04:13:57,Low,Security,Closed,Network Operations,Agent_03,0,Security issue reported by employee
+TKT0507,2026-06-10 07:03:59,2026-06-10 09:28:59,2026-06-12 00:03:59,2026-06-12 23:03:59,2026-06-13 01:29:59,Medium,Printer,Closed,Network Operations,Agent_04,1,Printer issue reported by employee
+TKT0508,2026-03-23 10:39:50,2026-03-23 11:17:50,2026-03-26 22:39:50,2026-03-27 04:39:50,,Medium,Software,Resolved,Service Desk,Agent_09,1,Software issue reported by employee
+TKT0509,2026-09-27 15:27:23,2026-09-27 17:34:23,2026-09-30 18:27:23,2026-09-30 18:27:23,2026-09-30 20:58:23,Medium,Printer,Closed,Application Support,Agent_11,0,Printer issue reported by employee
+TKT0510,2026-10-18 10:38:30,2026-10-18 14:09:30,2026-10-18 12:38:30,2026-10-19 05:38:30,2026-10-19 06:10:30,Low,Access Management,Closed,IT Support,Agent_07,1,Access Management issue reported by employee
+TKT0511,2026-02-26 10:32:35,2026-02-26 11:18:35,2026-02-27 23:32:35,2026-02-27 23:32:35,2026-02-28 02:31:35,Critical,Network,Closed,Infrastructure,Agent_03,0,Network issue reported by employee
+TKT0512,2026-01-25 02:11:16,2026-01-25 03:47:16,2026-01-27 12:11:16,2026-01-27 12:11:16,2026-01-27 12:42:16,Medium,Software,Closed,Service Desk,Agent_14,0,Software issue reported by employee
+TKT0513,2026-09-20 08:21:31,2026-09-20 10:05:31,2026-09-21 15:21:31,2026-09-21 15:21:31,2026-09-21 17:36:31,Medium,Security,Closed,Infrastructure,Agent_12,0,Security issue reported by employee
+TKT0514,2026-09-16 01:31:44,2026-09-16 04:31:44,2026-09-17 18:31:44,2026-09-19 06:31:44,2026-09-19 06:49:44,Critical,Email,Closed,IT Support,Agent_12,2,Email issue reported by employee
+TKT0515,2026-04-08 14:40:08,2026-04-08 18:17:08,,,,High,Security,Open,Network Operations,Agent_15,0,Security issue reported by employee
+TKT0516,2026-09-04 03:20:12,2026-09-04 06:34:12,2026-09-07 09:20:12,2026-09-07 09:20:12,2026-09-07 10:15:12,Medium,Printer,Closed,Network Operations,Agent_05,0,Printer issue reported by employee
+TKT0517,2026-06-24 07:15:29,,2026-06-27 01:15:29,2026-06-27 09:15:29,2026-06-27 10:56:29,High,Printer,Closed,IT Support,Agent_07,2,Printer issue reported by employee
+TKT0518,2026-04-19 09:30:52,2026-04-19 09:36:52,2026-04-21 04:30:52,2026-04-21 19:30:52,2026-04-21 20:14:52,Medium,Hardware,Closed,IT Support,Agent_03,1,Hardware issue reported by employee
+TKT0519,2026-05-06 07:07:47,2026-05-06 10:01:47,,,,Medium,Security,Pending,Infrastructure,Agent_08,0,Security issue reported by employee
+TKT0520,2026-08-11 09:44:11,2026-08-11 10:45:11,,,,Medium,Network,Open,Network Operations,Agent_09,0,Network issue reported by employee
+TKT0521,2026-01-27 11:27:02,2026-01-27 11:55:02,2026-01-29 08:27:02,2026-01-29 08:27:02,2026-01-29 09:28:02,Low,Hardware,Closed,Network Operations,Agent_11,0,Hardware issue reported by employee
+TKT0522,2026-05-09 21:22:42,2026-05-09 23:42:42,2026-05-12 10:22:42,2026-05-12 10:22:42,2026-05-12 12:50:42,Medium,Software,Closed,IT Support,Agent_02,0,Software issue reported by employee
+TKT0523,2026-09-17 18:57:30,2026-09-17 21:41:30,,,,Medium,Hardware,In Progress,Network Operations,Agent_01,0,Hardware issue reported by employee
+TKT0524,2026-09-23 01:50:23,2026-09-23 03:33:23,,,,Low,Email,In Progress,Infrastructure,Agent_09,0,Email issue reported by employee
+TKT0525,2026-10-09 03:56:30,2026-10-09 07:26:30,,,,High,Access Management,In Progress,Service Desk,Agent_08,0,Access Management issue reported by employee
+TKT0526,2026-07-09 01:20:55,2026-07-09 01:49:55,2026-07-09 23:20:55,2026-07-09 23:20:55,2026-07-10 01:42:55,Critical,Printer,Closed,Service Desk,Agent_01,0,Printer issue reported by employee
+TKT0527,2026-09-01 11:26:23,2026-09-01 14:26:23,2026-09-03 18:26:23,2026-09-03 18:26:23,,Critical,Printer,Resolved,IT Support,Agent_04,0,Printer issue reported by employee
+TKT0528,2026-07-28 20:13:57,2026-07-28 20:36:57,,,,Low,Printer,Open,Network Operations,Agent_01,0,Printer issue reported by employee
+TKT0529,2026-06-28 08:17:21,2026-06-28 11:45:21,2026-06-29 17:17:21,2026-06-29 17:17:21,2026-06-29 19:44:21,Medium,Network,Closed,IT Support,Agent_10,0,Network issue reported by employee
+TKT0530,2026-03-30 09:48:39,2026-03-30 11:43:39,2026-04-01 02:48:39,2026-04-01 02:48:39,2026-04-01 02:57:39,Low,Email,Closed,Application Support,Agent_11,0,Email issue reported by employee
+TKT0531,2026-02-15 22:41:22,2026-02-16 01:56:22,,,,Medium,Printer,Open,Service Desk,Agent_01,0,Printer issue reported by employee
+TKT0532,2026-09-30 04:41:38,2026-09-30 08:07:38,,,,Low,Software,Pending,Infrastructure,Agent_10,0,Software issue reported by employee
+TKT0533,2026-02-03 14:17:13,2026-02-03 14:29:13,2026-02-06 03:17:13,2026-02-06 09:17:13,2026-02-06 11:38:13,High,Email,Closed,Network Operations,Agent_03,1,Email issue reported by employee
+TKT0534,2026-10-18 00:15:03,2026-10-18 03:02:03,,,,Medium,Security,In Progress,Network Operations,Agent_05,0,Security issue reported by employee
+TKT0535,2026-09-21 00:47:29,2026-09-21 00:54:29,,,,Low,Security,In Progress,Service Desk,Agent_14,0,Security issue reported by employee
+TKT0536,2026-08-04 13:37:30,2026-08-04 15:59:30,2026-08-07 12:37:30,2026-08-07 12:37:30,2026-08-07 13:03:30,High,Network,Closed,Infrastructure,Agent_04,0,Network issue reported by employee
+TKT0537,2026-10-18 14:37:46,2026-10-18 17:27:46,2026-10-21 08:37:46,2026-10-21 08:37:46,2026-10-21 09:18:46,Medium,Printer,Closed,Network Operations,Agent_03,0,Printer issue reported by employee
+TKT0538,2026-03-27 17:53:34,2026-03-27 21:22:34,2026-03-30 18:53:34,2026-03-30 18:53:34,2026-03-30 19:11:34,Medium,Software,Closed,Service Desk,Agent_08,0,Software issue reported by employee
+TKT0539,2026-09-08 08:48:07,2026-09-08 09:43:07,2026-09-11 11:48:07,2026-09-11 11:48:07,,Medium,Software,Resolved,Application Support,Agent_06,0,Software issue reported by employee
+TKT0540,2026-05-19 16:46:14,2026-05-19 17:08:14,2026-05-20 17:46:14,2026-05-20 17:46:14,2026-05-20 19:12:14,High,Printer,Closed,Application Support,Agent_08,0,Printer issue reported by employee
+TKT0541,2026-05-08 12:24:26,2026-05-08 14:54:26,2026-05-10 11:24:26,2026-05-10 11:24:26,,Medium,Software,Resolved,Infrastructure,Agent_07,0,Software issue reported by employee
+TKT0542,2026-03-07 11:50:03,2026-03-07 14:39:03,,,,Critical,Hardware,Open,Application Support,Agent_05,0,Hardware issue reported by employee
+TKT0543,2026-05-20 14:39:08,2026-05-20 16:38:08,2026-05-22 12:39:08,2026-05-22 12:39:08,2026-05-22 14:02:08,High,Printer,Closed,Application Support,Agent_09,0,Printer issue reported by employee
+TKT0544,2026-02-12 06:23:37,2026-02-12 09:59:37,2026-02-13 00:23:37,2026-02-13 00:23:37,2026-02-13 02:45:37,High,Access Management,Closed,Network Operations,Agent_05,0,Access Management issue reported by employee
+TKT0545,2026-10-12 21:07:52,2026-10-13 00:49:52,,,,Low,Network,Open,Service Desk,Agent_11,0,Network issue reported by employee
+TKT0546,2026-01-13 02:45:04,2026-01-13 06:42:04,2026-01-13 07:45:04,2026-01-13 07:45:04,2026-01-13 10:11:04,Low,Access Management,Closed,Infrastructure,Agent_09,0,Access Management issue reported by employee
+TKT0547,2026-07-29 14:09:19,2026-07-29 18:02:19,2026-08-01 18:09:19,2026-08-01 18:09:19,2026-08-01 19:28:19,Medium,Security,Closed,Network Operations,Agent_08,0,Security issue reported by employee
+TKT0548,2026-07-14 14:48:23,2026-07-14 15:54:23,2026-07-17 21:48:23,2026-07-17 21:48:23,2026-07-18 00:48:23,Medium,Email,Closed,Network Operations,Agent_13,0,Email issue reported by employee
+TKT0549,2026-07-19 16:06:04,2026-07-19 18:59:04,2026-07-20 11:06:04,2026-07-21 11:06:04,2026-07-21 13:14:04,High,Hardware,Closed,Infrastructure,Agent_01,1,Hardware issue reported by employee
+TKT0550,2026-03-26 23:32:31,2026-03-26 23:47:31,2026-03-30 13:32:31,2026-03-30 13:32:31,2026-03-30 14:29:31,Low,Hardware,Closed,Service Desk,Agent_15,0,Hardware issue reported by employee
+TKT0551,2026-05-21 07:06:24,2026-05-21 09:57:24,,,,Medium,Email,In Progress,Infrastructure,Agent_02,0,Email issue reported by employee
+TKT0552,2026-10-01 07:17:50,2026-10-01 08:29:50,,,,Low,Printer,In Progress,Service Desk,Agent_09,0,Printer issue reported by employee
+TKT0553,2026-08-10 10:16:40,2026-08-10 14:10:40,2026-08-10 20:16:40,2026-08-10 20:16:40,2026-08-10 22:33:40,High,Printer,Closed,Infrastructure,Agent_07,0,Printer issue reported by employee
+TKT0554,2026-03-28 13:34:17,2026-03-28 17:01:17,,,,Medium,Software,Open,Application Support,Agent_15,0,Software issue reported by employee
+TKT0555,2026-08-23 15:39:16,2026-08-23 17:55:16,2026-08-27 02:39:16,2026-08-27 02:39:16,2026-08-27 03:55:16,Critical,Hardware,Closed,Network Operations,Agent_03,0,Hardware issue reported by employee
+TKT0556,2026-03-14 14:05:13,2026-03-14 15:08:13,,,,High,Access Management,Open,Application Support,Agent_13,0,Access Management issue reported by employee
+TKT0557,2026-05-09 05:55:04,2026-05-09 08:31:04,2026-05-10 02:55:04,2026-05-10 02:55:04,,Medium,Email,Resolved,Application Support,Agent_01,0,Email issue reported by employee
+TKT0558,2026-04-05 15:10:18,2026-04-05 17:26:18,2026-04-05 21:10:18,2026-04-05 21:10:18,,Critical,Access Management,Resolved,Service Desk,Agent_03,0,Access Management issue reported by employee
+TKT0559,2026-01-22 17:08:15,2026-01-22 19:37:15,2026-01-26 03:08:15,2026-01-26 03:08:15,2026-01-26 03:17:15,High,Hardware,Closed,Infrastructure,Agent_02,0,Hardware issue reported by employee
+TKT0560,2026-03-26 02:47:49,2026-03-26 06:24:49,,,,Medium,Email,In Progress,Application Support,Agent_10,0,Email issue reported by employee
+TKT0561,2026-02-25 10:10:24,2026-02-25 12:25:24,,,,Low,,Open,Infrastructure,Agent_03,0,Security issue reported by employee
+TKT0562,2026-10-09 05:54:36,2026-10-09 07:35:36,2026-10-11 07:54:36,2026-10-11 07:54:36,,Medium,Email,Resolved,Network Operations,Agent_02,0,Email issue reported by employee
+TKT0563,2026-01-07 10:22:29,2026-01-07 13:58:29,,,,High,Security,In Progress,Network Operations,Agent_10,0,Security issue reported by employee
+TKT0564,2026-02-07 09:34:04,2026-02-07 11:55:04,2026-02-10 02:34:04,2026-02-10 06:34:04,,High,Access Management,Resolved,IT Support,Agent_08,1,Access Management issue reported by employee
+TKT0565,2026-09-14 01:59:04,2026-09-14 05:22:04,2026-09-17 16:59:04,2026-09-17 16:59:04,,High,Access Management,Resolved,Application Support,Agent_09,0,Access Management issue reported by employee
+TKT0566,2026-06-13 09:03:33,2026-06-13 12:33:33,2026-06-15 23:03:33,2026-06-15 23:03:33,,Medium,Network,Resolved,Application Support,Agent_06,0,Network issue reported by employee
+TKT0567,2026-08-17 18:19:33,2026-08-17 20:12:33,,,,Low,Security,In Progress,Network Operations,Agent_05,0,Security issue reported by employee
+TKT0568,2026-07-05 07:16:43,2026-07-05 09:40:43,2026-07-07 12:16:43,2026-07-07 12:16:43,2026-07-07 13:26:43,Low,Security,Closed,Network Operations,Agent_01,0,Security issue reported by employee
+TKT0569,2026-10-03 09:44:46,2026-10-03 09:50:46,2026-10-05 10:44:46,2026-10-05 10:44:46,,Medium,Network,Resolved,Network Operations,Agent_12,0,Network issue reported by employee
+TKT0570,2026-05-03 16:25:02,2026-05-03 17:34:02,2026-05-05 02:25:02,2026-05-05 02:25:02,2026-05-05 04:47:02,Medium,Network,Closed,Application Support,Agent_10,0,Network issue reported by employee
+TKT0571,2026-05-23 00:02:59,2026-05-23 02:28:59,2026-05-26 00:02:59,2026-05-26 00:02:59,2026-05-26 02:10:59,Medium,Printer,Closed,Network Operations,Agent_06,0,Printer issue reported by employee
+TKT0572,2026-08-06 03:07:55,2026-08-06 06:30:55,,,,Medium,Software,Pending,Application Support,Agent_12,0,Software issue reported by employee
+TKT0573,2026-02-23 14:53:30,2026-02-23 18:18:30,2026-02-27 08:53:30,2026-02-27 08:53:30,2026-02-27 09:39:30,Low,Printer,Closed,IT Support,Agent_04,0,Printer issue reported by employee
+TKT0574,2026-07-17 10:06:18,2026-07-17 13:06:18,,,,Medium,Software,Open,IT Support,Agent_03,0,Software issue reported by employee
+TKT0575,2026-06-01 02:42:32,2026-06-01 04:47:32,,,,Low,Network,Open,Service Desk,Agent_07,0,Network issue reported by employee
+TKT0576,2026-02-04 05:31:50,2026-02-04 08:41:50,2026-02-06 07:31:50,2026-02-06 07:31:50,2026-02-06 09:18:50,Critical,Hardware,Closed,Service Desk,Agent_11,0,Hardware issue reported by employee
+TKT0577,2026-07-22 08:07:25,2026-07-22 08:56:25,2026-07-25 18:07:25,2026-07-25 18:07:25,2026-07-25 20:18:25,High,Access Management,Closed,Application Support,Agent_01,0,Access Management issue reported by employee
+TKT0578,2026-03-20 08:02:51,2026-03-20 11:27:51,2026-03-23 13:02:51,2026-03-23 13:02:51,2026-03-23 15:17:51,Low,Security,Closed,Service Desk,Agent_12,0,Security issue reported by employee
+TKT0579,2026-03-31 23:19:47,2026-03-31 23:24:47,2026-04-01 20:19:47,2026-04-01 20:19:47,2026-04-01 20:46:47,Medium,Printer,Closed,Infrastructure,Agent_13,0,Printer issue reported by employee
+TKT0580,2026-06-05 02:59:30,2026-06-05 03:07:30,2026-06-05 11:59:30,2026-06-05 11:59:30,2026-06-05 12:27:30,,Email,Closed,Service Desk,Agent_05,0,Email issue reported by employee
+TKT0581,2026-10-10 00:06:11,2026-10-10 01:21:11,2026-10-11 05:06:11,2026-10-12 21:06:11,2026-10-12 22:00:11,Low,Access Management,Closed,Application Support,Agent_15,2,Access Management issue reported by employee
+TKT0582,2026-06-06 21:08:49,2026-06-06 23:36:49,2026-06-07 07:08:49,2026-06-07 07:08:49,2026-06-07 09:21:49,Medium,Software,Closed,Infrastructure,Agent_06,0,Software issue reported by employee
+TKT0583,2026-02-15 10:36:10,2026-02-15 13:08:10,,,,Low,Software,In Progress,Infrastructure,Agent_12,0,Software issue reported by employee
+TKT0584,2026-06-21 22:54:10,2026-06-22 00:25:10,2026-06-24 09:54:10,2026-06-24 09:54:10,2026-06-24 12:53:10,Low,Access Management,Closed,Application Support,Agent_15,0,Access Management issue reported by employee
+TKT0585,2026-08-16 21:37:10,2026-08-17 00:24:10,2026-08-18 02:37:10,2026-08-18 02:37:10,2026-08-18 05:35:10,Low,Email,Closed,Network Operations,Agent_13,0,Email issue reported by employee
+TKT0586,2026-05-03 14:49:24,2026-05-03 18:27:24,2026-05-05 00:49:24,2026-05-05 00:49:24,2026-05-05 01:57:24,Medium,Software,Closed,Infrastructure,Agent_02,0,Software issue reported by employee
+TKT0587,2026-06-04 22:18:10,2026-06-04 23:08:10,2026-06-07 11:18:10,2026-06-07 11:18:10,2026-06-07 12:43:10,,Security,Closed,Infrastructure,Agent_04,0,Security issue reported by employee
+TKT0588,2026-08-11 19:23:21,2026-08-11 21:35:21,2026-08-12 21:23:21,2026-08-13 05:23:21,,High,Printer,Resolved,Network Operations,Agent_14,1,Printer issue reported by employee
+TKT0589,2026-04-14 01:45:26,2026-04-14 03:21:26,,,,High,Hardware,In Progress,Network Operations,Agent_13,0,Hardware issue reported by employee
+TKT0590,2026-02-11 10:24:58,2026-02-11 13:06:58,2026-02-11 11:24:58,2026-02-11 11:24:58,,High,Network,Resolved,Service Desk,Agent_01,0,Network issue reported by employee
+TKT0591,2026-07-07 07:17:16,2026-07-07 11:11:16,2026-07-10 09:17:16,2026-07-11 03:17:16,2026-07-11 05:27:16,Medium,Software,Closed,Network Operations,Agent_13,2,Software issue reported by employee
+TKT0592,2026-07-18 12:06:38,2026-07-18 14:25:38,,,,High,Hardware,Open,Application Support,Agent_08,0,Hardware issue reported by employee
+TKT0593,2026-07-30 00:19:21,2026-07-30 01:08:21,2026-08-01 11:19:21,2026-08-01 11:19:21,2026-08-01 11:54:21,Critical,Software,Closed,Service Desk,Agent_08,0,Software issue reported by employee
+TKT0594,2026-05-03 14:04:58,2026-05-03 14:34:58,2026-05-05 08:04:58,2026-05-05 08:04:58,,Medium,Network,Resolved,Infrastructure,Agent_10,0,Network issue reported by employee
+TKT0595,2026-04-11 20:35:11,2026-04-11 23:16:11,2026-04-13 16:35:11,2026-04-13 16:35:11,2026-04-13 18:13:11,High,Software,Closed,Network Operations,Agent_08,0,Software issue reported by employee
+TKT0596,2026-06-14 15:26:02,2026-06-14 17:13:02,,,,High,Printer,Open,Infrastructure,Agent_08,0,Printer issue reported by employee
+TKT0597,2026-03-11 20:41:20,2026-03-11 23:50:20,2026-03-13 07:41:20,2026-03-13 07:41:20,,Medium,Access Management,Resolved,Network Operations,Agent_09,0,Access Management issue reported by employee
+TKT0598,2026-06-17 20:34:14,2026-06-17 21:17:14,2026-06-20 09:34:14,2026-06-20 11:34:14,2026-06-20 12:24:14,Low,Hardware,Closed,Application Support,Agent_08,2,Hardware issue reported by employee
+TKT0599,2026-02-22 05:22:00,2026-02-22 06:47:00,2026-02-24 20:22:00,2026-02-24 20:22:00,,Low,Security,Resolved,Infrastructure,Agent_05,0,Security issue reported by employee
+TKT0600,2026-08-07 07:30:36,2026-08-07 07:50:36,2026-08-08 11:30:36,2026-08-08 11:30:36,2026-08-08 12:40:36,Low,Network,Closed,Application Support,Agent_14,0,Network issue reported by employee
+TKT0601,2026-09-02 14:44:28,2026-09-02 17:12:28,2026-09-05 14:44:28,2026-09-05 14:44:28,2026-09-05 15:54:28,High,Printer,Closed,Infrastructure,Agent_01,0,Printer issue reported by employee
+TKT0602,2026-06-09 21:53:23,2026-06-10 00:25:23,2026-06-12 23:53:23,2026-06-12 23:53:23,,High,Security,Resolved,Service Desk,Agent_03,0,Security issue reported by employee
+TKT0603,2026-10-31 01:00:28,2026-10-31 04:13:28,2026-11-02 11:00:28,2026-11-02 11:00:28,,High,Software,Resolved,IT Support,Agent_07,0,Software issue reported by employee
+TKT0604,2026-08-27 07:45:39,2026-08-27 10:33:39,,,,High,Printer,Pending,Infrastructure,Agent_07,0,Printer issue reported by employee
+TKT0605,2026-09-03 03:53:40,2026-09-03 04:39:40,,,,Medium,Email,In Progress,Infrastructure,Agent_04,0,Email issue reported by employee
+TKT0606,2026-05-02 17:51:52,2026-05-02 19:37:52,,,,Medium,Software,Open,Infrastructure,Agent_15,0,Software issue reported by employee
+TKT0607,2026-06-22 18:45:12,2026-06-22 20:45:12,,,,Low,Software,Open,Application Support,Agent_03,0,Software issue reported by employee
+TKT0608,2026-03-13 09:56:36,2026-03-13 13:11:36,,,,Low,Hardware,Open,IT Support,Agent_04,0,Hardware issue reported by employee
+TKT0609,2026-03-06 19:43:05,2026-03-06 22:08:05,2026-03-07 02:43:05,2026-03-07 03:43:05,2026-03-07 05:29:05,Medium,Network,Closed,Service Desk,Agent_13,1,Network issue reported by employee
+TKT0610,2026-02-02 07:57:26,2026-02-02 11:48:26,2026-02-04 09:57:26,2026-02-04 09:57:26,2026-02-04 11:21:26,High,Access Management,Closed,Network Operations,Agent_04,0,Access Management issue reported by employee
+TKT0611,2026-10-14 10:52:01,2026-10-14 11:40:01,2026-10-14 14:52:01,2026-10-14 14:52:01,2026-10-14 15:05:01,High,Printer,Closed,Infrastructure,Agent_14,0,Printer issue reported by employee
+TKT0612,2026-05-07 07:05:45,2026-05-07 08:19:45,,,,Low,Email,Pending,Service Desk,Agent_08,0,Email issue reported by employee
+TKT0613,2026-02-22 11:21:43,2026-02-22 13:22:43,2026-02-25 20:21:43,2026-02-25 20:21:43,,Low,Printer,Resolved,Service Desk,Agent_07,0,Printer issue reported by employee
+TKT0614,2026-07-23 06:59:56,2026-07-23 09:22:56,2026-07-24 12:59:56,2026-07-24 12:59:56,2026-07-24 13:26:56,Medium,Access Management,Closed,Application Support,Agent_05,0,Access Management issue reported by employee
+TKT0615,2026-05-23 01:20:51,2026-05-23 04:53:51,2026-05-23 19:20:51,2026-05-23 19:20:51,2026-05-23 20:53:51,Medium,Hardware,Closed,Infrastructure,Agent_08,0,Hardware issue reported by employee
+TKT0616,2026-07-27 19:28:59,2026-07-27 19:35:59,,,,Critical,Email,Pending,Application Support,Agent_13,0,Email issue reported by employee
+TKT0617,2026-04-24 18:14:11,2026-04-24 20:04:11,2026-04-27 18:14:11,2026-04-27 18:14:11,2026-04-27 20:10:11,Medium,Security,Closed,Application Support,Agent_04,0,Security issue reported by employee
+TKT0618,2026-03-05 09:46:55,2026-03-05 10:58:55,2026-03-05 20:46:55,2026-03-05 20:46:55,2026-03-05 22:39:55,Medium,Printer,Closed,Network Operations,Agent_09,0,Printer issue reported by employee
+TKT0619,2026-10-24 22:00:48,2026-10-24 23:17:48,,,,Low,Access Management,Open,Service Desk,Agent_13,0,Access Management issue reported by employee
+TKT0620,2026-04-15 09:36:10,2026-04-15 10:09:10,2026-04-18 19:36:10,2026-04-18 19:36:10,2026-04-18 21:37:10,Medium,Security,Closed,Service Desk,Agent_08,0,Security issue reported by employee
+TKT0621,2026-04-16 16:28:26,,2026-04-19 13:28:26,2026-04-19 13:28:26,2026-04-19 13:38:26,Medium,Email,Closed,Network Operations,Agent_02,0,Email issue reported by employee
+TKT0622,2026-04-20 13:29:53,2026-04-20 13:57:53,2026-04-21 09:29:53,2026-04-21 09:29:53,2026-04-21 09:37:53,High,Printer,Closed,Application Support,Agent_04,0,Printer issue reported by employee
+TKT0623,2026-05-13 18:51:31,2026-05-13 20:54:31,,,,Medium,Security,Open,IT Support,Agent_06,0,Security issue reported by employee
+TKT0624,2026-02-01 03:44:00,2026-02-01 04:07:00,2026-02-04 01:44:00,2026-02-04 01:44:00,2026-02-04 03:49:00,Low,Hardware,Closed,Network Operations,Agent_04,0,Hardware issue reported by employee
+TKT0625,2026-04-08 02:54:34,2026-04-08 06:01:34,2026-04-09 10:54:34,2026-04-10 12:54:34,2026-04-10 14:52:34,Low,Security,Closed,Network Operations,Agent_12,2,Security issue reported by employee
+TKT0626,2026-01-14 00:20:18,2026-01-14 01:18:18,,,,High,Printer,Open,Application Support,Agent_07,0,Printer issue reported by employee
+TKT0627,2026-09-22 15:30:09,2026-09-22 18:45:09,2026-09-25 14:30:09,2026-09-25 14:30:09,2026-09-25 16:48:09,Low,Software,Closed,IT Support,Agent_05,0,Software issue reported by employee
+TKT0628,2026-07-06 21:23:05,2026-07-07 00:18:05,2026-07-08 01:23:05,2026-07-08 01:23:05,2026-07-08 01:56:05,Medium,Hardware,Closed,Network Operations,Agent_11,0,Hardware issue reported by employee
+TKT0629,2026-06-18 14:40:47,2026-06-18 16:26:47,,,,Medium,Hardware,Open,Network Operations,Agent_01,0,Hardware issue reported by employee
+TKT0630,2026-01-17 07:24:23,2026-01-17 09:04:23,2026-01-17 19:24:23,2026-01-17 19:24:23,2026-01-17 20:32:23,Medium,Printer,Closed,Network Operations,Agent_08,0,Printer issue reported by employee
+TKT0631,2026-02-05 11:55:27,2026-02-05 14:40:27,,,,Medium,Software,Pending,IT Support,Agent_01,0,Software issue reported by employee
+TKT0632,2026-05-19 01:39:53,2026-05-19 03:48:53,2026-05-20 07:39:53,2026-05-20 07:39:53,,Medium,Printer,Resolved,Infrastructure,Agent_09,0,Printer issue reported by employee
+TKT0633,2026-09-08 08:32:09,2026-09-08 08:42:09,,,,Low,Security,In Progress,Application Support,Agent_06,0,Security issue reported by employee
+TKT0634,2026-10-09 07:53:22,2026-10-09 09:13:22,2026-10-12 05:53:22,2026-10-12 05:53:22,2026-10-12 08:03:22,High,Network,Closed,Network Operations,Agent_10,0,Network issue reported by employee
+TKT0635,2026-03-14 11:29:13,2026-03-14 15:06:13,,,,Medium,Software,Open,Service Desk,Agent_15,0,Software issue reported by employee
+TKT0636,2026-08-04 08:30:14,2026-08-04 09:42:14,2026-08-07 06:30:14,2026-08-07 06:30:14,2026-08-07 08:08:14,High,Access Management,Closed,Application Support,Agent_01,0,Access Management issue reported by employee
+TKT0637,2026-10-29 08:04:44,2026-10-29 10:47:44,,,,Medium,Email,Open,Infrastructure,Agent_13,0,Email issue reported by employee
+TKT0638,2026-08-29 20:39:28,2026-08-30 00:13:28,2026-08-31 22:39:28,2026-09-01 12:39:28,2026-09-01 14:58:28,High,Printer,Closed,Application Support,Agent_13,2,Printer issue reported by employee
+TKT0639,2026-08-03 04:03:09,2026-08-03 04:36:09,2026-08-03 17:03:09,2026-08-03 17:03:09,2026-08-03 19:21:09,High,Software,Closed,IT Support,Agent_01,0,Software issue reported by employee
+TKT0640,2026-02-20 09:35:01,2026-02-20 10:05:01,2026-02-20 14:35:01,2026-02-20 14:35:01,2026-02-20 17:06:01,High,Network,Closed,Application Support,Agent_11,0,Network issue reported by employee
+TKT0641,2026-07-10 06:17:19,2026-07-10 07:18:19,2026-07-13 12:17:19,2026-07-13 12:17:19,,Medium,Printer,Resolved,IT Support,Agent_01,0,Printer issue reported by employee
+TKT0642,2026-03-23 01:34:48,2026-03-23 01:54:48,2026-03-25 00:34:48,2026-03-25 00:34:48,2026-03-25 03:01:48,Medium,Security,Closed,Application Support,Agent_14,0,Security issue reported by employee
+TKT0643,2026-05-24 07:58:08,2026-05-24 08:13:08,,,,Low,Network,In Progress,IT Support,Agent_14,0,Network issue reported by employee
+TKT0644,2026-04-29 00:35:44,2026-04-29 03:45:44,,,,Critical,Hardware,Pending,Network Operations,Agent_09,0,Hardware issue reported by employee
+TKT0645,2026-05-30 15:32:45,2026-05-30 16:22:45,2026-06-02 15:32:45,2026-06-02 15:32:45,,High,Access Management,Resolved,Service Desk,Agent_07,0,Access Management issue reported by employee
+TKT0646,2026-10-17 18:14:02,2026-10-17 21:18:02,2026-10-21 08:14:02,2026-10-21 08:14:02,,High,Printer,Resolved,Application Support,Agent_15,0,Printer issue reported by employee
+TKT0647,2026-02-10 10:18:16,2026-02-10 13:11:16,2026-02-11 07:18:16,2026-02-11 07:18:16,,High,Hardware,Resolved,Service Desk,Agent_10,0,Hardware issue reported by employee
+TKT0648,2026-06-22 01:10:21,2026-06-22 04:51:21,2026-06-24 01:10:21,2026-06-25 19:10:21,,Low,Software,Resolved,Application Support,Agent_14,3,Software issue reported by employee
+TKT0649,2026-10-09 21:34:37,2026-10-10 00:55:37,2026-10-12 20:34:37,2026-10-12 20:34:37,,Medium,Hardware,Resolved,Infrastructure,Agent_06,0,Hardware issue reported by employee
+TKT0650,2026-06-25 16:42:21,2026-06-25 17:59:21,2026-06-28 21:42:21,2026-06-28 21:42:21,2026-06-28 21:51:21,Medium,Email,Closed,Service Desk,Agent_03,0,Email issue reported by employee
+TKT0651,2026-04-28 05:22:05,2026-04-28 08:44:05,2026-05-01 22:22:05,2026-05-01 22:22:05,2026-05-01 23:37:05,Critical,Hardware,Closed,Service Desk,Agent_09,0,Hardware issue reported by employee
+TKT0652,2026-08-05 01:18:25,,2026-08-05 21:18:25,2026-08-05 21:18:25,2026-08-05 21:58:25,Medium,Access Management,Closed,Infrastructure,Agent_06,0,Access Management issue reported by employee
+TKT0653,2026-08-15 02:05:04,2026-08-15 03:52:04,,,,High,Software,Open,Service Desk,Agent_15,0,Software issue reported by employee
+TKT0654,2026-03-26 10:39:44,2026-03-26 12:48:44,2026-03-30 03:39:44,2026-03-30 03:39:44,2026-03-30 06:11:44,Medium,Printer,Closed,IT Support,Agent_10,0,Printer issue reported by employee
+TKT0655,2026-09-07 10:14:49,2026-09-07 13:38:49,,,,Medium,Printer,Open,IT Support,Agent_15,0,Printer issue reported by employee
+TKT0656,2026-10-27 09:19:22,2026-10-27 09:54:22,2026-10-28 15:19:22,2026-10-29 15:19:22,2026-10-29 18:11:22,Medium,Security,Closed,Service Desk,Agent_15,1,Security issue reported by employee
+TKT0657,2026-01-05 10:34:34,2026-01-05 10:49:34,2026-01-07 03:34:34,2026-01-07 03:34:34,2026-01-07 05:57:34,Medium,Printer,Closed,Service Desk,Agent_03,0,Printer issue reported by employee
+TKT0658,2026-05-07 22:17:29,2026-05-08 00:02:29,2026-05-10 08:17:29,2026-05-10 08:17:29,2026-05-10 10:54:29,Medium,Hardware,Closed,Service Desk,Agent_09,0,Hardware issue reported by employee
+TKT0659,2026-02-04 23:38:02,2026-02-05 01:09:02,,,,High,Software,Open,IT Support,Agent_08,0,Software issue reported by employee
+TKT0660,2026-08-10 22:12:44,2026-08-11 00:25:44,2026-08-13 06:12:44,2026-08-13 06:12:44,2026-08-13 06:50:44,Medium,Access Management,Closed,Network Operations,Agent_08,0,Access Management issue reported by employee
+TKT0661,2026-08-06 05:01:05,2026-08-06 07:43:05,2026-08-09 01:01:05,2026-08-09 01:01:05,,High,Email,Resolved,Network Operations,Agent_04,0,Email issue reported by employee
+TKT0662,2026-01-28 19:46:13,2026-01-28 20:13:13,2026-01-29 10:46:13,2026-01-30 08:46:13,2026-01-30 10:36:13,High,Email,Closed,Application Support,Agent_06,1,Email issue reported by employee
+TKT0663,2026-05-16 06:27:52,2026-05-16 07:50:52,2026-05-17 04:27:52,2026-05-17 04:27:52,,High,Software,Resolved,Infrastructure,Agent_10,0,Software issue reported by employee
+TKT0664,2026-06-21 17:41:48,2026-06-21 18:37:48,2026-06-25 09:41:48,2026-06-25 09:41:48,2026-06-25 11:21:48,Medium,Email,Closed,Network Operations,Agent_13,0,Email issue reported by employee
+TKT0665,2026-10-10 21:59:19,2026-10-11 00:42:19,,,,Low,Network,Open,Network Operations,Agent_14,0,Network issue reported by employee
+TKT0666,2026-04-22 17:25:09,2026-04-22 19:30:09,,,,Critical,Printer,Open,IT Support,Agent_06,0,Printer issue reported by employee
+TKT0667,2026-03-23 04:06:36,2026-03-23 05:17:36,2026-03-26 03:06:36,2026-03-26 03:06:36,2026-03-26 05:14:36,Medium,Hardware,Closed,Service Desk,Agent_12,0,Hardware issue reported by employee
+TKT0668,2026-02-24 21:27:12,2026-02-25 00:21:12,2026-02-27 17:27:12,2026-02-27 17:27:12,2026-02-27 17:43:12,Medium,Printer,Closed,Infrastructure,Agent_03,0,Printer issue reported by employee
+TKT0669,2026-01-24 08:15:58,2026-01-24 10:19:58,2026-01-27 20:15:58,2026-01-27 20:15:58,,High,Security,Resolved,IT Support,Agent_02,0,Security issue reported by employee
+TKT0670,2026-05-31 22:26:07,2026-06-01 02:12:07,,,,Medium,Printer,In Progress,IT Support,Agent_01,0,Printer issue reported by employee
+TKT0671,2026-04-24 14:15:22,2026-04-24 16:30:22,2026-04-25 03:15:22,2026-04-26 01:15:22,2026-04-26 03:24:22,Low,Printer,Closed,Service Desk,Agent_09,2,Printer issue reported by employee
+TKT0672,2026-02-04 04:24:43,2026-02-04 07:31:43,,,,High,Access Management,Pending,IT Support,Agent_01,0,Access Management issue reported by employee
+TKT0673,2026-04-07 01:51:42,2026-04-07 02:36:42,2026-04-07 04:51:42,2026-04-07 04:51:42,2026-04-07 06:24:42,Low,Software,Closed,Infrastructure,Agent_06,0,Software issue reported by employee
+TKT0674,2026-08-31 19:34:30,2026-08-31 20:44:30,2026-09-02 21:34:30,2026-09-02 21:34:30,2026-09-02 21:46:30,Medium,Access Management,Closed,Service Desk,Agent_05,0,Access Management issue reported by employee
+TKT0675,2026-03-29 14:34:59,2026-03-29 16:16:59,2026-04-01 09:34:59,2026-04-01 09:34:59,,High,Email,Resolved,Service Desk,Agent_14,0,Email issue reported by employee
+TKT0676,2026-08-31 22:18:42,2026-08-31 23:42:42,2026-09-04 04:18:42,2026-09-04 04:18:42,2026-09-04 05:47:42,Medium,Email,Closed,Application Support,Agent_09,0,Email issue reported by employee
+TKT0677,2026-02-21 04:12:19,2026-02-21 05:08:19,2026-02-21 22:12:19,2026-02-21 22:12:19,,High,Hardware,Resolved,Infrastructure,Agent_12,0,Hardware issue reported by employee
+TKT0678,2026-10-01 20:20:50,2026-10-01 23:42:50,2026-10-02 15:20:50,2026-10-03 12:20:50,2026-10-03 14:49:50,Low,Hardware,Closed,Network Operations,Agent_06,1,Hardware issue reported by employee
+TKT0679,2026-01-27 08:04:21,2026-01-27 11:54:21,2026-01-28 03:04:21,2026-01-28 03:04:21,2026-01-28 03:16:21,Medium,Printer,Closed,Infrastructure,Agent_15,0,Printer issue reported by employee
+TKT0680,2026-06-10 19:08:02,2026-06-10 23:01:02,2026-06-14 05:08:02,2026-06-15 05:08:02,2026-06-15 06:23:02,Low,Software,Closed,Network Operations,Agent_13,1,Software issue reported by employee
+TKT0681,2026-03-14 23:40:05,2026-03-15 02:22:05,2026-03-16 10:40:05,2026-03-18 02:40:05,2026-03-18 05:10:05,High,Hardware,Closed,Service Desk,Agent_04,2,Hardware issue reported by employee
+TKT0682,2026-08-20 14:29:04,2026-08-20 17:53:04,2026-08-23 04:29:04,2026-08-23 04:29:04,2026-08-23 05:08:04,High,Printer,Closed,Service Desk,Agent_14,0,Printer issue reported by employee
+TKT0683,2026-08-23 20:19:19,2026-08-23 22:29:19,2026-08-26 09:19:19,2026-08-26 14:19:19,2026-08-26 15:05:19,Medium,Printer,Closed,Network Operations,Agent_04,1,Printer issue reported by employee
+TKT0684,2026-01-13 12:24:04,,,,,Medium,Network,Pending,Network Operations,Agent_13,0,Network issue reported by employee
+TKT0685,2026-03-21 10:39:25,2026-03-21 12:07:25,,,,Critical,Email,In Progress,Application Support,Agent_15,0,Email issue reported by employee
+TKT0686,2026-04-06 20:11:31,2026-04-06 21:53:31,2026-04-08 13:11:31,2026-04-08 13:11:31,2026-04-08 14:56:31,Medium,Security,Closed,Service Desk,Agent_12,0,Security issue reported by employee
+TKT0687,2026-08-11 02:48:55,2026-08-11 03:02:55,2026-08-13 21:48:55,2026-08-13 21:48:55,,Medium,Access Management,Resolved,IT Support,Agent_08,0,Access Management issue reported by employee
+TKT0688,2026-06-27 10:37:14,2026-06-27 12:59:14,,,,Low,Network,In Progress,Application Support,Agent_12,0,Network issue reported by employee
+TKT0689,2026-01-16 05:51:05,2026-01-16 06:44:05,,,,Medium,Access Management,Open,Infrastructure,Agent_08,0,Access Management issue reported by employee
+TKT0690,2026-06-04 14:00:02,2026-06-04 15:53:02,,,,Low,Security,In Progress,Infrastructure,Agent_10,0,Security issue reported by employee
+TKT0691,2026-01-22 04:24:42,2026-01-22 04:52:42,2026-01-24 21:24:42,2026-01-24 21:24:42,2026-01-24 21:57:42,Medium,Hardware,Closed,Network Operations,Agent_13,0,Hardware issue reported by employee
+TKT0692,2026-08-16 08:46:05,2026-08-16 10:13:05,2026-08-18 18:46:05,2026-08-18 18:46:05,,Low,Printer,Resolved,IT Support,Agent_03,0,Printer issue reported by employee
+TKT0693,2026-06-26 04:36:39,2026-06-26 05:04:39,,,,Medium,Printer,In Progress,Infrastructure,Agent_06,0,Printer issue reported by employee
+TKT0694,2026-09-26 15:16:25,2026-09-26 15:52:25,,,,Medium,Printer,Open,IT Support,Agent_02,0,Printer issue reported by employee
+TKT0695,2026-10-02 06:30:36,2026-10-02 09:41:36,2026-10-05 00:30:36,2026-10-05 00:30:36,2026-10-05 03:11:36,Medium,Software,Closed,Network Operations,Agent_07,0,Software issue reported by employee
+TKT0696,2026-08-02 17:35:43,2026-08-02 21:23:43,2026-08-06 06:35:43,2026-08-06 06:35:43,2026-08-06 07:18:43,Medium,Security,Closed,Network Operations,Agent_14,0,Security issue reported by employee
+TKT0697,2026-02-26 03:50:18,2026-02-26 07:01:18,2026-02-28 13:50:18,2026-02-28 13:50:18,2026-02-28 15:08:18,High,Printer,Closed,Network Operations,Agent_02,0,Printer issue reported by employee
+TKT0698,2026-02-21 02:19:51,2026-02-21 04:21:51,2026-02-23 18:19:51,2026-02-23 18:19:51,,Low,Network,Resolved,Application Support,Agent_09,0,Network issue reported by employee
+TKT0699,2026-01-03 05:35:56,2026-01-03 07:41:56,2026-01-05 16:35:56,2026-01-05 16:35:56,2026-01-05 18:24:56,Medium,Email,Closed,Application Support,Agent_02,0,Email issue reported by employee
+TKT0700,2026-08-22 11:44:40,2026-08-22 14:29:40,,,,Medium,Hardware,In Progress,Service Desk,Agent_14,0,Hardware issue reported by employee
+TKT0701,2026-03-22 15:19:21,2026-03-22 16:01:21,2026-03-22 20:19:21,2026-03-22 20:19:21,2026-03-22 23:14:21,Critical,Hardware,Closed,Service Desk,Agent_14,0,Hardware issue reported by employee
+TKT0702,2026-08-23 07:01:41,2026-08-23 07:51:41,2026-08-24 04:01:41,2026-08-24 04:01:41,2026-08-24 06:58:41,High,Network,Closed,Infrastructure,Agent_10,0,Network issue reported by employee
+TKT0703,2026-09-14 16:15:49,2026-09-14 18:16:49,2026-09-17 19:15:49,2026-09-17 19:15:49,,Medium,Access Management,Resolved,Infrastructure,Agent_15,0,Access Management issue reported by employee
+TKT0704,2026-01-14 22:03:12,2026-01-15 01:37:12,2026-01-15 07:03:12,2026-01-15 21:03:12,2026-01-15 23:28:12,High,Software,Closed,IT Support,Agent_05,1,Software issue reported by employee
+TKT0705,2026-07-02 20:19:51,2026-07-02 22:09:51,,,,High,Printer,In Progress,Service Desk,Agent_04,0,Printer issue reported by employee
+TKT0706,2026-09-28 05:36:03,2026-09-28 08:22:03,2026-10-01 01:36:03,2026-10-01 01:36:03,2026-10-01 02:03:03,High,Network,Closed,Application Support,Agent_12,0,Network issue reported by employee
+TKT0707,2026-09-25 10:43:23,2026-09-25 13:23:23,,,,Medium,Security,Pending,Infrastructure,Agent_05,0,Security issue reported by employee
+TKT0708,2026-07-24 01:00:04,2026-07-24 03:29:04,2026-07-26 17:00:04,2026-07-26 17:00:04,2026-07-26 19:18:04,Medium,Access Management,Closed,Application Support,Agent_08,0,Access Management issue reported by employee
+TKT0709,2026-03-11 20:51:24,2026-03-11 20:56:24,,,,Low,Hardware,Open,IT Support,Agent_01,0,Hardware issue reported by employee
+TKT0710,2026-06-30 13:02:53,2026-06-30 15:44:53,,,,Medium,Network,Open,Application Support,Agent_07,0,Network issue reported by employee
+TKT0711,2026-01-18 16:01:04,2026-01-18 18:49:04,,,,Medium,Access Management,Open,Network Operations,Agent_12,0,Access Management issue reported by employee
+TKT0712,2026-04-20 08:57:04,2026-04-20 10:24:04,2026-04-20 09:57:04,2026-04-20 09:57:04,2026-04-20 10:31:04,High,Network,Closed,Infrastructure,Agent_06,0,Network issue reported by employee
+TKT0713,2026-06-03 19:26:50,2026-06-03 20:20:50,,,,Medium,Access Management,Pending,Infrastructure,Agent_14,0,Access Management issue reported by employee
+TKT0714,2026-05-12 05:47:59,2026-05-12 08:37:59,,,,Low,Email,In Progress,Network Operations,Agent_08,0,Email issue reported by employee
+TKT0715,2026-03-02 08:18:18,2026-03-02 11:43:18,2026-03-04 13:18:18,2026-03-04 13:18:18,,Medium,Security,Resolved,IT Support,Agent_14,0,Security issue reported by employee
+TKT0716,2026-07-22 08:45:16,2026-07-22 08:54:16,2026-07-23 11:45:16,2026-07-23 11:45:16,,High,Printer,Resolved,Service Desk,Agent_11,0,Printer issue reported by employee
+TKT0717,2026-05-09 19:50:52,2026-05-09 21:06:52,2026-05-09 23:50:52,2026-05-10 21:50:52,2026-05-10 23:31:52,Low,Security,Closed,Service Desk,Agent_14,2,Security issue reported by employee
+TKT0718,2026-03-06 10:56:51,2026-03-06 14:21:51,2026-03-08 02:56:51,2026-03-08 02:56:51,2026-03-08 04:21:51,Medium,Email,Closed,IT Support,Agent_05,0,Email issue reported by employee
+TKT0719,2026-06-10 17:32:38,2026-06-10 18:54:38,2026-06-11 21:32:38,2026-06-12 14:32:38,2026-06-12 15:54:38,High,Hardware,Closed,Network Operations,Agent_02,1,Hardware issue reported by employee
+TKT0720,2026-05-26 07:56:34,2026-05-26 10:10:34,2026-05-26 11:56:34,2026-05-26 11:56:34,2026-05-26 14:04:34,Low,Security,Closed,Service Desk,Agent_03,0,Security issue reported by employee
+TKT0721,2026-03-15 20:54:04,2026-03-16 00:17:04,,,,Medium,Email,Open,Infrastructure,Agent_03,0,Email issue reported by employee
+TKT0722,2026-10-26 20:05:11,2026-10-26 20:43:11,,,,Low,Security,Pending,Network Operations,Agent_12,0,Security issue reported by employee
+TKT0723,2026-01-15 04:41:39,2026-01-15 06:05:39,,,,Medium,Printer,In Progress,IT Support,Agent_11,0,Printer issue reported by employee
+TKT0724,2026-08-19 19:09:42,2026-08-19 21:27:42,2026-08-23 08:09:42,2026-08-23 08:09:42,2026-08-23 09:33:42,Low,Software,Closed,IT Support,Agent_10,0,Software issue reported by employee
+TKT0725,2026-10-22 13:40:29,2026-10-22 14:55:29,2026-10-25 10:40:29,2026-10-25 10:40:29,2026-10-25 12:06:29,Medium,Hardware,Closed,Application Support,Agent_11,0,Hardware issue reported by employee
+TKT0726,2026-02-15 16:35:07,2026-02-15 19:19:07,2026-02-18 16:35:07,2026-02-18 16:35:07,2026-02-18 18:51:07,High,Hardware,Closed,IT Support,Agent_04,0,Hardware issue reported by employee
+TKT0727,2026-07-30 16:44:02,2026-07-30 20:14:02,2026-08-01 05:44:02,2026-08-02 00:44:02,2026-08-02 01:51:02,Medium,Software,Closed,Network Operations,Agent_02,1,Software issue reported by employee
+TKT0728,2026-05-01 22:14:57,2026-05-01 22:26:57,2026-05-04 11:14:57,2026-05-04 11:14:57,,Medium,Software,Resolved,IT Support,Agent_02,0,Software issue reported by employee
+TKT0729,2026-05-29 23:24:28,2026-05-30 03:17:28,2026-06-02 03:24:28,2026-06-02 03:24:28,2026-06-02 06:10:28,Critical,Email,Closed,Application Support,Agent_10,0,Email issue reported by employee
+TKT0730,2026-05-19 02:39:31,2026-05-19 06:11:31,2026-05-21 23:39:31,2026-05-21 23:39:31,2026-05-22 00:04:31,Medium,Security,Closed,Application Support,Agent_10,0,Security issue reported by employee
+TKT0731,2026-02-21 04:25:15,2026-02-21 06:26:15,,,,High,Security,In Progress,Infrastructure,Agent_11,0,Security issue reported by employee
+TKT0732,2026-09-08 06:25:00,2026-09-08 07:06:00,2026-09-11 13:25:00,2026-09-11 22:25:00,2026-09-12 00:03:00,Medium,Email,Closed,Application Support,Agent_03,1,Email issue reported by employee
+TKT0733,2026-09-29 16:52:51,2026-09-29 18:53:51,,,,Low,Software,Open,Application Support,Agent_01,0,Software issue reported by employee
+TKT0734,2026-01-26 09:14:52,2026-01-26 10:31:52,2026-01-28 06:14:52,2026-01-29 02:14:52,2026-01-29 04:46:52,Medium,Software,Closed,Network Operations,Agent_09,1,Software issue reported by employee
+TKT0735,2026-02-09 23:23:51,2026-02-10 02:14:51,,,,Medium,Printer,Open,IT Support,Agent_13,0,Printer issue reported by employee
+TKT0736,2026-04-28 07:56:42,2026-04-28 09:03:42,2026-05-01 06:56:42,2026-05-01 06:56:42,,Medium,Email,Resolved,Network Operations,Agent_08,0,Email issue reported by employee
+TKT0737,2026-05-30 01:25:43,2026-05-30 04:50:43,,,,Critical,Hardware,Open,Application Support,Agent_10,0,Hardware issue reported by employee
+TKT0738,2026-05-13 21:32:34,2026-05-14 00:46:34,2026-05-16 23:32:34,2026-05-16 23:32:34,2026-05-17 01:41:34,,Hardware,Closed,IT Support,Agent_10,0,Hardware issue reported by employee
+TKT0739,2026-08-20 11:49:34,2026-08-20 13:12:34,2026-08-22 15:49:34,2026-08-22 15:49:34,2026-08-22 16:11:34,Medium,Access Management,Closed,Service Desk,Agent_02,0,Access Management issue reported by employee
+TKT0740,2026-09-24 05:24:14,2026-09-24 08:14:14,,,,Low,Security,Open,IT Support,Agent_02,0,Security issue reported by employee
+TKT0741,2026-03-26 12:17:19,2026-03-26 12:22:19,,,,Low,Access Management,In Progress,Network Operations,Agent_11,0,Access Management issue reported by employee
+TKT0742,2026-02-27 22:47:52,2026-02-27 23:42:52,2026-03-01 01:47:52,2026-03-01 01:47:52,2026-03-01 04:46:52,Medium,Software,Closed,Infrastructure,Agent_05,0,Software issue reported by employee
+TKT0743,2026-08-10 11:21:40,2026-08-10 13:17:40,2026-08-12 08:21:40,2026-08-12 11:21:40,2026-08-12 13:55:40,Low,Printer,Closed,IT Support,Agent_10,1,Printer issue reported by employee
+TKT0744,2026-07-18 05:29:43,2026-07-18 09:24:43,,,,Medium,Hardware,In Progress,Service Desk,Agent_01,0,Hardware issue reported by employee
+TKT0745,2026-01-01 07:51:36,2026-01-01 09:08:36,,,,Medium,Security,Pending,IT Support,Agent_04,0,Security issue reported by employee
+TKT0746,INVALID_DATE,2026-06-17 17:40:48,2026-06-19 16:52:48,2026-06-19 16:52:48,,Medium,Email,Resolved,Application Support,Agent_09,0,Email issue reported by employee
+TKT0747,2026-03-24 00:40:35,2026-03-24 04:20:35,2026-03-25 23:40:35,2026-03-25 23:40:35,2026-03-26 01:31:35,Medium,Email,Closed,Network Operations,Agent_05,0,Email issue reported by employee
+TKT0748,2026-09-18 05:28:06,2026-09-18 08:37:06,2026-09-20 20:28:06,2026-09-20 20:28:06,2026-09-20 23:21:06,High,Network,Closed,Application Support,Agent_03,0,Network issue reported by employee
+TKT0749,2026-02-02 21:07:13,2026-02-03 00:33:13,2026-02-06 15:07:13,2026-02-06 15:07:13,2026-02-06 17:46:13,High,Security,Closed,Application Support,Agent_10,0,Security issue reported by employee
+TKT0750,2026-03-11 19:49:58,2026-03-11 21:24:58,2026-03-13 00:49:58,2026-03-13 00:49:58,,Medium,Email,Resolved,Network Operations,Agent_07,0,Email issue reported by employee
+TKT0751,2026-08-23 19:01:52,2026-08-23 21:14:52,,,,Critical,Email,In Progress,Infrastructure,Agent_07,0,Email issue reported by employee
+TKT0752,2026-08-01 02:38:18,2026-08-01 05:43:18,,,,Medium,Network,Pending,Infrastructure,Agent_02,0,Network issue reported by employee
+TKT0753,2026-08-14 08:29:49,2026-08-14 10:48:49,2026-08-15 20:29:49,2026-08-15 20:29:49,2026-08-15 22:33:49,Medium,Printer,Closed,Service Desk,Agent_02,0,Printer issue reported by employee
+TKT0754,2026-07-23 06:02:19,2026-07-23 08:56:19,2026-07-26 20:02:19,2026-07-26 20:02:19,2026-07-26 20:26:19,Low,Network,Closed,Service Desk,Agent_13,0,Network issue reported by employee
+TKT0755,2026-08-14 02:31:43,2026-08-14 02:38:43,,,,Medium,Network,In Progress,Application Support,Agent_08,0,Network issue reported by employee
+TKT0756,2026-07-19 02:21:59,2026-07-19 05:50:59,,,,Low,Access Management,Open,Infrastructure,Agent_05,0,Access Management issue reported by employee
+TKT0757,2026-03-07 01:17:21,2026-03-07 03:46:21,,,,Critical,Access Management,Open,Infrastructure,Agent_01,0,Access Management issue reported by employee
+TKT0758,2026-09-02 09:30:05,2026-09-02 10:49:05,2026-09-05 17:30:05,2026-09-05 17:30:05,,Medium,,Resolved,IT Support,Agent_05,0,Hardware issue reported by employee
+TKT0759,2026-07-08 06:17:32,2026-07-08 07:26:32,2026-07-08 23:17:32,2026-07-08 23:17:32,2026-07-09 01:59:32,High,Access Management,Closed,Infrastructure,Agent_05,0,Access Management issue reported by employee
+TKT0760,2026-04-10 19:00:03,2026-04-10 22:14:03,2026-04-11 15:00:03,2026-04-12 13:00:03,,Critical,Network,Resolved,Application Support,Agent_06,1,Network issue reported by employee
+TKT0761,2026-03-10 02:50:26,2026-03-10 05:10:26,2026-03-10 07:50:26,2026-03-10 07:50:26,2026-03-10 09:22:26,High,Printer,Closed,IT Support,Agent_03,0,Printer issue reported by employee
+TKT0762,2026-08-20 06:52:23,2026-08-20 08:42:23,,,,Low,Hardware,In Progress,Application Support,Agent_04,0,Hardware issue reported by employee
+TKT0763,2026-09-14 13:51:55,2026-09-14 17:31:55,2026-09-16 10:51:55,2026-09-16 10:51:55,2026-09-16 11:09:55,Medium,Printer,Closed,Infrastructure,Agent_13,0,Printer issue reported by employee
+TKT0764,2026-02-15 01:08:45,2026-02-15 04:24:45,2026-02-17 22:08:45,2026-02-17 22:08:45,2026-02-17 23:12:45,Critical,Email,Closed,Application Support,Agent_11,0,Email issue reported by employee
+TKT0765,2026-10-02 00:44:29,2026-10-02 00:52:29,2026-10-03 13:44:29,2026-10-04 04:44:29,2026-10-04 06:26:29,Medium,Software,Closed,Infrastructure,Agent_09,1,Software issue reported by employee
+TKT0766,2026-09-23 04:52:06,2026-09-23 08:33:06,,,,Low,Network,In Progress,Application Support,Agent_10,0,Network issue reported by employee
+TKT0767,2026-09-11 05:41:41,2026-09-11 06:51:41,2026-09-14 17:41:41,2026-09-14 17:41:41,2026-09-14 20:15:41,Low,Software,Closed,Application Support,Agent_08,0,Software issue reported by employee
+TKT0768,2026-10-28 06:17:23,2026-10-28 07:11:23,,,,Medium,Hardware,Open,Service Desk,Agent_06,0,Hardware issue reported by employee
+TKT0769,2026-09-21 04:47:27,2026-09-21 04:54:27,2026-09-21 13:47:27,2026-09-21 13:47:27,2026-09-21 13:55:27,Medium,Hardware,Closed,Application Support,Agent_02,0,Hardware issue reported by employee
+TKT0770,2026-07-23 23:49:04,2026-07-24 00:58:04,2026-07-25 00:49:04,2026-07-25 00:49:04,2026-07-25 01:02:04,High,Email,Closed,IT Support,Agent_10,0,Email issue reported by employee
+TKT0771,2026-02-05 16:57:17,2026-02-05 19:35:17,2026-02-09 02:57:17,2026-02-09 06:57:17,,Critical,Access Management,Resolved,IT Support,Agent_02,1,Access Management issue reported by employee
+TKT0772,2026-08-23 20:04:48,2026-08-23 23:34:48,,,,High,Printer,Open,Network Operations,Agent_15,0,Printer issue reported by employee
+TKT0773,2026-02-13 01:09:03,2026-02-13 01:33:03,2026-02-16 11:09:03,2026-02-16 11:09:03,2026-02-16 13:10:03,Medium,Software,Closed,Infrastructure,Agent_13,0,Software issue reported by employee
+TKT0774,2026-06-15 19:46:25,2026-06-15 20:32:25,,,,Medium,Printer,Open,IT Support,Agent_05,0,Printer issue reported by employee
+TKT0775,2026-10-29 19:09:08,2026-10-29 22:42:08,2026-10-31 05:09:08,2026-10-31 05:09:08,2026-10-31 05:59:08,Critical,Email,Closed,Application Support,Agent_02,0,Email issue reported by employee
+TKT0776,2026-07-10 23:10:45,2026-07-11 01:20:45,2026-07-11 13:10:45,2026-07-11 13:10:45,,Low,Hardware,Resolved,Network Operations,Agent_09,0,Hardware issue reported by employee
+TKT0777,2026-10-26 12:52:17,2026-10-26 16:00:17,2026-10-27 22:52:17,2026-10-28 02:52:17,,Medium,Access Management,Resolved,IT Support,Agent_02,1,Access Management issue reported by employee
+TKT0778,2026-01-28 08:17:25,2026-01-28 10:29:25,,,,Medium,Software,Open,Network Operations,Agent_11,0,Software issue reported by employee
+TKT0779,2026-09-06 16:21:26,2026-09-06 19:25:26,2026-09-08 11:21:26,2026-09-08 11:21:26,,Critical,Network,Resolved,Application Support,Agent_10,0,Network issue reported by employee
+TKT0780,2026-01-02 10:31:17,,2026-01-02 19:31:17,2026-01-02 19:31:17,2026-01-02 21:54:17,Medium,Security,Closed,Network Operations,Agent_01,0,Security issue reported by employee
+TKT0781,2026-05-30 07:05:24,,,,,Low,Security,Open,Infrastructure,Agent_06,0,Security issue reported by employee
+TKT0782,2026-09-22 19:10:10,2026-09-22 19:38:10,2026-09-24 18:10:10,2026-09-26 06:10:10,,Medium,Network,Resolved,Infrastructure,Agent_02,2,Network issue reported by employee
+TKT0783,2026-06-28 12:08:57,2026-06-28 12:23:57,2026-06-30 14:08:57,2026-06-30 14:08:57,,Low,Software,Resolved,Network Operations,Agent_05,0,Software issue reported by employee
+TKT0784,2026-09-28 06:05:34,2026-09-28 06:31:34,2026-10-01 15:05:34,2026-10-01 15:05:34,,Medium,Network,Resolved,Application Support,Agent_12,0,Network issue reported by employee
+TKT0785,2026-03-15 13:56:13,2026-03-15 15:02:13,2026-03-18 04:56:13,2026-03-19 19:56:13,2026-03-19 20:17:13,High,Hardware,Closed,Service Desk,Agent_11,3,Hardware issue reported by employee
+TKT0786,2026-04-30 12:15:34,2026-04-30 12:24:34,,,,Medium,Security,Open,IT Support,Agent_06,0,Security issue reported by employee
+TKT0787,2026-01-22 18:27:55,2026-01-22 21:58:55,2026-01-26 06:27:55,2026-01-26 06:27:55,2026-01-26 09:22:55,Medium,Printer,Closed,Service Desk,Agent_08,0,Printer issue reported by employee
+TKT0788,2026-09-21 08:08:36,2026-09-21 08:31:36,2026-09-21 13:08:36,2026-09-21 13:08:36,2026-09-21 13:49:36,Low,Access Management,Closed,Application Support,Agent_11,0,Access Management issue reported by employee
+TKT0789,2026-01-08 09:40:48,2026-01-08 10:18:48,2026-01-08 11:40:48,2026-01-08 11:40:48,2026-01-08 12:29:48,Medium,Access Management,Closed,IT Support,Agent_15,0,Access Management issue reported by employee
+TKT0790,2026-04-30 08:35:29,2026-04-30 11:11:29,2026-04-30 17:35:29,2026-04-30 17:35:29,2026-04-30 18:07:29,Low,Network,Closed,IT Support,Agent_08,0,Network issue reported by employee
+TKT0791,2026-08-20 01:35:28,2026-08-20 03:06:28,2026-08-23 16:35:28,2026-08-23 16:35:28,2026-08-23 18:22:28,Low,Hardware,Closed,Infrastructure,Agent_02,0,Hardware issue reported by employee
+TKT0792,2026-09-23 16:09:57,2026-09-23 17:08:57,2026-09-23 22:09:57,2026-09-25 12:09:57,2026-09-25 12:58:57,Medium,Hardware,Closed,Infrastructure,Agent_02,2,Hardware issue reported by employee
+TKT0793,2026-02-16 21:25:46,2026-02-16 23:51:46,2026-02-17 19:25:46,2026-02-17 19:25:46,2026-02-17 21:22:46,High,Security,Closed,Network Operations,Agent_15,0,Security issue reported by employee
+TKT0794,2026-08-15 00:30:03,2026-08-15 02:11:03,,,,Critical,Network,Open,Network Operations,Agent_01,0,Network issue reported by employee
+TKT0795,2026-07-09 02:51:57,2026-07-09 05:42:57,2026-07-12 06:51:57,2026-07-12 06:51:57,2026-07-12 08:08:57,High,Network,Closed,Application Support,Agent_12,0,Network issue reported by employee
+TKT0796,2026-10-28 00:48:22,2026-10-28 03:06:22,2026-10-30 10:48:22,2026-10-30 10:48:22,2026-10-30 12:38:22,Medium,Hardware,Closed,Network Operations,Agent_03,0,Hardware issue reported by employee
+TKT0797,2026-08-26 02:37:35,2026-08-26 03:04:35,2026-08-29 11:37:35,2026-08-29 11:37:35,2026-08-29 12:59:35,Medium,Access Management,Closed,Infrastructure,Agent_07,0,Access Management issue reported by employee
+TKT0798,2026-01-02 18:35:45,2026-01-02 19:04:45,2026-01-06 02:35:45,2026-01-06 02:35:45,2026-01-06 04:12:45,Medium,Hardware,Closed,Service Desk,Agent_09,0,Hardware issue reported by employee
+TKT0799,2026-03-27 03:48:06,2026-03-27 04:42:06,2026-03-27 18:48:06,2026-03-27 18:48:06,,Medium,Printer,Resolved,Network Operations,Agent_11,0,Printer issue reported by employee
+TKT0800,2026-07-04 05:50:53,2026-07-04 08:40:53,2026-07-06 04:50:53,2026-07-06 04:50:53,,Medium,Hardware,Resolved,Infrastructure,Agent_04,0,Hardware issue reported by employee
+TKT0801,2026-06-18 19:26:00,2026-06-18 19:42:00,,,,,Access Management,Open,IT Support,Agent_12,0,Access Management issue reported by employee
+TKT0802,2026-01-21 08:55:50,2026-01-21 11:11:50,2026-01-21 23:55:50,2026-01-21 23:55:50,2026-01-22 00:18:50,Low,Hardware,Closed,Network Operations,Agent_12,0,Hardware issue reported by employee
+TKT0803,2026-06-22 18:01:52,2026-06-22 21:55:52,2026-06-24 12:01:52,2026-06-24 12:01:52,2026-06-24 13:04:52,Medium,Software,Closed,IT Support,Agent_06,0,Software issue reported by employee
+TKT0804,2026-03-30 11:04:57,2026-03-30 14:57:57,2026-03-31 16:04:57,2026-03-31 16:04:57,2026-03-31 16:27:57,High,Printer,Closed,Application Support,Agent_10,0,Printer issue reported by employee
+TKT0805,2026-07-08 03:00:25,2026-07-08 05:01:25,2026-07-09 02:00:25,2026-07-09 15:00:25,2026-07-09 16:40:25,Critical,Email,Closed,Network Operations,Agent_08,1,Email issue reported by employee
+TKT0806,2026-10-07 13:13:12,2026-10-07 13:50:12,,,,High,Software,Pending,IT Support,Agent_12,0,Software issue reported by employee
+TKT0807,2026-08-09 20:20:59,2026-08-09 22:12:59,2026-08-10 18:20:59,2026-08-10 18:20:59,2026-08-10 19:52:59,Critical,Hardware,Closed,Network Operations,Agent_15,0,Hardware issue reported by employee
+TKT0808,2026-04-25 15:06:16,2026-04-25 19:02:16,,,,Medium,Security,Open,Network Operations,Agent_10,0,Security issue reported by employee
+TKT0809,2026-08-03 16:03:21,2026-08-03 19:48:21,2026-08-04 20:03:21,2026-08-04 20:03:21,2026-08-04 22:39:21,Low,Network,Closed,Application Support,Agent_14,0,Network issue reported by employee
+TKT0810,2026-06-29 17:15:46,2026-06-29 18:23:46,2026-07-01 11:15:46,2026-07-02 01:15:46,2026-07-02 03:48:46,High,Printer,Closed,Network Operations,Agent_15,1,Printer issue reported by employee
+TKT0811,2026-08-18 19:42:40,2026-08-18 19:58:40,,,,Low,Access Management,In Progress,IT Support,Agent_08,0,Access Management issue reported by employee
+TKT0812,2026-10-12 20:29:40,2026-10-13 00:01:40,2026-10-16 14:29:40,2026-10-16 14:29:40,2026-10-16 14:59:40,Low,Network,Closed,Application Support,Agent_08,0,Network issue reported by employee
+TKT0813,2026-04-04 09:43:46,2026-04-04 10:43:46,2026-04-05 02:43:46,2026-04-05 02:43:46,2026-04-05 04:19:46,High,Security,Closed,Infrastructure,Agent_04,0,Security issue reported by employee
+TKT0814,2026-09-09 12:26:38,2026-09-09 15:31:38,2026-09-11 23:26:38,2026-09-11 23:26:38,2026-09-12 01:57:38,Low,Network,Closed,Service Desk,Agent_01,0,Network issue reported by employee
+TKT0815,2026-06-26 15:25:24,2026-06-26 18:52:24,,,,Medium,Hardware,In Progress,Infrastructure,Agent_11,0,Hardware issue reported by employee
+TKT0816,2026-06-30 07:33:01,2026-06-30 11:26:01,,,,Medium,Network,In Progress,Infrastructure,Agent_09,0,Network issue reported by employee
+TKT0817,2026-01-13 16:55:05,2026-01-13 19:18:05,2026-01-16 18:55:05,2026-01-17 01:55:05,2026-01-17 04:55:05,High,Security,Closed,IT Support,Agent_10,1,Security issue reported by employee
+TKT0818,2026-05-11 08:54:04,2026-05-11 10:32:04,2026-05-11 15:54:04,2026-05-11 19:54:04,2026-05-11 21:37:04,Medium,Network,Closed,Infrastructure,Agent_08,1,Network issue reported by employee
+TKT0819,2026-08-29 10:44:31,2026-08-29 11:06:31,2026-09-01 10:44:31,2026-09-01 10:44:31,2026-09-01 11:41:31,Critical,Software,Closed,Network Operations,Agent_06,0,Software issue reported by employee
+TKT0820,2026-04-03 16:13:04,2026-04-03 18:46:04,2026-04-07 10:13:04,2026-04-07 17:13:04,2026-04-07 18:15:04,Medium,Printer,Closed,Infrastructure,Agent_06,1,Printer issue reported by employee
+TKT0821,2026-04-14 19:57:20,2026-04-14 21:30:20,2026-04-17 05:57:20,2026-04-17 05:57:20,2026-04-17 08:06:20,Medium,Email,Closed,Service Desk,Agent_09,0,Email issue reported by employee
+TKT0822,2026-02-17 15:44:05,2026-02-17 17:03:05,2026-02-20 01:44:05,2026-02-20 01:44:05,,Medium,Access Management,Resolved,Service Desk,Agent_06,0,Access Management issue reported by employee
+TKT0823,2026-09-19 11:40:16,2026-09-19 12:33:16,,,,Low,Security,Pending,Application Support,Agent_02,0,Security issue reported by employee
+TKT0824,2026-02-01 03:14:32,2026-02-01 03:46:32,2026-02-02 01:14:32,2026-02-02 19:14:32,2026-02-02 19:47:32,Medium,Hardware,Closed,Network Operations,Agent_08,2,Hardware issue reported by employee
+TKT0825,2026-02-28 10:44:37,2026-02-28 12:35:37,,,,Low,Access Management,Pending,Service Desk,Agent_15,0,Access Management issue reported by employee
+TKT0826,2026-02-21 06:35:03,2026-02-21 07:54:03,2026-02-22 07:35:03,2026-02-22 07:35:03,2026-02-22 07:56:03,Medium,Email,Closed,IT Support,Agent_14,0,Email issue reported by employee
+TKT0827,2026-04-01 05:27:16,2026-04-01 06:59:16,2026-04-04 17:27:16,2026-04-04 17:27:16,,Low,Access Management,Resolved,Infrastructure,Agent_08,0,Access Management issue reported by employee
+TKT0828,2026-08-19 10:29:25,2026-08-19 11:51:25,,,,Medium,Access Management,In Progress,Service Desk,Agent_03,0,Access Management issue reported by employee
+TKT0829,2026-04-30 00:44:25,2026-04-30 02:02:25,2026-04-30 07:44:25,2026-04-30 07:44:25,2026-04-30 08:26:25,High,Software,Closed,Infrastructure,Agent_05,0,Software issue reported by employee
+TKT0830,2026-06-27 01:32:35,2026-06-27 02:50:35,,,,Low,Access Management,Pending,Network Operations,Agent_03,0,Access Management issue reported by employee
+TKT0831,2026-10-03 00:04:27,2026-10-03 00:38:27,,,,Medium,Printer,Open,IT Support,Agent_06,0,Printer issue reported by employee
+TKT0832,2026-08-12 02:57:45,2026-08-12 06:03:45,2026-08-12 07:57:45,2026-08-12 07:57:45,2026-08-12 10:52:45,High,Software,Closed,Infrastructure,Agent_06,0,Software issue reported by employee
+TKT0833,2026-02-27 10:56:24,2026-02-27 11:32:24,,,,Medium,Access Management,Pending,IT Support,Agent_07,0,Access Management issue reported by employee
+TKT0834,2026-07-13 22:54:10,2026-07-14 02:08:10,,,,Low,Email,Pending,Service Desk,Agent_09,0,Email issue reported by employee
+TKT0835,2026-05-09 15:45:33,2026-05-09 19:03:33,2026-05-12 17:45:33,2026-05-12 17:45:33,2026-05-12 20:40:33,Medium,Software,Closed,Network Operations,Agent_13,0,Software issue reported by employee
+TKT0836,2026-08-08 12:20:22,2026-08-08 14:27:22,2026-08-08 18:20:22,2026-08-08 18:20:22,2026-08-08 19:00:22,Medium,Email,Closed,Service Desk,Agent_02,0,Email issue reported by employee
+TKT0837,2026-04-30 15:32:03,2026-04-30 16:00:03,,,,Critical,Access Management,In Progress,Infrastructure,Agent_01,0,Access Management issue reported by employee
+TKT0838,2026-08-25 04:22:48,2026-08-25 07:43:48,2026-08-26 16:22:48,2026-08-26 16:22:48,,Medium,Access Management,Resolved,Network Operations,Agent_01,0,Access Management issue reported by employee
+TKT0839,2026-02-02 11:06:39,2026-02-02 13:22:39,2026-02-04 14:06:39,2026-02-05 04:06:39,,Medium,,Resolved,Application Support,Agent_06,2,Email issue reported by employee
+TKT0840,2026-08-23 05:58:09,2026-08-23 06:40:09,,,,Medium,Network,In Progress,Application Support,Agent_06,0,Network issue reported by employee
+TKT0841,2026-05-30 22:49:49,2026-05-31 00:48:49,2026-06-02 22:49:49,2026-06-02 22:49:49,2026-06-02 23:16:49,Medium,Software,Closed,Network Operations,Agent_12,0,Software issue reported by employee
+TKT0842,2026-06-22 12:26:01,2026-06-22 15:57:01,,,,Medium,Email,Open,Application Support,Agent_12,0,Email issue reported by employee
+TKT0843,2026-06-10 20:33:57,2026-06-10 21:55:57,2026-06-13 09:33:57,2026-06-13 09:33:57,,High,Access Management,Resolved,Service Desk,Agent_06,0,Access Management issue reported by employee
+TKT0844,2026-01-26 16:14:37,2026-01-26 18:03:37,,,,Low,Access Management,Open,Infrastructure,Agent_07,0,Access Management issue reported by employee
+TKT0845,2026-03-09 22:07:15,2026-03-09 23:03:15,2026-03-10 22:07:15,2026-03-11 11:07:15,,Medium,Printer,Resolved,Infrastructure,Agent_09,1,Printer issue reported by employee
+TKT0846,2026-07-10 12:35:21,2026-07-10 14:46:21,2026-07-13 12:35:21,2026-07-13 12:35:21,2026-07-13 14:38:21,Critical,Security,Closed,Network Operations,Agent_01,0,Security issue reported by employee
+TKT0847,2026-01-01 22:48:16,2026-01-02 00:53:16,,,,High,Software,Pending,IT Support,Agent_11,0,Software issue reported by employee
+TKT0848,2026-09-16 14:45:47,2026-09-16 17:35:47,2026-09-17 22:45:47,2026-09-17 23:45:47,2026-09-18 00:20:47,Low,Email,Closed,Infrastructure,Agent_08,1,Email issue reported by employee
+TKT0849,2026-01-26 21:55:13,2026-01-27 01:42:13,2026-01-28 07:55:13,2026-01-28 07:55:13,,Medium,Software,Resolved,Application Support,Agent_12,0,Software issue reported by employee
+TKT0850,2026-02-16 10:36:02,2026-02-16 11:22:02,2026-02-19 13:36:02,2026-02-19 15:36:02,,Medium,Printer,Resolved,Network Operations,Agent_06,1,Printer issue reported by employee
+TKT0851,2026-06-29 01:14:28,2026-06-29 02:51:28,2026-07-01 07:14:28,2026-07-01 07:14:28,2026-07-01 10:01:28,Low,Hardware,Closed,Infrastructure,Agent_01,0,Hardware issue reported by employee
+TKT0852,2026-04-23 13:39:20,2026-04-23 17:00:20,,,,High,Printer,Pending,Network Operations,Agent_13,0,Printer issue reported by employee
+TKT0853,2026-02-06 16:53:04,2026-02-06 20:29:04,2026-02-10 08:53:04,2026-02-10 18:53:04,,Medium,Hardware,Resolved,Infrastructure,Agent_11,1,Hardware issue reported by employee
+TKT0854,2026-09-29 01:31:43,2026-09-29 02:12:43,2026-09-29 03:31:43,2026-09-29 03:31:43,,,Network,Resolved,Network Operations,Agent_09,0,Network issue reported by employee
+TKT0855,2026-04-20 07:00:13,2026-04-20 07:46:13,2026-04-20 21:00:13,2026-04-21 04:00:13,2026-04-21 04:44:13,,Email,Closed,Service Desk,Agent_04,1,Email issue reported by employee
+TKT0856,2026-03-15 04:10:18,2026-03-15 06:29:18,2026-03-18 01:10:18,2026-03-19 00:10:18,,Low,Access Management,Resolved,Service Desk,Agent_12,1,Access Management issue reported by employee
+TKT0857,2026-10-21 17:17:23,2026-10-21 20:51:23,2026-10-22 10:17:23,2026-10-22 10:17:23,2026-10-22 10:26:23,Low,Email,Closed,Application Support,Agent_06,0,Email issue reported by employee
+TKT0858,2026-05-02 00:04:30,2026-05-02 02:41:30,,,,Medium,Hardware,Open,Service Desk,Agent_13,0,Hardware issue reported by employee
+TKT0859,2026-05-13 20:05:30,2026-05-13 21:06:30,2026-05-14 13:05:30,2026-05-14 13:05:30,2026-05-14 13:46:30,High,Software,Closed,Network Operations,Agent_05,0,Software issue reported by employee
+TKT0860,2026-02-18 16:17:32,2026-02-18 16:50:32,2026-02-19 02:17:32,2026-02-19 02:17:32,2026-02-19 02:26:32,High,Network,Closed,Application Support,Agent_13,0,Network issue reported by employee
+TKT0861,2026-06-17 11:31:04,2026-06-17 14:07:04,2026-06-17 19:31:04,2026-06-17 19:31:04,2026-06-17 21:36:04,Critical,Network,Closed,IT Support,Agent_15,0,Network issue reported by employee
+TKT0862,2026-04-09 06:14:49,2026-04-09 09:39:49,2026-04-09 22:14:49,2026-04-09 22:14:49,,Critical,Software,Resolved,Service Desk,Agent_04,0,Software issue reported by employee
+TKT0863,2026-08-17 04:51:26,2026-08-17 05:33:26,2026-08-18 16:51:26,2026-08-18 16:51:26,,Low,Hardware,Resolved,Service Desk,Agent_06,0,Hardware issue reported by employee
+TKT0864,2026-05-17 18:46:20,2026-05-17 21:00:20,,,,High,Access Management,Open,Service Desk,Agent_02,0,Access Management issue reported by employee
+TKT0865,2026-02-08 11:43:54,2026-02-08 12:37:54,2026-02-10 00:43:54,2026-02-10 00:43:54,2026-02-10 01:31:54,Low,Security,Closed,Service Desk,Agent_01,0,Security issue reported by employee
+TKT0866,2026-10-09 16:44:45,2026-10-09 18:50:45,,,,High,Hardware,Pending,Infrastructure,Agent_12,0,Hardware issue reported by employee
+TKT0867,2026-08-17 21:25:30,2026-08-17 23:00:30,,,,High,Printer,Pending,Application Support,Agent_07,0,Printer issue reported by employee
+TKT0868,2026-03-25 05:10:42,2026-03-25 05:46:42,2026-03-27 17:10:42,2026-03-28 01:10:42,2026-03-28 03:28:42,Medium,Email,Closed,Network Operations,Agent_08,2,Email issue reported by employee
+TKT0869,2026-10-24 00:54:20,2026-10-24 02:22:20,2026-10-26 16:54:20,2026-10-26 16:54:20,,Medium,Software,Resolved,IT Support,Agent_07,0,Software issue reported by employee
+TKT0870,2026-04-21 03:27:00,2026-04-21 05:25:00,2026-04-22 08:27:00,2026-04-23 20:27:00,2026-04-23 22:16:00,Medium,Printer,Closed,Infrastructure,Agent_14,2,Printer issue reported by employee
+TKT0871,2026-06-16 04:53:30,2026-06-16 07:51:30,,,,High,Network,In Progress,Infrastructure,Agent_03,0,Network issue reported by employee
+TKT0872,2026-01-05 23:10:21,2026-01-06 01:28:21,2026-01-09 12:10:21,2026-01-09 12:10:21,,Low,Email,Resolved,IT Support,Agent_02,0,Email issue reported by employee
+TKT0873,2026-02-25 16:16:57,2026-02-25 20:09:57,2026-02-26 14:16:57,2026-02-26 14:16:57,,Medium,Printer,Resolved,IT Support,Agent_06,0,Printer issue reported by employee
+TKT0874,2026-03-19 07:37:10,2026-03-19 08:41:10,,,,Medium,Access Management,In Progress,Application Support,Agent_12,0,Access Management issue reported by employee
+TKT0875,2026-07-13 20:02:36,2026-07-13 23:20:36,,,,High,Printer,Open,Application Support,Agent_06,0,Printer issue reported by employee
+TKT0876,2026-07-04 19:01:20,2026-07-04 19:43:20,,,,Medium,Email,Pending,Application Support,Agent_02,0,Email issue reported by employee
+TKT0877,2026-02-17 10:53:38,2026-02-17 11:05:38,2026-02-17 23:53:38,2026-02-18 23:53:38,2026-02-19 00:11:38,High,Email,Closed,IT Support,Agent_08,1,Email issue reported by employee
+TKT0878,2026-09-21 08:25:10,2026-09-21 09:09:10,2026-09-22 23:25:10,2026-09-22 23:25:10,2026-09-23 02:09:10,Critical,Hardware,Closed,Service Desk,Agent_02,0,Hardware issue reported by employee
+TKT0879,2026-10-23 05:18:41,2026-10-23 07:22:41,2026-10-24 07:18:41,2026-10-24 07:18:41,2026-10-24 08:38:41,Critical,Security,Closed,Application Support,Agent_08,0,Security issue reported by employee
+TKT0880,2026-07-16 01:01:41,2026-07-16 01:10:41,,,,High,Software,Open,IT Support,Agent_07,0,Software issue reported by employee
+TKT0881,2026-02-16 06:24:37,2026-02-16 06:38:37,,,,Medium,Software,In Progress,IT Support,Agent_03,0,Software issue reported by employee
+TKT0882,2026-08-05 04:30:29,2026-08-05 06:40:29,2026-08-07 12:30:29,2026-08-07 12:30:29,2026-08-07 13:09:29,Medium,Security,Closed,Infrastructure,Agent_12,0,Security issue reported by employee
+TKT0883,2026-06-01 02:29:34,2026-06-01 04:55:34,2026-06-04 18:29:34,2026-06-04 18:29:34,,Medium,Network,Resolved,Service Desk,Agent_10,0,Network issue reported by employee
+TKT0884,2026-07-02 11:01:28,2026-07-02 12:13:28,2026-07-05 03:01:28,2026-07-05 03:01:28,2026-07-05 05:37:28,Medium,Security,Closed,Application Support,Agent_10,0,Security issue reported by employee
+TKT0885,2026-09-20 17:19:23,2026-09-20 17:35:23,2026-09-21 10:19:23,2026-09-21 10:19:23,2026-09-21 11:57:23,Medium,Software,Closed,Infrastructure,Agent_13,0,Software issue reported by employee
+TKT0886,2026-10-16 04:28:25,2026-10-16 04:57:25,,,,Medium,Security,In Progress,Application Support,Agent_06,0,Security issue reported by employee
+TKT0887,2026-05-19 18:53:35,2026-05-19 21:43:35,2026-05-21 10:53:35,2026-05-21 10:53:35,,Medium,Network,Resolved,Service Desk,Agent_02,0,Network issue reported by employee
+TKT0888,INVALID_DATE,2026-09-25 06:54:36,2026-09-26 22:32:36,2026-09-26 22:32:36,2026-09-26 22:46:36,Critical,Software,Closed,Application Support,Agent_11,0,Software issue reported by employee
+TKT0889,2026-06-14 01:44:02,2026-06-14 04:19:02,2026-06-14 04:44:02,2026-06-14 04:44:02,2026-06-14 06:10:02,Medium,Email,Closed,Application Support,Agent_10,0,Email issue reported by employee
+TKT0890,2026-06-01 13:52:01,2026-06-01 16:49:01,,,,Medium,Network,Open,Network Operations,Agent_06,0,Network issue reported by employee
+TKT0891,2026-07-12 21:52:19,2026-07-12 23:13:19,2026-07-14 20:52:19,2026-07-14 20:52:19,,Medium,Security,Resolved,Application Support,Agent_04,0,Security issue reported by employee
+TKT0892,2026-07-12 23:55:32,2026-07-13 00:54:32,2026-07-14 12:55:32,2026-07-14 21:55:32,2026-07-14 22:12:32,Medium,,Closed,Infrastructure,Agent_10,1,Security issue reported by employee
+TKT0893,2026-06-06 03:09:59,2026-06-06 06:50:59,,,,Low,Access Management,Open,Service Desk,Agent_02,0,Access Management issue reported by employee
+TKT0894,2026-08-18 20:34:42,2026-08-18 22:28:42,2026-08-19 23:34:42,2026-08-19 23:34:42,,Medium,Network,Resolved,Infrastructure,Agent_13,0,Network issue reported by employee
+TKT0895,2026-01-30 18:32:16,2026-01-30 21:26:16,2026-02-02 16:32:16,2026-02-02 16:32:16,2026-02-02 17:57:16,Medium,Software,Closed,Network Operations,Agent_07,0,Software issue reported by employee
+TKT0896,2026-06-06 05:43:00,2026-06-06 06:34:00,2026-06-06 08:43:00,2026-06-06 08:43:00,2026-06-06 11:28:00,High,Access Management,Closed,Service Desk,Agent_14,0,Access Management issue reported by employee
+TKT0897,2026-03-14 10:40:08,2026-03-14 12:44:08,2026-03-15 21:40:08,2026-03-16 18:40:08,,Medium,Hardware,Resolved,Service Desk,Agent_13,1,Hardware issue reported by employee
+TKT0898,2026-08-27 14:49:51,2026-08-27 15:09:51,,,,Low,Email,Pending,Service Desk,Agent_04,0,Email issue reported by employee
+TKT0899,2026-05-22 11:17:09,2026-05-22 12:38:09,2026-05-24 19:17:09,2026-05-24 19:17:09,2026-05-24 21:07:09,Medium,Hardware,Closed,Infrastructure,Agent_14,0,Hardware issue reported by employee
+TKT0900,2026-01-26 00:30:29,2026-01-26 03:20:29,2026-01-26 21:30:29,2026-01-27 06:30:29,2026-01-27 09:30:29,Medium,Security,Closed,Service Desk,Agent_04,1,Security issue reported by employee
+TKT0901,2026-06-07 14:56:41,2026-06-07 18:32:41,2026-06-09 06:56:41,2026-06-09 06:56:41,2026-06-09 08:59:41,High,Hardware,Closed,Application Support,Agent_09,0,Hardware issue reported by employee
+TKT0902,2026-06-19 09:03:12,2026-06-19 09:15:12,2026-06-20 19:03:12,2026-06-20 19:03:12,2026-06-20 20:19:12,Medium,Network,Closed,Service Desk,Agent_03,0,Network issue reported by employee
+TKT0903,2026-09-08 05:15:13,2026-09-08 09:00:13,2026-09-08 16:15:13,2026-09-08 16:15:13,2026-09-08 17:40:13,Low,Printer,Closed,Service Desk,Agent_05,0,Printer issue reported by employee
+TKT0904,2026-01-25 16:37:27,2026-01-25 20:28:27,,,,Low,Email,In Progress,IT Support,Agent_07,0,Email issue reported by employee
+TKT0905,2026-10-09 06:21:15,2026-10-09 06:56:15,2026-10-12 01:21:15,2026-10-12 01:21:15,2026-10-12 04:16:15,Low,Hardware,Closed,Service Desk,Agent_13,0,Hardware issue reported by employee
+TKT0906,2026-07-23 23:46:45,2026-07-24 03:17:45,2026-07-25 16:46:45,2026-07-25 16:46:45,2026-07-25 18:15:45,High,Network,Closed,Service Desk,Agent_12,0,Network issue reported by employee
+TKT0907,2026-06-01 10:36:13,2026-06-01 11:17:13,2026-06-02 00:36:13,2026-06-02 00:36:13,2026-06-02 01:25:13,Low,Printer,Closed,Network Operations,Agent_05,0,Printer issue reported by employee
+TKT0908,2026-06-20 16:12:27,2026-06-20 17:52:27,2026-06-24 10:12:27,2026-06-24 10:12:27,,Medium,Security,Resolved,IT Support,Agent_06,0,Security issue reported by employee
+TKT0909,2026-07-31 22:42:44,2026-08-01 02:07:44,2026-08-01 17:42:44,2026-08-01 17:42:44,2026-08-01 19:19:44,Medium,Printer,Closed,Application Support,Agent_12,0,Printer issue reported by employee
+TKT0910,2026-05-23 19:34:42,2026-05-23 19:47:42,2026-05-27 08:34:42,2026-05-27 10:34:42,,Low,Network,Resolved,Network Operations,Agent_05,1,Network issue reported by employee
+TKT0911,2026-08-03 15:47:50,2026-08-03 19:19:50,,,,Medium,,Pending,IT Support,Agent_09,0,Printer issue reported by employee
+TKT0912,2026-04-02 19:14:20,2026-04-02 23:13:20,2026-04-04 04:14:20,2026-04-05 00:14:20,2026-04-05 00:42:20,Low,Email,Closed,Network Operations,Agent_05,2,Email issue reported by employee
+TKT0913,2026-03-23 16:56:39,2026-03-23 20:46:39,,,,Low,Hardware,In Progress,Application Support,Agent_13,0,Hardware issue reported by employee
+TKT0914,2026-01-14 03:48:00,2026-01-14 05:53:00,,,,High,Network,In Progress,Application Support,Agent_15,0,Network issue reported by employee
+TKT0915,2026-05-10 05:11:44,2026-05-10 06:22:44,2026-05-12 22:11:44,2026-05-12 22:11:44,2026-05-12 22:32:44,Medium,Security,Closed,Infrastructure,Agent_07,0,Security issue reported by employee
+TKT0916,2026-08-22 20:07:38,2026-08-22 20:19:38,,,,Medium,,Open,IT Support,Agent_11,0,Access Management issue reported by employee
+TKT0917,2026-09-07 04:04:32,2026-09-07 05:51:32,,,,High,Email,Open,Network Operations,Agent_11,0,Email issue reported by employee
+TKT0918,2026-04-29 15:54:34,2026-04-29 19:01:34,2026-05-03 03:54:34,2026-05-03 03:54:34,2026-05-03 04:32:34,Medium,Network,Closed,Service Desk,Agent_11,0,Network issue reported by employee
+TKT0919,2026-06-09 08:25:27,2026-06-09 09:04:27,2026-06-10 18:25:27,2026-06-11 00:25:27,2026-06-11 03:25:27,Low,Software,Closed,Service Desk,Agent_14,1,Software issue reported by employee
+TKT0920,2026-05-08 05:16:15,2026-05-08 07:01:15,2026-05-10 06:16:15,2026-05-10 06:16:15,2026-05-10 08:47:15,Low,Hardware,Closed,Network Operations,Agent_01,0,Hardware issue reported by employee
+TKT0921,2026-01-09 22:05:48,2026-01-09 22:32:48,2026-01-12 10:05:48,2026-01-12 10:05:48,,Low,Printer,Resolved,Network Operations,Agent_05,0,Printer issue reported by employee
+TKT0922,2026-09-30 08:13:39,2026-09-30 09:24:39,2026-10-01 04:13:39,2026-10-01 04:13:39,2026-10-01 04:40:39,,Network,Closed,Infrastructure,Agent_03,0,Network issue reported by employee
+TKT0923,2026-08-09 07:05:13,2026-08-09 09:06:13,2026-08-12 22:05:13,2026-08-12 22:05:13,,High,Printer,Resolved,Application Support,Agent_02,0,Printer issue reported by employee
+TKT0924,2026-03-29 04:20:31,2026-03-29 05:33:31,,,,Medium,Hardware,Pending,Infrastructure,Agent_12,0,Hardware issue reported by employee
+TKT0925,2026-07-11 21:58:51,2026-07-12 01:33:51,,,,Medium,Email,In Progress,Infrastructure,Agent_12,0,Email issue reported by employee
+TKT0926,2026-09-20 23:51:20,2026-09-21 01:10:20,2026-09-22 09:51:20,2026-09-22 09:51:20,2026-09-22 10:56:20,High,Hardware,Closed,Service Desk,Agent_08,0,Hardware issue reported by employee
+TKT0927,2026-04-07 10:29:28,2026-04-07 12:34:28,2026-04-08 04:29:28,2026-04-08 04:29:28,,Medium,Printer,Resolved,Infrastructure,Agent_12,0,Printer issue reported by employee
+TKT0928,2026-06-04 09:28:42,2026-06-04 12:05:42,2026-06-05 18:28:42,2026-06-05 18:28:42,2026-06-05 18:51:42,Medium,Printer,Closed,IT Support,Agent_09,0,Printer issue reported by employee
+TKT0929,2026-01-23 19:36:40,2026-01-23 22:16:40,2026-01-27 09:36:40,2026-01-27 09:36:40,2026-01-27 12:14:40,Critical,Hardware,Closed,IT Support,Agent_01,0,Hardware issue reported by employee
+TKT0930,2026-04-09 12:15:12,2026-04-09 13:54:12,2026-04-10 05:15:12,2026-04-10 05:15:12,2026-04-10 07:43:12,Medium,Email,Closed,IT Support,Agent_10,0,Email issue reported by employee
+TKT0931,2026-03-11 15:52:13,2026-03-11 17:56:13,2026-03-12 08:52:13,2026-03-12 08:52:13,2026-03-12 09:19:13,High,Access Management,Closed,Infrastructure,Agent_12,0,Access Management issue reported by employee
+TKT0932,2026-07-25 23:54:29,2026-07-26 00:31:29,2026-07-28 15:54:29,2026-07-28 15:54:29,2026-07-28 17:10:29,Medium,Software,Closed,Infrastructure,Agent_15,0,Software issue reported by employee
+TKT0933,2026-06-17 00:41:32,2026-06-17 01:53:32,2026-06-19 19:41:32,2026-06-19 19:41:32,,High,Software,Resolved,Infrastructure,Agent_07,0,Software issue reported by employee
+TKT0934,2026-03-06 01:45:38,2026-03-06 05:28:38,,,,Medium,Email,Open,Application Support,Agent_01,0,Email issue reported by employee
+TKT0935,2026-03-15 08:51:41,2026-03-15 09:37:41,2026-03-17 20:51:41,2026-03-17 20:51:41,2026-03-17 22:47:41,High,Hardware,Closed,IT Support,Agent_15,0,Hardware issue reported by employee
+TKT0936,2026-07-12 04:54:10,2026-07-12 06:56:10,,,,Critical,Software,Pending,Application Support,Agent_02,0,Software issue reported by employee
+TKT0937,2026-10-07 12:41:10,2026-10-07 13:58:10,2026-10-08 12:41:10,2026-10-08 12:41:10,2026-10-08 13:29:10,Low,Network,Closed,Service Desk,Agent_14,0,Network issue reported by employee
+TKT0938,2026-04-16 22:36:05,2026-04-16 22:42:05,2026-04-19 18:36:05,2026-04-19 18:36:05,,Medium,Printer,Resolved,Service Desk,Agent_03,0,Printer issue reported by employee
+TKT0939,2026-06-11 17:18:22,2026-06-11 21:10:22,,,,Low,Hardware,Open,Infrastructure,Agent_01,0,Hardware issue reported by employee
+TKT0940,2026-04-21 09:41:35,2026-04-21 10:13:35,2026-04-23 03:41:35,2026-04-23 03:41:35,2026-04-23 04:25:35,Medium,Printer,Closed,IT Support,Agent_02,0,Printer issue reported by employee
+TKT0941,2026-06-28 17:41:02,2026-06-28 18:54:02,2026-07-01 22:41:02,2026-07-01 22:41:02,2026-07-02 01:34:02,Low,Printer,Closed,IT Support,Agent_06,0,Printer issue reported by employee
+TKT0942,2026-01-18 00:41:01,2026-01-18 03:53:01,2026-01-21 01:41:01,2026-01-21 01:41:01,2026-01-21 02:19:01,Medium,Email,Closed,Network Operations,Agent_14,0,Email issue reported by employee
+TKT0943,2026-01-19 21:45:05,2026-01-19 22:08:05,2026-01-22 20:45:05,2026-01-22 20:45:05,2026-01-22 23:24:05,Low,Software,Closed,Application Support,Agent_02,0,Software issue reported by employee
+TKT0944,2026-06-04 21:37:50,2026-06-04 22:04:50,,,,High,Hardware,Pending,IT Support,Agent_14,0,Hardware issue reported by employee
+TKT0945,2026-03-22 20:46:35,2026-03-22 23:38:35,2026-03-23 16:46:35,2026-03-23 16:46:35,2026-03-23 17:21:35,High,Security,Closed,Infrastructure,Agent_08,0,Security issue reported by employee
+TKT0946,2026-06-17 21:52:21,2026-06-17 23:28:21,,,,Medium,Software,In Progress,IT Support,Agent_14,0,Software issue reported by employee
+TKT0947,2026-05-23 16:56:45,2026-05-23 18:09:45,2026-05-26 17:56:45,2026-05-26 17:56:45,2026-05-26 20:34:45,Medium,Email,Closed,Application Support,Agent_02,0,Email issue reported by employee
+TKT0948,2026-10-21 19:00:13,2026-10-21 20:54:13,2026-10-22 07:00:13,2026-10-22 07:00:13,,Medium,Software,Resolved,IT Support,Agent_09,0,Software issue reported by employee
+TKT0949,2026-05-13 17:17:34,2026-05-13 18:01:34,2026-05-16 09:17:34,2026-05-16 09:17:34,2026-05-16 11:36:34,Low,Printer,Closed,Service Desk,Agent_02,0,Printer issue reported by employee
+TKT0950,2026-04-23 21:32:54,2026-04-23 22:15:54,,,,Medium,Network,In Progress,Network Operations,Agent_11,0,Network issue reported by employee
+TKT0951,2026-04-27 16:00:41,2026-04-27 18:26:41,2026-04-28 02:00:41,2026-04-28 02:00:41,2026-04-28 02:16:41,Low,Access Management,Closed,Service Desk,Agent_02,0,Access Management issue reported by employee
+TKT0952,2026-07-18 07:37:03,2026-07-18 11:10:03,2026-07-19 16:37:03,2026-07-19 16:37:03,2026-07-19 18:12:03,Medium,Network,Closed,Infrastructure,Agent_10,0,Network issue reported by employee
+TKT0953,2026-02-01 18:08:51,2026-02-01 18:58:51,2026-02-02 18:08:51,2026-02-02 18:08:51,2026-02-02 19:53:51,Low,Network,Closed,IT Support,Agent_02,0,Network issue reported by employee
+TKT0954,2026-06-11 15:44:44,2026-06-11 19:02:44,2026-06-15 05:44:44,2026-06-15 05:44:44,2026-06-15 07:44:44,Low,Software,Closed,Service Desk,Agent_13,0,Software issue reported by employee
+TKT0955,2026-04-13 22:40:20,2026-04-13 23:05:20,,,,Medium,Security,Open,Service Desk,Agent_05,0,Security issue reported by employee
+TKT0956,2026-09-19 12:37:28,2026-09-19 12:45:28,2026-09-20 10:37:28,2026-09-20 10:37:28,2026-09-20 13:29:28,High,Access Management,Closed,Application Support,Agent_08,0,Access Management issue reported by employee
+TKT0957,2026-09-26 16:06:05,2026-09-26 18:15:05,,,,Medium,Printer,Pending,Infrastructure,Agent_10,0,Printer issue reported by employee
+TKT0958,2026-08-28 12:28:42,2026-08-28 15:58:42,,,,Medium,Printer,Pending,Infrastructure,Agent_02,0,Printer issue reported by employee
+TKT0959,2026-02-18 13:55:06,2026-02-18 14:48:06,2026-02-18 17:55:06,2026-02-18 17:55:06,2026-02-18 18:53:06,High,Hardware,Closed,Application Support,Agent_11,0,Hardware issue reported by employee
+TKT0960,2026-02-26 08:56:06,2026-02-26 11:18:06,,,,Medium,Email,In Progress,Network Operations,Agent_02,0,Email issue reported by employee
+TKT0961,2026-04-27 20:45:28,2026-04-27 21:32:28,2026-04-28 16:45:28,2026-04-28 16:45:28,2026-04-28 18:43:28,Low,Hardware,Closed,Application Support,Agent_08,0,Hardware issue reported by employee
+TKT0962,2026-01-08 14:56:38,2026-01-08 18:33:38,2026-01-10 17:56:38,2026-01-10 17:56:38,2026-01-10 18:14:38,Low,Access Management,Closed,Infrastructure,Agent_01,0,Access Management issue reported by employee
+TKT0963,2026-02-09 20:53:36,2026-02-09 23:04:36,2026-02-12 23:53:36,2026-02-12 23:53:36,2026-02-13 02:30:36,Medium,Printer,Closed,Service Desk,Agent_05,0,Printer issue reported by employee
+TKT0964,2026-01-15 09:01:31,2026-01-15 11:59:31,2026-01-18 00:01:31,2026-01-18 00:01:31,2026-01-18 01:05:31,Medium,Email,Closed,IT Support,Agent_09,0,Email issue reported by employee
+TKT0965,2026-01-08 09:16:33,2026-01-08 12:06:33,2026-01-10 15:16:33,2026-01-10 15:16:33,,Medium,Software,Resolved,Application Support,Agent_02,0,Software issue reported by employee
+TKT0966,2026-07-12 03:45:57,2026-07-12 03:55:57,2026-07-13 00:45:57,2026-07-13 00:45:57,2026-07-13 02:03:57,Medium,Printer,Closed,Network Operations,Agent_08,0,Printer issue reported by employee
+TKT0967,2026-05-14 12:53:23,2026-05-14 14:24:23,2026-05-17 18:53:23,2026-05-18 17:53:23,2026-05-18 20:46:23,Medium,Access Management,Closed,Application Support,Agent_03,1,Access Management issue reported by employee
+TKT0968,2026-04-24 22:37:50,2026-04-25 01:34:50,,,,Medium,Email,Pending,Infrastructure,Agent_13,0,Email issue reported by employee
+TKT0969,2026-07-03 10:23:11,2026-07-03 13:24:11,2026-07-03 22:23:11,2026-07-03 22:23:11,2026-07-04 01:18:11,Low,Security,Closed,Application Support,Agent_03,0,Security issue reported by employee
+TKT0970,2026-03-09 07:11:24,2026-03-09 09:22:24,2026-03-10 22:11:24,2026-03-10 22:11:24,2026-03-10 23:16:24,High,Access Management,Closed,Network Operations,Agent_09,0,Access Management issue reported by employee
+TKT0971,2026-01-19 06:31:53,2026-01-19 07:16:53,,,,Low,Software,In Progress,Network Operations,Agent_14,0,Software issue reported by employee
+TKT0972,2026-07-15 12:45:48,2026-07-15 13:48:48,2026-07-16 04:45:48,2026-07-16 04:45:48,2026-07-16 07:13:48,Critical,Network,Closed,Network Operations,Agent_08,0,Network issue reported by employee
+TKT0973,2026-04-11 03:04:35,2026-04-11 06:53:35,2026-04-14 03:04:35,2026-04-14 03:04:35,2026-04-14 04:17:35,Low,Security,Closed,Network Operations,Agent_14,0,Security issue reported by employee
+TKT0974,2026-09-26 00:31:47,2026-09-26 02:28:47,2026-09-28 11:31:47,2026-09-28 11:31:47,,Low,Access Management,Resolved,IT Support,Agent_02,0,Access Management issue reported by employee
+TKT0975,2026-10-31 13:31:42,2026-10-31 15:59:42,,,,Medium,Security,In Progress,IT Support,Agent_09,0,Security issue reported by employee
+TKT0976,2026-02-10 22:30:09,2026-02-10 23:15:09,,,,High,Network,In Progress,Infrastructure,Agent_12,0,Network issue reported by employee
+TKT0977,2026-06-21 11:14:42,2026-06-21 14:04:42,,,,Low,Email,Open,Infrastructure,Agent_06,0,Email issue reported by employee
+TKT0978,2026-02-23 12:07:56,2026-02-23 15:28:56,2026-02-23 13:07:56,2026-02-23 13:07:56,2026-02-23 14:14:56,High,Hardware,Closed,Application Support,Agent_06,0,Hardware issue reported by employee
+TKT0979,2026-04-22 08:46:51,2026-04-22 10:37:51,2026-04-24 07:46:51,2026-04-24 07:46:51,2026-04-24 10:32:51,Medium,Network,Closed,Network Operations,Agent_03,0,Network issue reported by employee
+TKT0980,2026-10-20 12:23:28,2026-10-20 14:17:28,,,,Low,Email,Open,Application Support,Agent_15,0,Email issue reported by employee
+TKT0981,2026-06-08 23:02:21,2026-06-08 23:14:21,2026-06-11 08:02:21,2026-06-11 08:02:21,2026-06-11 08:44:21,Low,Security,Closed,IT Support,Agent_12,0,Security issue reported by employee
+TKT0982,2026-07-20 22:02:21,2026-07-21 01:24:21,2026-07-21 20:02:21,2026-07-21 20:02:21,2026-07-21 21:58:21,Low,Network,Closed,IT Support,Agent_07,0,Network issue reported by employee
+TKT0983,2026-10-22 20:11:09,2026-10-22 22:57:09,2026-10-26 09:11:09,2026-10-26 09:11:09,2026-10-26 11:29:09,Critical,Printer,Closed,Infrastructure,Agent_07,0,Printer issue reported by employee
+TKT0984,2026-06-06 02:56:16,2026-06-06 06:11:16,2026-06-07 19:56:16,2026-06-07 19:56:16,,Low,Printer,Resolved,Infrastructure,Agent_01,0,Printer issue reported by employee
+TKT0985,2026-04-19 15:44:43,2026-04-19 17:43:43,,,,Low,Access Management,Pending,Network Operations,Agent_15,0,Access Management issue reported by employee
+TKT0986,2026-07-31 10:24:41,2026-07-31 14:16:41,2026-08-03 22:24:41,2026-08-03 22:24:41,,Medium,Access Management,Resolved,Application Support,Agent_13,0,Access Management issue reported by employee
+TKT0987,2026-03-18 14:55:46,2026-03-18 18:05:46,2026-03-19 07:55:46,2026-03-19 07:55:46,2026-03-19 10:13:46,Low,Network,Closed,Service Desk,Agent_05,0,Network issue reported by employee
+TKT0988,2026-03-25 00:09:00,2026-03-25 02:56:00,2026-03-25 21:09:00,2026-03-25 21:09:00,2026-03-25 21:19:00,High,Access Management,Closed,IT Support,Agent_15,0,Access Management issue reported by employee
+TKT0989,2026-07-29 16:32:13,2026-07-29 18:25:13,,,,Medium,Hardware,In Progress,Service Desk,Agent_02,0,Hardware issue reported by employee
+TKT0990,2026-10-12 06:36:20,2026-10-12 07:12:20,2026-10-12 13:36:20,2026-10-12 13:36:20,2026-10-12 16:27:20,Critical,Software,Closed,IT Support,Agent_08,0,Software issue reported by employee
+TKT0991,2026-04-26 17:11:55,2026-04-26 20:42:55,2026-04-29 20:11:55,2026-05-01 10:11:55,2026-05-01 12:56:55,Medium,Network,Closed,Service Desk,Agent_14,2,Network issue reported by employee
+TKT0992,2026-08-20 06:55:05,2026-08-20 10:03:05,2026-08-23 08:55:05,2026-08-23 08:55:05,2026-08-23 11:52:05,High,Software,Closed,Network Operations,Agent_12,0,Software issue reported by employee
+TKT0993,2026-05-27 16:05:58,2026-05-27 16:59:58,2026-05-29 15:05:58,2026-05-29 15:05:58,2026-05-29 17:06:58,Medium,Hardware,Closed,IT Support,Agent_03,0,Hardware issue reported by employee
+TKT0994,2026-10-04 08:58:10,2026-10-04 12:50:10,2026-10-05 01:58:10,2026-10-05 01:58:10,2026-10-05 04:04:10,Medium,Email,Closed,Network Operations,Agent_08,0,Email issue reported by employee
+TKT0995,2026-01-31 07:41:24,2026-01-31 11:05:24,2026-02-02 10:41:24,2026-02-02 10:41:24,2026-02-02 11:53:24,Medium,Access Management,Closed,Service Desk,Agent_08,0,Access Management issue reported by employee
+TKT0996,2026-09-05 04:14:52,2026-09-05 07:26:52,2026-09-07 10:14:52,2026-09-07 16:14:52,,Medium,Email,Resolved,Network Operations,Agent_09,1,Email issue reported by employee
+TKT0997,2026-02-19 08:52:52,2026-02-19 12:37:52,2026-02-22 04:52:52,2026-02-22 04:52:52,2026-02-22 05:27:52,Medium,Email,Closed,Network Operations,Agent_08,0,Email issue reported by employee
+TKT0998,2026-07-03 19:59:37,2026-07-03 20:34:37,,,,Critical,Hardware,Pending,Service Desk,Agent_14,0,Hardware issue reported by employee
+TKT0999,2026-06-08 16:36:47,2026-06-08 17:20:47,2026-06-09 08:36:47,2026-06-09 08:36:47,,High,Software,Resolved,Infrastructure,Agent_05,0,Software issue reported by employee
+TKT1000,2026-05-26 10:13:04,2026-05-26 13:38:04,2026-05-29 14:13:04,2026-05-29 14:13:04,2026-05-29 16:05:04,Medium,Email,Closed,IT Support,Agent_15,0,Email issue reported by employee
+TKT0787,2026-01-22 18:27:55,2026-01-22 21:58:55,2026-01-26 06:27:55,2026-01-26 06:27:55,2026-01-26 09:22:55,Medium,Printer,Closed,Service Desk,Agent_08,0,Printer issue reported by employee
+TKT0500,2026-09-30 16:00:34,2026-09-30 19:15:34,2026-10-02 21:00:34,2026-10-03 01:00:34,2026-10-03 02:10:34,High,Hardware,Closed,Service Desk,Agent_04,1,Hardware issue reported by employee
+TKT0931,2026-03-11 15:52:13,2026-03-11 17:56:13,2026-03-12 08:52:13,2026-03-12 08:52:13,2026-03-12 09:19:13,High,Access Management,Closed,Infrastructure,Agent_12,0,Access Management issue reported by employee
+TKT0218,2026-08-04 03:51:14,2026-08-04 06:32:14,,,,Medium,Email,Open,IT Support,Agent_02,0,Email issue reported by employee
+TKT0804,2026-03-30 11:04:57,2026-03-30 14:57:57,2026-03-31 16:04:57,2026-03-31 16:04:57,2026-03-31 16:27:57,High,Printer,Closed,Application Support,Agent_10,0,Printer issue reported by employee
+TKT0070,2026-03-06 02:19:42,2026-03-06 06:16:42,,,,Low,,Pending,Application Support,Agent_10,0,Hardware issue reported by employee
+TKT0811,2026-08-18 19:42:40,2026-08-18 19:58:40,,,,Low,Access Management,In Progress,IT Support,Agent_08,0,Access Management issue reported by employee
+TKT0099,2026-04-30 11:08:59,2026-04-30 11:44:59,2026-05-02 23:08:59,2026-05-02 23:08:59,,Medium,Security,Resolved,Infrastructure,Agent_12,0,Security issue reported by employee
+TKT0984,2026-06-06 02:56:16,2026-06-06 06:11:16,2026-06-07 19:56:16,2026-06-07 19:56:16,,Low,Printer,Resolved,Infrastructure,Agent_01,0,Printer issue reported by employee
+TKT0079,2026-07-26 21:32:44,2026-07-26 21:40:44,2026-07-29 03:32:44,2026-07-29 03:32:44,2026-07-29 05:42:44,Medium,Software,Closed,IT Support,Agent_07,0,Software issue reported by employee

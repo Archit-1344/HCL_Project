@@ -1,0 +1,10 @@
+metric,value
+Raw rows,1010
+Unique tickets after deduplication,1000
+Duplicate rows removed,10
+Missing/invalid created timestamps,5
+Missing categories assigned Unknown,18
+Missing priorities assigned Unknown,12
+Reopened tickets,124
+Unresolved tickets,294
+Flagged data-quality records,5

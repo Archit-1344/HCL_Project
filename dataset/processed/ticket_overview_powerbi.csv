@@ -1,0 +1,1001 @@
+ticket_id,created_at,final_resolved_at,priority,category,status,assigned_team,assigned_agent,business_resolution_hours,calendar_resolution_hours,sla_target_hours,sla_breached,is_reopened
+TKT0001,2026-09-06 07:53:23,2026-09-06 21:53:23,High,Printer,Closed,Service Desk,Agent_02,0.0,14.0,8.0,0.0,0
+TKT0002,2026-08-18 07:47:20,2026-08-18 11:47:20,Medium,Network,Closed,Network Operations,Agent_12,2.79,4.0,24.0,0.0,0
+TKT0003,2026-09-10 09:21:43,2026-09-10 10:21:43,Medium,Unknown,Closed,Application Support,Agent_06,1.0,1.0,24.0,0.0,0
+TKT0004,2026-04-18 21:56:55,2026-04-20 19:56:55,High,Security,Closed,Service Desk,Agent_05,8.0,46.0,8.0,0.0,0
+TKT0005,2026-01-17 20:59:14,2026-01-21 05:59:14,Medium,Access Management,Closed,Service Desk,Agent_15,16.0,81.0,24.0,0.0,1
+TKT0006,2026-05-21 10:40:57,2026-05-23 00:40:57,Medium,Printer,Closed,Network Operations,Agent_14,14.32,38.0,24.0,0.0,0
+TKT0007,2026-02-09 05:24:05,2026-02-11 03:24:05,Medium,Email,Resolved,Network Operations,Agent_11,16.0,46.0,24.0,0.0,0
+TKT0008,2026-04-14 16:24:49,2026-04-17 13:24:49,Medium,Printer,Resolved,Network Operations,Agent_03,21.0,69.0,24.0,0.0,0
+TKT0009,2026-06-29 12:34:38,2026-06-29 20:34:38,Medium,Printer,Resolved,Network Operations,Agent_14,4.42,8.0,24.0,0.0,0
+TKT0010,2026-01-13 11:11:45,2026-01-15 04:11:45,Low,Email,Closed,Application Support,Agent_07,13.8,41.0,48.0,0.0,0
+TKT0011,2026-09-07 15:48:49,2026-09-09 01:48:49,Medium,Software,Closed,Application Support,Agent_15,9.19,34.0,24.0,0.0,0
+TKT0012,2026-08-15 14:55:15,,Medium,Hardware,Pending,IT Support,Agent_13,,,24.0,,0
+TKT0013,2026-01-19 07:09:23,2026-01-22 12:09:23,Low,Hardware,Resolved,IT Support,Agent_07,27.16,77.0,48.0,0.0,0
+TKT0014,2026-05-29 04:56:58,2026-05-31 02:56:58,Medium,Email,Resolved,IT Support,Agent_11,8.0,46.0,24.0,0.0,1
+TKT0015,2026-07-28 12:55:34,2026-07-29 09:55:34,Low,Security,Resolved,Application Support,Agent_01,5.0,21.0,48.0,0.0,0
+TKT0016,2026-10-08 10:23:08,,Low,Software,Pending,IT Support,Agent_14,,,48.0,,0
+TKT0017,2026-08-31 20:13:12,2026-09-01 17:13:12,High,Printer,Closed,Service Desk,Agent_15,8.0,21.0,8.0,0.0,0
+TKT0018,2026-01-01 05:19:49,2026-01-03 05:19:49,Medium,Email,Closed,Network Operations,Agent_15,16.0,48.0,24.0,0.0,1
+TKT0019,2026-08-09 08:08:59,,Low,Network,Open,Service Desk,Agent_13,,,48.0,,0
+TKT0020,2026-02-18 20:10:22,,High,Email,Pending,Service Desk,Agent_07,,,8.0,,0
+TKT0021,2026-03-24 06:06:08,,Low,Security,Open,Application Support,Agent_11,,,48.0,,0
+TKT0022,2026-09-10 09:18:09,2026-09-12 05:18:09,Medium,Access Management,Closed,Service Desk,Agent_09,15.7,44.0,24.0,0.0,0
+TKT0023,2026-03-31 08:49:29,2026-03-31 17:49:29,Medium,Network,Closed,Infrastructure,Agent_02,8.0,9.0,24.0,0.0,0
+TKT0024,2026-07-19 16:16:56,2026-07-22 18:16:56,High,Printer,Closed,Application Support,Agent_04,24.0,74.0,8.0,1.0,0
+TKT0025,2026-07-03 16:25:38,2026-07-05 23:25:38,Low,Hardware,Closed,Application Support,Agent_14,0.57,55.0,48.0,0.0,0
+TKT0026,2026-10-11 03:28:46,,Critical,Printer,Pending,Infrastructure,Agent_13,,,4.0,,0
+TKT0027,2026-02-12 10:27:40,2026-02-13 22:27:40,High,Hardware,Resolved,Application Support,Agent_04,14.54,36.0,8.0,1.0,0
+TKT0028,2026-01-30 06:38:17,,Medium,Security,In Progress,Service Desk,Agent_14,,,24.0,,0
+TKT0029,2026-01-06 17:33:11,,Low,Security,In Progress,Application Support,Agent_04,,,48.0,,0
+TKT0030,2026-06-05 17:57:59,2026-06-09 00:57:59,Low,Hardware,Closed,Service Desk,Agent_11,8.0,79.0,48.0,0.0,1
+TKT0031,2026-10-07 00:03:01,2026-10-10 02:03:01,Medium,Hardware,Closed,IT Support,Agent_01,24.0,74.0,24.0,0.0,1
+TKT0032,2026-08-15 20:55:47,2026-08-16 07:55:47,Medium,Security,Resolved,Network Operations,Agent_02,0.0,11.0,24.0,0.0,0
+TKT0033,2026-08-20 02:07:45,2026-08-23 03:07:45,Critical,Security,Closed,Service Desk,Agent_10,16.0,73.0,4.0,1.0,0
+TKT0034,2026-01-16 10:25:08,2026-01-17 20:25:08,Medium,Email,Resolved,Network Operations,Agent_11,6.58,34.0,24.0,0.0,0
+TKT0035,2026-10-06 03:23:29,2026-10-08 14:23:29,Medium,Software,Closed,IT Support,Agent_01,21.39,59.0,24.0,0.0,0
+TKT0036,2026-06-27 23:31:50,,Medium,Access Management,Pending,Service Desk,Agent_05,,,24.0,,0
+TKT0037,2026-02-21 10:35:04,,Low,Network,In Progress,Application Support,Agent_14,,,48.0,,0
+TKT0038,2026-07-30 23:09:30,,Medium,Access Management,Pending,IT Support,Agent_11,,,24.0,,0
+TKT0039,2026-08-04 09:16:04,2026-08-05 04:16:04,High,Printer,Closed,Network Operations,Agent_05,7.73,19.0,8.0,0.0,1
+TKT0040,2026-04-20 10:09:31,2026-04-21 20:09:31,Medium,Printer,Closed,Application Support,Agent_05,14.84,34.0,24.0,0.0,0
+TKT0041,2026-01-20 17:28:48,,High,Email,In Progress,Network Operations,Agent_11,,,8.0,,0
+TKT0042,2026-04-12 17:36:00,2026-04-13 08:36:00,High,Email,Resolved,IT Support,Agent_15,0.0,15.0,8.0,0.0,0
+TKT0043,2026-09-26 08:46:10,2026-09-27 03:46:10,Low,Access Management,Closed,Network Operations,Agent_01,0.0,19.0,48.0,0.0,0
+TKT0044,2026-04-30 17:10:33,,Medium,Security,Pending,Network Operations,Agent_11,,,24.0,,0
+TKT0045,2026-04-07 21:47:08,,Medium,Software,Open,Service Desk,Agent_12,,,24.0,,0
+TKT0046,2026-03-02 00:32:29,,Low,Unknown,In Progress,Network Operations,Agent_15,,,48.0,,0
+TKT0047,2026-06-10 02:51:44,,Critical,Printer,Pending,Network Operations,Agent_05,,,4.0,,0
+TKT0048,2026-03-03 19:49:53,2026-03-05 00:49:53,Low,Network,Closed,Application Support,Agent_06,8.0,29.0,48.0,0.0,0
+TKT0049,2026-04-29 12:35:06,2026-05-01 16:35:06,Low,Security,Closed,Infrastructure,Agent_14,20.0,52.0,48.0,0.0,0
+TKT0050,2026-01-27 23:02:53,2026-01-30 20:02:53,Low,Software,Closed,IT Support,Agent_02,24.0,69.0,48.0,0.0,0
+TKT0051,2026-04-12 10:42:07,2026-04-14 03:42:07,High,Software,Closed,Service Desk,Agent_09,8.0,41.0,8.0,0.0,0
+TKT0052,2026-02-14 21:53:48,2026-02-14 22:53:48,Medium,Access Management,Closed,Service Desk,Agent_11,0.0,1.0,24.0,0.0,0
+TKT0053,2026-10-07 09:34:24,2026-10-10 23:34:24,Low,Printer,Resolved,Infrastructure,Agent_10,23.43,86.0,48.0,0.0,0
+TKT0054,2026-05-02 21:54:21,,Medium,Network,Open,Application Support,Agent_06,,,24.0,,0
+TKT0055,2026-06-06 06:38:36,2026-06-09 21:38:36,Medium,Access Management,Closed,Service Desk,Agent_10,16.0,87.0,24.0,0.0,0
+TKT0056,2026-04-27 21:03:22,2026-05-01 00:03:22,Medium,Security,Closed,Infrastructure,Agent_08,24.0,75.0,24.0,0.0,0
+TKT0057,2026-06-21 13:44:38,2026-06-22 11:44:38,Medium,Hardware,Closed,IT Support,Agent_05,2.74,22.0,24.0,0.0,0
+TKT0058,2026-07-20 04:21:39,2026-07-21 11:21:39,Medium,Access Management,Closed,Infrastructure,Agent_04,10.36,31.0,24.0,0.0,0
+TKT0059,2026-03-19 08:01:31,2026-03-19 18:01:31,High,Network,Closed,Application Support,Agent_15,8.0,10.0,8.0,0.0,0
+TKT0060,2026-09-02 13:50:19,2026-09-03 08:50:19,Medium,Printer,Resolved,IT Support,Agent_15,3.16,19.0,24.0,0.0,0
+TKT0061,2026-10-19 15:29:46,,Low,Network,Open,Service Desk,Agent_08,,,48.0,,0
+TKT0062,2026-01-20 12:04:09,2026-01-24 02:04:09,Medium,Security,Closed,Service Desk,Agent_10,28.93,86.0,24.0,1.0,0
+TKT0063,2026-05-04 05:25:52,2026-05-06 12:25:52,Low,Email,Resolved,Service Desk,Agent_08,19.43,55.0,48.0,0.0,0
+TKT0064,2026-03-03 19:27:33,2026-03-07 05:27:33,Medium,Email,Closed,Service Desk,Agent_08,24.0,82.0,24.0,0.0,0
+TKT0065,2026-09-01 09:43:07,2026-09-03 04:43:07,High,Email,Closed,Service Desk,Agent_02,15.28,43.0,8.0,1.0,0
+TKT0066,2026-02-23 17:44:23,2026-02-25 23:44:23,High,Email,Resolved,Application Support,Agent_06,16.0,54.0,8.0,1.0,0
+TKT0067,2026-07-30 17:30:08,2026-08-02 20:30:08,Medium,Network,Closed,Service Desk,Agent_07,8.0,75.0,24.0,0.0,0
+TKT0068,2026-07-05 05:46:24,2026-07-07 11:46:24,Critical,Software,Closed,Service Desk,Agent_13,10.77,54.0,4.0,1.0,0
+TKT0069,2026-08-23 06:43:17,2026-08-25 08:43:17,Low,Email,Closed,Application Support,Agent_12,8.0,50.0,48.0,0.0,0
+TKT0070,2026-03-06 02:19:42,,Low,Unknown,Pending,Application Support,Agent_10,,,48.0,,0
+TKT0071,2026-08-08 04:30:52,2026-08-09 04:30:52,Medium,Network,Resolved,IT Support,Agent_05,0.0,24.0,24.0,0.0,0
+TKT0072,2026-05-28 05:30:14,2026-05-29 17:30:14,Medium,Email,Closed,Infrastructure,Agent_14,16.0,36.0,24.0,0.0,0
+TKT0073,2026-02-01 19:25:17,2026-02-05 15:25:17,Medium,Printer,Resolved,IT Support,Agent_13,30.42,92.0,24.0,1.0,1
+TKT0074,2026-09-11 02:47:37,,Critical,Network,Pending,Service Desk,Agent_03,,,4.0,,0
+TKT0075,2026-04-03 15:24:00,2026-04-07 18:24:00,High,Printer,Closed,Network Operations,Agent_10,17.6,99.0,8.0,1.0,1
+TKT0076,2026-08-24 19:57:24,2026-08-25 09:57:24,Low,Printer,Closed,IT Support,Agent_15,0.96,14.0,48.0,0.0,0
+TKT0077,2026-05-02 03:39:08,2026-05-05 07:39:08,Medium,Email,Closed,Network Operations,Agent_02,8.0,76.0,24.0,0.0,0
+TKT0078,2026-09-28 18:18:35,2026-10-01 19:18:35,Low,Security,Resolved,IT Support,Agent_06,24.0,73.0,48.0,0.0,0
+TKT0079,2026-07-26 21:32:44,2026-07-29 03:32:44,Medium,Software,Closed,IT Support,Agent_07,16.0,54.0,24.0,0.0,0
+TKT0080,2026-05-21 15:50:13,2026-05-24 10:50:13,Medium,Security,Closed,Infrastructure,Agent_10,9.16,67.0,24.0,0.0,0
+TKT0081,2026-07-29 00:08:06,2026-07-30 18:08:06,Low,Email,Closed,IT Support,Agent_05,16.0,42.0,48.0,0.0,0
+TKT0082,2026-06-25 01:46:45,2026-06-25 05:46:45,High,Email,Resolved,Application Support,Agent_14,0.0,4.0,8.0,0.0,0
+TKT0083,2026-05-07 05:21:05,2026-05-10 10:21:05,High,Hardware,Closed,Service Desk,Agent_01,16.0,77.0,8.0,1.0,0
+TKT0084,2026-07-20 15:18:53,2026-07-21 22:18:53,Low,Network,Closed,Application Support,Agent_08,9.69,31.0,48.0,0.0,0
+TKT0085,2026-01-07 16:43:07,2026-01-10 19:43:07,High,Hardware,Closed,Application Support,Agent_09,16.28,75.0,8.0,1.0,0
+TKT0086,2026-07-26 04:33:03,2026-07-27 15:33:03,Medium,Printer,Resolved,Infrastructure,Agent_05,6.55,35.0,24.0,0.0,0
+TKT0087,2026-03-31 12:46:13,2026-04-04 05:46:13,High,Hardware,Closed,Network Operations,Agent_04,28.23,89.0,8.0,1.0,0
+TKT0088,2026-10-14 20:17:39,2026-10-16 09:17:39,Medium,Printer,Resolved,IT Support,Agent_14,8.29,37.0,24.0,0.0,0
+TKT0089,2026-03-17 09:18:25,2026-03-18 02:18:25,High,Software,Closed,IT Support,Agent_01,7.69,17.0,8.0,0.0,0
+TKT0090,2026-08-03 21:40:45,2026-08-03 23:40:45,High,Hardware,Resolved,Service Desk,Agent_05,0.0,2.0,8.0,0.0,0
+TKT0091,2026-07-02 07:05:47,2026-07-04 21:05:47,Medium,Software,Closed,IT Support,Agent_07,16.0,62.0,24.0,0.0,0
+TKT0092,2026-07-10 23:24:36,2026-07-14 00:24:36,Critical,Printer,Resolved,Infrastructure,Agent_02,8.0,73.0,4.0,1.0,0
+TKT0093,2026-04-07 09:18:26,2026-04-08 14:18:26,High,Security,Closed,Application Support,Agent_08,13.0,29.0,8.0,1.0,0
+TKT0094,2026-06-21 22:27:31,,High,Access Management,Pending,IT Support,Agent_10,,,8.0,,0
+TKT0095,2026-10-15 10:07:56,2026-10-15 21:07:56,High,Security,Closed,Network Operations,Agent_03,6.87,11.0,8.0,0.0,0
+TKT0096,2026-08-03 08:56:26,2026-08-04 22:56:26,Critical,Network,Closed,Network Operations,Agent_05,16.0,38.0,4.0,1.0,0
+TKT0097,2026-10-02 13:18:21,2026-10-05 22:18:21,High,Security,Closed,Network Operations,Agent_07,11.69,81.0,8.0,1.0,0
+TKT0098,2026-02-14 13:47:33,2026-02-14 23:47:33,Medium,Printer,Closed,Network Operations,Agent_13,0.0,10.0,24.0,0.0,0
+TKT0099,2026-04-30 11:08:59,2026-05-02 23:08:59,Medium,Security,Resolved,Infrastructure,Agent_12,13.85,60.0,24.0,0.0,0
+TKT0100,2026-06-06 07:39:04,2026-06-06 13:39:04,Low,Access Management,Resolved,Application Support,Agent_12,0.0,6.0,48.0,0.0,0
+TKT0101,2026-05-06 04:15:17,2026-05-10 20:15:17,Medium,Network,Closed,Infrastructure,Agent_10,24.0,112.0,24.0,0.0,1
+TKT0102,2026-01-16 14:59:10,2026-01-18 02:59:10,Low,Hardware,Closed,Service Desk,Agent_07,2.01,36.0,48.0,0.0,0
+TKT0103,2026-09-04 12:37:20,2026-09-08 02:37:20,Low,Network,Closed,Network Operations,Agent_06,12.38,86.0,48.0,0.0,0
+TKT0104,2026-06-09 20:48:37,2026-06-12 19:48:37,Medium,Software,Resolved,IT Support,Agent_08,24.0,71.0,24.0,0.0,0
+TKT0105,2026-02-04 04:46:36,2026-02-06 22:46:36,Medium,Software,Closed,Service Desk,Agent_08,24.0,66.0,24.0,0.0,0
+TKT0106,2026-06-10 11:44:47,2026-06-12 20:44:47,Critical,Access Management,Closed,Network Operations,Agent_05,21.25,57.0,4.0,1.0,0
+TKT0107,2026-08-02 07:05:53,2026-08-02 11:05:53,High,Software,Closed,Service Desk,Agent_13,0.0,4.0,8.0,0.0,0
+TKT0108,2026-04-03 22:24:50,2026-04-05 03:24:50,Medium,Software,Resolved,IT Support,Agent_08,0.0,29.0,24.0,0.0,0
+TKT0109,2026-02-15 14:51:49,2026-02-17 01:51:49,Medium,Hardware,Closed,Application Support,Agent_08,8.0,35.0,24.0,0.0,0
+TKT0110,2026-04-05 15:44:12,2026-04-06 12:44:12,Medium,Hardware,Closed,Application Support,Agent_06,3.74,21.0,24.0,0.0,1
+TKT0111,2026-07-17 04:27:29,2026-07-20 07:27:29,High,Network,Closed,Application Support,Agent_14,8.0,75.0,8.0,0.0,0
+TKT0112,2026-02-27 17:00:34,2026-03-01 18:00:34,Medium,Email,Closed,Infrastructure,Agent_14,0.0,49.0,24.0,0.0,0
+TKT0113,2026-03-15 06:22:03,2026-03-17 11:22:03,Low,Hardware,Resolved,IT Support,Agent_06,10.37,53.0,48.0,0.0,0
+TKT0114,2026-10-17 05:09:18,2026-10-21 03:09:18,Medium,Security,Closed,IT Support,Agent_03,16.0,94.0,24.0,0.0,1
+TKT0115,2026-07-15 01:41:34,,Low,Software,In Progress,IT Support,Agent_09,,,48.0,,0
+TKT0116,2026-06-27 10:52:42,2026-06-27 20:52:42,Critical,Hardware,Closed,Infrastructure,Agent_06,0.0,10.0,4.0,0.0,0
+TKT0117,2026-08-31 01:11:55,2026-09-02 22:11:55,Medium,Printer,Closed,Infrastructure,Agent_11,24.0,69.0,24.0,0.0,0
+TKT0118,2026-10-07 02:55:54,,Low,Email,In Progress,Network Operations,Agent_11,,,48.0,,0
+TKT0119,2026-09-23 19:03:58,,Low,Hardware,Open,IT Support,Agent_08,,,48.0,,0
+TKT0120,2026-03-06 14:37:55,2026-03-08 12:37:55,Medium,Network,Closed,Application Support,Agent_03,2.37,46.0,24.0,0.0,0
+TKT0121,2026-04-05 20:05:06,2026-04-06 07:05:06,Medium,Access Management,Resolved,Service Desk,Agent_14,0.0,11.0,24.0,0.0,0
+TKT0122,2026-05-29 13:34:16,2026-06-01 01:34:16,Medium,Hardware,Closed,Infrastructure,Agent_08,3.43,60.0,24.0,0.0,0
+TKT0123,2026-04-10 03:49:02,2026-04-11 00:49:02,Medium,Security,Closed,Application Support,Agent_06,8.0,21.0,24.0,0.0,0
+TKT0124,2026-08-17 04:33:54,2026-08-18 06:33:54,High,Email,Resolved,Application Support,Agent_14,8.0,26.0,8.0,0.0,0
+TKT0125,2026-07-07 15:49:32,2026-07-09 05:49:32,High,Email,Resolved,IT Support,Agent_14,9.17,38.0,8.0,1.0,0
+TKT0126,2026-09-13 15:08:47,2026-09-13 22:08:47,Medium,Unknown,Resolved,Service Desk,Agent_12,0.0,7.0,24.0,0.0,0
+TKT0127,2026-07-12 21:50:01,,Low,Software,Open,Infrastructure,Agent_04,,,48.0,,0
+TKT0128,2026-09-05 05:42:31,2026-09-08 21:42:31,High,Software,Resolved,Network Operations,Agent_11,16.0,88.0,8.0,1.0,0
+TKT0129,2026-02-07 17:38:00,2026-02-10 20:38:00,Low,Printer,Closed,Network Operations,Agent_02,16.0,75.0,48.0,0.0,0
+TKT0130,2026-04-25 14:37:43,2026-04-27 13:37:43,Medium,Email,Closed,Service Desk,Agent_15,4.63,47.0,24.0,0.0,0
+TKT0131,2026-04-16 20:08:20,,Low,Software,In Progress,Infrastructure,Agent_12,,,48.0,,0
+TKT0132,2026-05-12 13:03:17,,Low,Email,Pending,Application Support,Agent_14,,,48.0,,0
+TKT0133,2026-08-05 10:31:48,2026-08-07 21:31:48,Medium,Security,Closed,Infrastructure,Agent_10,22.47,59.0,24.0,0.0,0
+TKT0134,2026-05-28 23:24:54,2026-06-01 07:24:54,Low,Software,Closed,Infrastructure,Agent_15,8.0,80.0,48.0,0.0,0
+TKT0135,2026-08-25 22:22:41,2026-08-27 13:22:41,High,Network,Resolved,Application Support,Agent_02,12.38,39.0,8.0,1.0,0
+TKT0136,2026-02-24 06:48:58,2026-02-25 13:48:58,Critical,Network,Closed,Network Operations,Agent_07,12.82,31.0,4.0,1.0,0
+TKT0137,2026-06-26 04:15:58,2026-06-27 00:15:58,Medium,Printer,Resolved,Application Support,Agent_11,8.0,20.0,24.0,0.0,0
+TKT0138,2026-02-08 10:56:54,2026-02-13 03:56:54,Low,Access Management,Closed,Application Support,Agent_08,32.0,113.0,48.0,0.0,1
+TKT0139,2026-04-02 16:43:45,,Low,Network,Pending,Infrastructure,Agent_01,,,48.0,,0
+TKT0140,2026-06-04 14:55:49,,High,Network,Pending,Network Operations,Agent_11,,,8.0,,0
+TKT0141,2026-09-06 08:30:21,2026-09-09 09:30:21,Medium,Network,Closed,IT Support,Agent_14,16.51,73.0,24.0,0.0,0
+TKT0142,2026-10-25 03:47:01,2026-10-26 18:47:01,Medium,Access Management,Closed,Infrastructure,Agent_14,8.0,39.0,24.0,0.0,1
+TKT0143,2026-02-26 04:35:22,2026-02-26 08:35:22,Low,Access Management,Closed,IT Support,Agent_06,0.0,4.0,48.0,0.0,0
+TKT0144,2026-04-03 09:40:59,2026-04-05 15:40:59,Medium,Network,Closed,IT Support,Agent_12,7.32,54.0,24.0,0.0,0
+TKT0145,2026-01-25 16:24:13,2026-01-28 09:24:13,Medium,Security,Closed,Service Desk,Agent_01,16.4,65.0,24.0,0.0,0
+TKT0146,2026-10-10 10:23:45,2026-10-10 14:23:45,Low,Security,Resolved,IT Support,Agent_08,0.0,4.0,48.0,0.0,0
+TKT0147,2026-06-05 23:20:38,2026-06-06 21:20:38,Medium,Network,Closed,Network Operations,Agent_02,0.0,22.0,24.0,0.0,1
+TKT0148,2026-02-19 00:11:27,2026-02-22 05:11:27,High,Printer,Resolved,Service Desk,Agent_05,16.0,77.0,8.0,1.0,0
+TKT0149,2026-06-26 04:56:03,2026-06-29 16:56:03,Medium,Email,Closed,Service Desk,Agent_12,15.93,84.0,24.0,0.0,0
+TKT0150,2026-03-25 12:09:36,2026-03-28 18:09:36,Medium,Hardware,Closed,Infrastructure,Agent_07,20.84,78.0,24.0,0.0,1
+TKT0151,2026-05-02 08:55:50,,Medium,Software,Pending,IT Support,Agent_02,,,24.0,,0
+TKT0152,2026-02-03 03:39:12,,High,Network,Open,Service Desk,Agent_01,,,8.0,,0
+TKT0153,,2026-08-20 08:15:02,Low,Access Management,Closed,IT Support,Agent_05,,,48.0,,0
+TKT0154,2026-08-22 04:13:39,2026-08-24 18:13:39,Medium,Network,Resolved,Network Operations,Agent_14,8.0,62.0,24.0,0.0,0
+TKT0155,2026-02-12 00:40:06,2026-02-13 05:40:06,Medium,Access Management,Closed,Service Desk,Agent_13,8.0,29.0,24.0,0.0,0
+TKT0156,2026-08-30 10:53:09,2026-09-03 03:53:09,Medium,Printer,Resolved,Infrastructure,Agent_01,24.0,89.0,24.0,0.0,0
+TKT0157,2026-03-12 01:35:58,2026-03-13 01:35:58,High,Security,Closed,Service Desk,Agent_11,8.0,24.0,8.0,0.0,0
+TKT0158,2026-06-05 15:34:51,2026-06-08 11:34:51,Critical,Printer,Resolved,Network Operations,Agent_07,4.0,68.0,4.0,0.0,0
+TKT0159,2026-06-13 01:07:20,2026-06-16 02:07:20,Medium,Hardware,Closed,IT Support,Agent_15,8.0,73.0,24.0,0.0,0
+TKT0160,2026-01-21 10:20:59,2026-01-23 19:20:59,High,Security,Resolved,Application Support,Agent_08,22.65,57.0,8.0,1.0,0
+TKT0161,2026-08-24 18:21:30,2026-08-27 02:21:30,Medium,Software,Closed,Infrastructure,Agent_11,16.0,56.0,24.0,0.0,0
+TKT0162,2026-09-21 11:57:00,2026-09-24 16:57:00,Medium,Access Management,Resolved,IT Support,Agent_01,29.0,77.0,24.0,1.0,0
+TKT0163,2026-03-21 09:21:41,,Medium,Hardware,Open,Infrastructure,Agent_02,,,24.0,,0
+TKT0164,2026-01-04 00:02:52,2026-01-05 06:02:52,Medium,Email,Closed,Service Desk,Agent_14,0.0,30.0,24.0,0.0,0
+TKT0165,2026-09-17 10:39:36,2026-09-17 13:39:36,Low,Network,Closed,IT Support,Agent_14,3.0,3.0,48.0,0.0,0
+TKT0166,2026-05-02 13:56:11,2026-05-03 04:56:11,Medium,Access Management,Closed,IT Support,Agent_06,0.0,15.0,24.0,0.0,0
+TKT0167,2026-03-08 17:58:26,2026-03-09 05:58:26,Low,Access Management,Closed,IT Support,Agent_04,0.0,12.0,48.0,0.0,0
+TKT0168,2026-06-19 04:47:58,2026-06-21 08:47:58,Medium,Access Management,Closed,Network Operations,Agent_02,8.0,52.0,24.0,0.0,1
+TKT0169,2026-07-18 06:02:56,2026-07-21 03:02:56,Medium,Access Management,Closed,Network Operations,Agent_04,8.0,69.0,24.0,0.0,1
+TKT0170,2026-02-09 22:12:27,2026-02-13 10:12:27,High,Hardware,Closed,Network Operations,Agent_13,25.21,84.0,8.0,1.0,0
+TKT0171,2026-09-01 20:54:24,2026-09-04 21:54:24,Medium,Security,Resolved,Service Desk,Agent_06,24.0,73.0,24.0,0.0,0
+TKT0172,2026-09-01 14:05:23,2026-09-03 02:05:23,Medium,Email,Closed,IT Support,Agent_06,10.91,36.0,24.0,0.0,0
+TKT0173,2026-07-17 00:43:21,2026-07-18 13:43:21,Critical,Email,Closed,IT Support,Agent_10,8.0,37.0,4.0,1.0,0
+TKT0174,2026-08-19 17:13:30,2026-08-21 05:13:30,Medium,Email,Resolved,Service Desk,Agent_11,8.0,36.0,24.0,0.0,1
+TKT0175,2026-03-15 02:31:08,2026-03-16 14:31:08,Medium,Email,Closed,Service Desk,Agent_11,5.52,36.0,24.0,0.0,1
+TKT0176,2026-03-09 00:21:56,2026-03-12 07:21:56,Critical,Printer,Closed,Infrastructure,Agent_06,24.0,79.0,4.0,1.0,0
+TKT0177,2026-04-20 20:45:33,2026-04-24 05:45:33,Medium,Security,Closed,Infrastructure,Agent_02,24.0,81.0,24.0,0.0,0
+TKT0178,2026-05-09 00:56:26,2026-05-12 13:56:26,High,Printer,Closed,Network Operations,Agent_06,12.94,85.0,8.0,1.0,0
+TKT0179,2026-02-01 15:39:12,,Medium,Hardware,In Progress,Application Support,Agent_03,,,24.0,,0
+TKT0180,2026-08-20 02:11:10,2026-08-21 21:11:10,Medium,Network,Closed,Service Desk,Agent_02,16.0,43.0,24.0,0.0,0
+TKT0181,2026-09-08 21:23:15,2026-09-10 01:23:15,Medium,Access Management,Closed,Application Support,Agent_04,8.0,28.0,24.0,0.0,0
+TKT0182,2026-03-29 23:32:03,2026-04-02 10:32:03,Low,Hardware,Closed,IT Support,Agent_11,25.53,83.0,48.0,0.0,1
+TKT0183,2026-05-11 18:52:17,2026-05-12 18:52:17,Low,Access Management,Closed,Network Operations,Agent_12,8.0,24.0,48.0,0.0,0
+TKT0184,2026-06-19 23:24:42,2026-06-23 06:24:42,Critical,Software,Resolved,Infrastructure,Agent_13,8.0,79.0,4.0,1.0,0
+TKT0185,2026-10-18 16:51:57,2026-10-21 05:51:57,Low,Hardware,Resolved,Network Operations,Agent_06,16.0,61.0,48.0,0.0,0
+TKT0186,2026-09-21 10:16:40,2026-09-24 03:16:40,Low,Email,Closed,Application Support,Agent_03,22.72,65.0,48.0,0.0,0
+TKT0187,2026-03-19 13:19:03,,Low,Hardware,In Progress,Infrastructure,Agent_09,,,48.0,,0
+TKT0188,2026-02-09 20:12:20,,Medium,Unknown,In Progress,Network Operations,Agent_05,,,24.0,,0
+TKT0189,2026-06-24 11:57:31,,Low,Hardware,In Progress,Network Operations,Agent_14,,,48.0,,0
+TKT0190,2026-06-25 04:49:03,2026-06-26 11:49:03,Low,Network,Closed,IT Support,Agent_06,10.82,31.0,48.0,0.0,0
+TKT0191,2026-03-29 04:51:10,,Critical,Network,In Progress,Network Operations,Agent_03,,,4.0,,0
+TKT0192,2026-01-15 21:00:41,2026-01-19 01:00:41,High,Security,Closed,IT Support,Agent_15,8.0,76.0,8.0,0.0,1
+TKT0193,2026-01-31 18:26:15,,Critical,Hardware,In Progress,Service Desk,Agent_09,,,4.0,,0
+TKT0194,2026-06-14 09:01:13,2026-06-16 15:01:13,High,Software,Closed,Service Desk,Agent_08,14.02,54.0,8.0,1.0,0
+TKT0195,2026-01-25 09:24:18,2026-01-28 11:24:18,High,Email,Resolved,Network Operations,Agent_12,18.41,74.0,8.0,1.0,0
+TKT0196,2026-02-25 18:13:59,2026-02-26 18:13:59,High,Network,Resolved,IT Support,Agent_09,8.0,24.0,8.0,0.0,0
+TKT0197,2026-05-21 01:04:14,2026-05-24 00:04:14,Critical,Access Management,Resolved,IT Support,Agent_07,16.0,71.0,4.0,1.0,0
+TKT0198,2026-07-02 13:58:35,,Critical,Email,Pending,Infrastructure,Agent_13,,,4.0,,0
+TKT0199,2026-01-27 05:42:02,2026-01-29 00:42:02,Medium,Printer,Resolved,Network Operations,Agent_01,16.0,43.0,24.0,0.0,0
+TKT0200,2026-05-17 19:39:54,2026-05-21 06:39:54,Medium,Security,Resolved,Application Support,Agent_11,24.0,83.0,24.0,0.0,1
+TKT0201,2026-03-12 18:57:14,,Low,Network,Open,Infrastructure,Agent_04,,,48.0,,0
+TKT0202,2026-01-18 00:18:14,2026-01-20 22:18:14,Low,Network,Closed,Infrastructure,Agent_01,16.0,70.0,48.0,0.0,0
+TKT0203,2026-10-20 13:10:48,2026-10-24 01:10:48,Medium,Software,Closed,Infrastructure,Agent_02,27.82,84.0,24.0,1.0,0
+TKT0204,2026-05-23 22:11:14,,Medium,Email,Open,Infrastructure,Agent_03,,,24.0,,0
+TKT0205,2026-07-12 16:56:57,,Medium,Software,Pending,IT Support,Agent_12,,,24.0,,0
+TKT0206,2026-06-14 20:37:25,,Critical,Access Management,Pending,Infrastructure,Agent_02,,,4.0,,0
+TKT0207,2026-02-01 02:17:46,2026-02-02 00:17:46,Medium,Software,Closed,Infrastructure,Agent_08,0.0,22.0,24.0,0.0,0
+TKT0208,2026-01-17 10:46:43,2026-01-17 18:46:43,Medium,Software,Resolved,IT Support,Agent_11,0.0,8.0,24.0,0.0,0
+TKT0209,2026-09-05 14:02:51,,Medium,Access Management,Open,Network Operations,Agent_14,,,24.0,,0
+TKT0210,2026-08-24 22:59:23,2026-08-28 09:59:23,Medium,Email,Closed,Infrastructure,Agent_07,24.99,83.0,24.0,1.0,0
+TKT0211,2026-08-09 07:06:11,2026-08-11 19:06:11,Critical,Hardware,Resolved,Service Desk,Agent_03,16.0,60.0,4.0,1.0,1
+TKT0212,2026-07-25 14:55:25,2026-07-25 18:55:25,Medium,Software,Resolved,Network Operations,Agent_08,0.0,4.0,24.0,0.0,0
+TKT0213,2026-07-21 01:44:08,2026-07-23 11:44:08,Medium,Access Management,Closed,Service Desk,Agent_05,18.74,58.0,24.0,0.0,0
+TKT0214,2026-09-27 12:22:06,2026-09-29 22:22:06,Low,Email,Closed,Application Support,Agent_02,16.0,58.0,48.0,0.0,0
+TKT0215,2026-09-22 20:02:28,2026-09-25 18:02:28,Low,Software,Resolved,Infrastructure,Agent_15,24.0,70.0,48.0,0.0,0
+TKT0216,2026-04-27 11:47:55,,Low,Printer,Open,Infrastructure,Agent_09,,,48.0,,0
+TKT0217,2026-03-29 02:05:00,,High,Hardware,Open,IT Support,Agent_06,,,8.0,,0
+TKT0218,2026-08-04 03:51:14,,Medium,Email,Open,IT Support,Agent_02,,,24.0,,0
+TKT0219,2026-05-01 02:47:54,,Medium,Printer,Open,Application Support,Agent_14,,,24.0,,0
+TKT0220,2026-08-12 06:27:40,2026-08-15 01:27:40,Critical,Software,Resolved,Infrastructure,Agent_03,24.0,67.0,4.0,1.0,0
+TKT0221,2026-10-31 00:34:39,2026-11-02 21:34:39,Medium,Unknown,Closed,Service Desk,Agent_03,8.0,69.0,24.0,0.0,1
+TKT0222,2026-04-29 02:38:46,,High,Software,Pending,Infrastructure,Agent_14,,,8.0,,0
+TKT0223,2026-01-31 15:01:39,,High,Printer,Pending,Infrastructure,Agent_10,,,8.0,,0
+TKT0224,2026-07-27 04:22:32,2026-07-29 00:22:32,High,Printer,Closed,Service Desk,Agent_06,16.0,44.0,8.0,1.0,1
+TKT0225,2026-08-07 21:18:03,2026-08-10 23:18:03,Critical,Security,Closed,Network Operations,Agent_13,8.0,74.0,4.0,1.0,0
+TKT0226,2026-08-11 04:42:18,2026-08-13 15:42:18,Medium,Printer,Closed,Application Support,Agent_04,22.7,59.0,24.0,0.0,1
+TKT0227,2026-09-24 00:34:38,2026-09-26 06:34:38,Medium,Email,Closed,Application Support,Agent_04,16.0,54.0,24.0,0.0,0
+TKT0228,2026-05-13 02:49:28,,Medium,Software,In Progress,Infrastructure,Agent_07,,,24.0,,0
+TKT0229,2026-02-20 18:49:43,2026-02-21 10:49:43,Low,Access Management,Resolved,Infrastructure,Agent_08,0.0,16.0,48.0,0.0,0
+TKT0230,2026-04-07 06:46:17,2026-04-09 12:46:17,High,Network,Closed,Network Operations,Agent_14,19.77,54.0,8.0,1.0,0
+TKT0231,2026-05-08 03:55:22,2026-05-10 21:55:22,Low,Printer,Closed,Application Support,Agent_15,8.0,66.0,48.0,0.0,0
+TKT0232,2026-04-30 19:48:20,,Medium,Network,Pending,Network Operations,Agent_10,,,24.0,,0
+TKT0233,2026-05-18 01:13:14,2026-05-22 08:13:14,Critical,Software,Closed,Service Desk,Agent_01,32.0,103.0,4.0,1.0,1
+TKT0234,2026-02-11 17:56:43,,Medium,Software,Open,IT Support,Agent_07,,,24.0,,0
+TKT0235,2026-01-20 20:49:27,2026-01-23 13:49:27,Medium,Hardware,Closed,Service Desk,Agent_05,20.82,65.0,24.0,0.0,0
+TKT0236,2026-08-31 01:01:57,2026-09-01 21:01:57,Medium,Network,Closed,Infrastructure,Agent_13,16.0,44.0,24.0,0.0,0
+TKT0237,2026-02-26 00:40:09,2026-02-26 18:40:09,High,Access Management,Closed,Application Support,Agent_09,8.0,18.0,8.0,0.0,0
+TKT0238,2026-06-27 11:26:31,2026-06-28 21:26:31,High,Access Management,Closed,Infrastructure,Agent_10,0.0,34.0,8.0,0.0,1
+TKT0239,2026-05-11 15:13:40,2026-05-14 04:13:40,Medium,Access Management,Resolved,IT Support,Agent_06,17.77,61.0,24.0,0.0,0
+TKT0240,2026-05-09 15:22:36,2026-05-13 08:22:36,Medium,Email,Resolved,IT Support,Agent_10,16.0,89.0,24.0,0.0,0
+TKT0241,2026-07-04 07:30:05,,High,Printer,Open,Network Operations,Agent_12,,,8.0,,0
+TKT0242,2026-01-20 22:39:53,2026-01-22 23:39:53,Medium,Hardware,Resolved,Network Operations,Agent_14,16.0,49.0,24.0,0.0,0
+TKT0243,2026-09-22 08:50:04,,High,Access Management,Pending,Application Support,Agent_06,,,8.0,,0
+TKT0244,2026-06-12 15:18:55,2026-06-15 04:18:55,High,Printer,Closed,Network Operations,Agent_09,1.68,61.0,8.0,0.0,0
+TKT0245,2026-03-22 12:33:53,2026-03-24 23:33:53,Medium,Printer,Closed,Infrastructure,Agent_09,16.0,59.0,24.0,0.0,0
+TKT0246,2026-05-18 14:11:38,,Medium,Security,Open,Infrastructure,Agent_10,,,24.0,,0
+TKT0247,2026-07-08 00:53:08,2026-07-09 13:53:08,High,Hardware,Closed,Application Support,Agent_06,12.89,37.0,8.0,1.0,0
+TKT0248,2026-07-06 08:05:31,,Medium,Security,Open,Service Desk,Agent_07,,,24.0,,0
+TKT0249,2026-06-03 05:18:32,,Low,Security,Open,IT Support,Agent_06,,,48.0,,0
+TKT0250,2026-06-21 19:14:39,2026-06-23 06:14:39,Medium,Printer,Closed,Infrastructure,Agent_03,8.0,35.0,24.0,0.0,0
+TKT0251,2026-02-12 10:03:55,2026-02-15 06:03:55,Medium,Access Management,Closed,Network Operations,Agent_01,14.93,68.0,24.0,0.0,0
+TKT0252,2026-02-08 21:54:45,2026-02-08 22:54:45,Medium,Printer,Closed,Network Operations,Agent_07,0.0,1.0,24.0,0.0,0
+TKT0253,2026-09-11 13:24:06,2026-09-13 07:24:06,Low,Email,Closed,IT Support,Agent_15,3.6,42.0,48.0,0.0,0
+TKT0254,2026-10-26 13:02:10,2026-10-26 18:02:10,High,Access Management,Closed,Application Support,Agent_15,3.96,5.0,8.0,0.0,0
+TKT0255,2026-03-10 06:28:10,,Low,Network,Pending,Network Operations,Agent_15,,,48.0,,0
+TKT0256,2026-10-18 21:12:56,,Low,Software,In Progress,Service Desk,Agent_02,,,48.0,,0
+TKT0257,2026-05-11 02:49:07,2026-05-13 19:49:07,High,Printer,Resolved,Application Support,Agent_05,24.0,65.0,8.0,1.0,0
+TKT0258,2026-03-16 21:07:56,2026-03-17 21:07:56,Low,Software,Closed,Infrastructure,Agent_13,8.0,24.0,48.0,0.0,0
+TKT0259,2026-04-25 13:49:31,2026-04-27 17:49:31,Medium,Security,Closed,Service Desk,Agent_06,8.0,52.0,24.0,0.0,0
+TKT0260,2026-02-03 16:27:16,2026-02-05 00:27:16,Medium,Network,Closed,Infrastructure,Agent_07,8.55,32.0,24.0,0.0,0
+TKT0261,2026-04-02 11:13:01,,Medium,Software,Pending,Service Desk,Agent_01,,,24.0,,0
+TKT0262,2026-04-12 13:51:07,2026-04-14 05:51:07,Medium,Printer,Closed,Application Support,Agent_11,8.0,40.0,24.0,0.0,0
+TKT0263,2026-07-15 03:49:48,,Low,Printer,Open,Infrastructure,Agent_06,,,48.0,,0
+TKT0264,2026-08-27 16:43:27,2026-08-29 16:43:27,High,Hardware,Closed,Service Desk,Agent_15,8.28,48.0,8.0,1.0,0
+TKT0265,2026-07-02 20:26:08,2026-07-06 12:26:08,Low,Security,Resolved,Service Desk,Agent_14,11.44,88.0,48.0,0.0,0
+TKT0266,2026-02-01 19:05:11,,Medium,Access Management,Open,IT Support,Agent_01,,,24.0,,0
+TKT0267,2026-08-01 16:27:39,2026-08-04 11:27:39,Low,Hardware,Resolved,Application Support,Agent_02,10.46,67.0,48.0,0.0,0
+TKT0268,2026-09-22 04:48:40,2026-09-23 03:48:40,High,Access Management,Closed,Service Desk,Agent_07,8.0,23.0,8.0,0.0,1
+TKT0269,2026-06-27 09:40:13,2026-06-27 12:40:13,Medium,Access Management,Closed,Infrastructure,Agent_14,0.0,3.0,24.0,0.0,0
+TKT0270,2026-01-02 04:06:22,2026-01-02 13:06:22,Medium,Access Management,Closed,IT Support,Agent_15,4.11,9.0,24.0,0.0,0
+TKT0271,2026-01-27 19:18:18,2026-01-28 13:18:18,Low,Email,Closed,Application Support,Agent_06,4.3,18.0,48.0,0.0,0
+TKT0272,2026-05-29 12:58:06,2026-06-01 10:58:06,Medium,Email,Closed,Infrastructure,Agent_02,6.0,70.0,24.0,0.0,0
+TKT0273,2026-03-11 07:29:41,2026-03-11 08:29:41,Low,Email,Resolved,IT Support,Agent_05,0.0,1.0,48.0,0.0,0
+TKT0274,2026-06-29 19:30:32,2026-07-01 03:30:32,Medium,Access Management,Closed,Infrastructure,Agent_03,8.0,32.0,24.0,0.0,0
+TKT0275,2026-04-18 01:14:30,,High,Printer,Open,Application Support,Agent_10,,,8.0,,0
+TKT0276,2026-10-25 12:08:08,2026-10-25 17:08:08,Low,Network,Closed,Service Desk,Agent_11,0.0,5.0,48.0,0.0,0
+TKT0277,2026-10-01 03:06:11,,Low,Hardware,Open,Service Desk,Agent_04,,,48.0,,0
+TKT0278,2026-10-20 23:23:03,2026-10-25 10:23:03,Low,Network,Closed,Service Desk,Agent_13,24.0,107.0,48.0,0.0,1
+TKT0279,2026-09-19 04:27:05,2026-09-21 23:27:05,Low,Hardware,Closed,Application Support,Agent_05,8.0,67.0,48.0,0.0,0
+TKT0280,2026-04-17 20:37:13,,Critical,Access Management,In Progress,Application Support,Agent_09,,,4.0,,0
+TKT0281,2026-07-12 11:31:14,,Critical,Software,Pending,Service Desk,Agent_06,,,4.0,,0
+TKT0282,2026-09-28 10:03:53,2026-09-30 23:03:53,Medium,Hardware,Closed,Network Operations,Agent_05,22.94,61.0,24.0,0.0,0
+TKT0283,2026-10-02 19:05:37,,High,Email,In Progress,Service Desk,Agent_09,,,8.0,,0
+TKT0284,2026-02-22 01:50:06,2026-02-24 01:50:06,Medium,Software,Closed,Service Desk,Agent_12,8.0,48.0,24.0,0.0,0
+TKT0285,2026-03-15 23:25:02,2026-03-16 09:25:02,Critical,Email,Resolved,Network Operations,Agent_13,0.42,10.0,4.0,0.0,0
+TKT0286,2026-10-23 19:31:30,2026-10-25 14:31:30,Medium,Printer,Resolved,Infrastructure,Agent_15,0.0,43.0,24.0,0.0,0
+TKT0287,2026-01-06 22:55:13,,High,Hardware,Pending,Application Support,Agent_15,,,8.0,,0
+TKT0288,2026-04-05 05:07:56,2026-04-07 09:07:56,Medium,Printer,Closed,Application Support,Agent_09,8.13,52.0,24.0,0.0,1
+TKT0289,2026-09-09 22:31:16,2026-09-11 11:31:16,Medium,Software,Closed,Infrastructure,Agent_15,10.52,37.0,24.0,0.0,1
+TKT0290,2026-03-20 21:17:07,2026-03-21 17:17:07,Medium,Email,Closed,Service Desk,Agent_15,0.0,20.0,24.0,0.0,1
+TKT0291,2026-08-15 19:34:18,2026-08-17 20:34:18,Medium,Unknown,Closed,Network Operations,Agent_08,8.0,49.0,24.0,0.0,0
+TKT0292,2026-08-02 20:21:37,2026-08-06 07:21:37,Medium,Printer,Closed,Application Support,Agent_03,24.0,83.0,24.0,0.0,0
+TKT0293,2026-10-12 13:55:56,2026-10-15 11:55:56,Low,Hardware,Closed,IT Support,Agent_09,22.0,70.0,48.0,0.0,0
+TKT0294,2026-01-14 03:15:36,,Low,Network,Pending,IT Support,Agent_07,,,48.0,,0
+TKT0295,2026-02-23 09:30:50,2026-02-26 02:30:50,Low,Hardware,Closed,Infrastructure,Agent_01,23.49,65.0,48.0,0.0,0
+TKT0296,2026-08-28 22:38:30,,Medium,Access Management,In Progress,IT Support,Agent_09,,,24.0,,0
+TKT0297,2026-08-03 05:41:26,2026-08-03 08:41:26,Medium,Network,Resolved,Service Desk,Agent_14,0.0,3.0,24.0,0.0,0
+TKT0298,2026-09-29 00:31:04,,Medium,Security,Pending,IT Support,Agent_09,,,24.0,,0
+TKT0299,2026-02-27 19:49:30,2026-03-01 22:49:30,High,Access Management,Resolved,IT Support,Agent_06,0.0,51.0,8.0,0.0,0
+TKT0300,2026-06-07 16:26:59,,Medium,Hardware,Pending,IT Support,Agent_11,,,24.0,,0
+TKT0301,2026-09-10 09:27:19,2026-09-10 17:27:19,Low,Network,Closed,IT Support,Agent_12,7.54,8.0,48.0,0.0,0
+TKT0302,2026-03-08 13:24:38,2026-03-09 02:24:38,High,Security,Closed,IT Support,Agent_04,0.0,13.0,8.0,0.0,0
+TKT0303,2026-03-24 02:32:59,,Low,Printer,In Progress,IT Support,Agent_11,,,48.0,,0
+TKT0304,2026-04-19 21:15:57,2026-04-21 14:15:57,Low,Access Management,Resolved,IT Support,Agent_04,13.27,41.0,48.0,0.0,0
+TKT0305,2026-08-16 23:34:23,,High,Security,Open,Infrastructure,Agent_03,,,8.0,,0
+TKT0306,2026-08-08 00:28:17,,High,Security,In Progress,Infrastructure,Agent_07,,,8.0,,0
+TKT0307,2026-10-21 10:47:19,,Medium,Security,Pending,Infrastructure,Agent_01,,,24.0,,0
+TKT0308,2026-02-07 22:29:51,2026-02-11 03:29:51,Medium,Security,Closed,Infrastructure,Agent_01,16.0,77.0,24.0,0.0,0
+TKT0309,2026-09-04 06:27:15,2026-09-06 14:27:15,High,Email,Closed,Service Desk,Agent_11,8.0,56.0,8.0,0.0,0
+TKT0310,2026-05-28 14:32:04,2026-05-29 01:32:04,High,Access Management,Closed,Network Operations,Agent_07,2.47,11.0,8.0,0.0,0
+TKT0311,2026-10-04 09:18:42,,Low,Hardware,Open,IT Support,Agent_01,,,48.0,,0
+TKT0312,2026-04-30 17:15:39,2026-05-03 01:15:39,Medium,Security,Closed,Service Desk,Agent_09,8.0,56.0,24.0,0.0,0
+TKT0313,2026-07-19 00:17:41,2026-07-22 05:17:41,Medium,Unknown,Closed,Application Support,Agent_01,16.0,77.0,24.0,0.0,0
+TKT0314,2026-04-24 08:12:52,2026-04-26 11:12:52,Medium,Security,Closed,Network Operations,Agent_11,8.0,51.0,24.0,0.0,1
+TKT0315,2026-05-28 20:40:46,2026-05-29 18:40:46,High,Software,Closed,Infrastructure,Agent_07,8.0,22.0,8.0,0.0,0
+TKT0316,2026-04-27 09:53:36,2026-05-01 10:53:36,Medium,Network,Closed,Service Desk,Agent_04,33.0,97.0,24.0,1.0,1
+TKT0317,2026-06-27 19:34:47,2026-07-01 03:34:47,High,Software,Closed,Infrastructure,Agent_08,16.0,80.0,8.0,1.0,0
+TKT0318,2026-05-10 23:58:03,,Unknown,Security,In Progress,Infrastructure,Agent_06,,,,,0
+TKT0319,2026-08-23 06:20:11,2026-08-24 23:20:11,Low,Hardware,Closed,Application Support,Agent_10,8.0,41.0,48.0,0.0,0
+TKT0320,2026-10-31 16:31:45,2026-11-01 07:31:45,High,Email,Closed,Network Operations,Agent_10,0.0,15.0,8.0,0.0,0
+TKT0321,2026-07-31 21:37:54,2026-08-03 06:37:54,High,Security,Resolved,Infrastructure,Agent_14,0.0,57.0,8.0,0.0,1
+TKT0322,2026-09-27 01:41:34,,Critical,Security,Open,Network Operations,Agent_11,,,4.0,,0
+TKT0323,2026-04-28 14:36:17,2026-04-29 00:36:17,High,Printer,Closed,Service Desk,Agent_08,2.4,10.0,8.0,0.0,0
+TKT0324,2026-08-15 02:54:27,,Medium,Access Management,Pending,Service Desk,Agent_01,,,24.0,,0
+TKT0325,2026-05-20 15:03:27,2026-05-21 05:03:27,Medium,Security,Resolved,Network Operations,Agent_11,1.94,14.0,24.0,0.0,0
+TKT0326,2026-09-16 03:23:45,2026-09-19 18:23:45,Medium,Printer,Resolved,Application Support,Agent_13,24.0,87.0,24.0,0.0,0
+TKT0327,2026-05-09 18:42:18,2026-05-12 12:42:18,Low,Email,Closed,Service Desk,Agent_10,11.71,66.0,48.0,0.0,0
+TKT0328,2026-09-25 01:29:48,2026-09-28 05:29:48,Medium,Email,Closed,Network Operations,Agent_06,8.0,76.0,24.0,0.0,0
+TKT0329,2026-01-10 12:56:25,2026-01-12 07:56:25,Medium,Software,Closed,Infrastructure,Agent_08,0.0,43.0,24.0,0.0,1
+TKT0330,2026-03-22 08:08:35,2026-03-24 18:08:35,Medium,Software,Closed,IT Support,Agent_05,16.0,58.0,24.0,0.0,0
+TKT0331,2026-01-18 08:28:34,2026-01-21 23:28:34,Low,Network,Closed,Network Operations,Agent_09,24.0,87.0,48.0,0.0,0
+TKT0332,2026-03-09 18:01:19,2026-03-13 16:01:19,Medium,Software,Resolved,Network Operations,Agent_03,31.02,94.0,24.0,1.0,1
+TKT0333,2026-09-06 17:41:44,2026-09-09 03:41:44,Medium,Email,Closed,Application Support,Agent_07,16.0,58.0,24.0,0.0,0
+TKT0334,,2026-01-03 02:28:38,Medium,Hardware,Closed,IT Support,Agent_13,,,24.0,,0
+TKT0335,2026-07-28 12:10:05,2026-07-31 03:10:05,High,Software,Closed,Infrastructure,Agent_10,20.83,63.0,8.0,1.0,0
+TKT0336,2026-05-31 22:22:49,2026-06-04 06:22:49,Medium,Access Management,Closed,Infrastructure,Agent_15,24.0,80.0,24.0,0.0,0
+TKT0337,2026-08-27 15:24:38,2026-08-28 06:24:38,Medium,Printer,Closed,Infrastructure,Agent_12,1.59,15.0,24.0,0.0,0
+TKT0338,2026-02-24 21:33:25,2026-02-25 21:33:25,Medium,Email,Resolved,Application Support,Agent_11,8.0,24.0,24.0,0.0,0
+TKT0339,2026-07-28 16:44:16,,Medium,Printer,Pending,Application Support,Agent_05,,,24.0,,0
+TKT0340,2026-02-24 11:39:30,2026-02-24 13:39:30,High,Security,Closed,Network Operations,Agent_04,2.0,2.0,8.0,0.0,0
+TKT0341,2026-05-30 02:37:08,2026-06-01 08:37:08,Low,Access Management,Resolved,Application Support,Agent_08,0.0,54.0,48.0,0.0,0
+TKT0342,2026-03-06 22:54:55,,High,Network,Open,Infrastructure,Agent_04,,,8.0,,0
+TKT0343,2026-07-28 18:52:31,2026-07-31 10:52:31,High,Security,Closed,Service Desk,Agent_02,17.88,64.0,8.0,1.0,0
+TKT0344,2026-08-11 10:04:54,2026-08-14 16:04:54,High,Security,Resolved,Application Support,Agent_09,30.0,78.0,8.0,1.0,1
+TKT0345,2026-03-26 20:57:30,,Low,Network,Open,Infrastructure,Agent_14,,,48.0,,0
+TKT0346,2026-01-13 12:24:32,,Unknown,Software,In Progress,IT Support,Agent_13,,,,,0
+TKT0347,2026-04-03 00:29:50,2026-04-06 07:29:50,High,Printer,Resolved,Application Support,Agent_03,8.0,79.0,8.0,0.0,0
+TKT0348,2026-08-28 06:56:43,,High,Hardware,Open,Infrastructure,Agent_09,,,8.0,,0
+TKT0349,2026-04-20 03:54:08,2026-04-23 05:54:08,Medium,Hardware,Closed,Service Desk,Agent_15,24.0,74.0,24.0,0.0,0
+TKT0350,2026-09-21 19:31:42,,Low,Hardware,Pending,IT Support,Agent_05,,,48.0,,0
+TKT0351,2026-09-12 17:23:47,2026-09-14 01:23:47,High,Security,Closed,Application Support,Agent_08,0.0,32.0,8.0,0.0,0
+TKT0352,2026-02-25 05:08:08,2026-02-28 15:08:08,Medium,Software,Resolved,IT Support,Agent_07,24.0,82.0,24.0,0.0,0
+TKT0353,2026-07-20 05:51:57,,Medium,Printer,Pending,Infrastructure,Agent_10,,,24.0,,0
+TKT0354,2026-01-01 23:03:02,,Low,Security,Open,Infrastructure,Agent_14,,,48.0,,0
+TKT0355,2026-01-25 14:17:05,2026-01-28 06:17:05,Low,Email,Closed,Infrastructure,Agent_14,16.0,64.0,48.0,0.0,0
+TKT0356,2026-04-21 03:16:44,2026-04-23 21:16:44,Medium,Access Management,Closed,IT Support,Agent_02,24.0,66.0,24.0,0.0,1
+TKT0357,2026-09-01 04:24:58,2026-09-04 04:24:58,Low,Email,Closed,Application Support,Agent_04,24.0,72.0,48.0,0.0,1
+TKT0358,2026-09-25 10:08:29,2026-09-27 01:08:29,Low,Unknown,Closed,Infrastructure,Agent_05,6.86,39.0,48.0,0.0,1
+TKT0359,2026-02-02 00:12:54,2026-02-05 18:12:54,Medium,Printer,Closed,Application Support,Agent_11,32.0,90.0,24.0,1.0,0
+TKT0360,2026-02-05 10:02:16,2026-02-06 15:02:16,Medium,Network,Closed,Application Support,Agent_01,13.0,29.0,24.0,0.0,0
+TKT0361,2026-01-04 03:08:54,2026-01-05 12:08:54,Medium,Security,Closed,Network Operations,Agent_07,3.15,33.0,24.0,0.0,1
+TKT0362,2026-02-04 16:37:33,2026-02-05 10:37:33,Medium,Network,Closed,Network Operations,Agent_11,2.0,18.0,24.0,0.0,0
+TKT0363,2026-09-20 23:22:30,2026-09-23 08:22:30,High,Access Management,Resolved,Infrastructure,Agent_12,16.0,57.0,8.0,1.0,0
+TKT0364,2026-03-24 17:49:14,,Medium,Hardware,In Progress,Network Operations,Agent_02,,,24.0,,0
+TKT0365,2026-02-09 00:24:09,2026-02-10 17:24:09,High,Network,Resolved,Network Operations,Agent_04,16.0,41.0,8.0,1.0,0
+TKT0366,2026-04-18 13:31:32,2026-04-20 02:31:32,Medium,Hardware,Resolved,IT Support,Agent_14,0.0,37.0,24.0,0.0,0
+TKT0367,2026-09-13 16:46:58,2026-09-15 19:46:58,Low,Hardware,Closed,IT Support,Agent_13,16.0,51.0,48.0,0.0,0
+TKT0368,2026-04-03 22:49:13,2026-04-06 18:49:13,Medium,Network,Closed,Infrastructure,Agent_15,8.0,68.0,24.0,0.0,0
+TKT0369,2026-05-03 21:44:20,,High,Security,In Progress,Network Operations,Agent_13,,,8.0,,0
+TKT0370,2026-07-02 22:10:28,2026-07-04 08:10:28,Low,Security,Closed,IT Support,Agent_15,8.0,34.0,48.0,0.0,0
+TKT0371,2026-01-24 11:36:38,2026-01-26 17:36:38,Low,Email,Closed,Application Support,Agent_02,8.0,54.0,48.0,0.0,0
+TKT0372,2026-09-06 18:14:24,2026-09-09 12:14:24,Medium,Access Management,Closed,Network Operations,Agent_09,19.24,66.0,24.0,0.0,0
+TKT0373,2026-05-07 21:32:00,,Medium,Printer,Open,IT Support,Agent_05,,,24.0,,0
+TKT0374,2026-09-29 08:07:52,2026-09-29 23:07:52,Medium,Security,Closed,Service Desk,Agent_10,8.0,15.0,24.0,0.0,0
+TKT0375,2026-01-22 08:54:14,2026-01-23 02:54:14,Medium,Printer,Resolved,IT Support,Agent_03,8.0,18.0,24.0,0.0,0
+TKT0376,2026-07-12 18:54:13,2026-07-14 04:54:13,Low,Access Management,Closed,Infrastructure,Agent_12,8.0,34.0,48.0,0.0,1
+TKT0377,2026-02-15 20:22:06,2026-02-16 05:22:06,Low,Network,Closed,Service Desk,Agent_11,0.0,9.0,48.0,0.0,0
+TKT0378,2026-01-30 22:20:41,2026-01-31 20:20:41,Medium,Access Management,Closed,Network Operations,Agent_05,0.0,22.0,24.0,0.0,0
+TKT0379,2026-10-28 07:56:53,2026-10-31 01:56:53,High,Access Management,Resolved,IT Support,Agent_01,24.0,66.0,8.0,1.0,0
+TKT0380,2026-01-05 18:31:59,2026-01-06 17:31:59,High,Email,Closed,Application Support,Agent_04,8.0,23.0,8.0,0.0,1
+TKT0381,2026-05-05 23:24:43,2026-05-08 03:24:43,High,Printer,Closed,IT Support,Agent_03,16.0,52.0,8.0,1.0,1
+TKT0382,2026-03-28 16:14:07,,Low,Network,Pending,Infrastructure,Agent_13,,,48.0,,0
+TKT0383,2026-05-01 15:54:47,2026-05-04 16:54:47,Medium,Access Management,Closed,Service Desk,Agent_04,9.0,73.0,24.0,0.0,0
+TKT0384,2026-06-30 04:06:36,,Medium,Email,Pending,Service Desk,Agent_13,,,24.0,,0
+TKT0385,2026-04-06 04:44:53,2026-04-09 21:44:53,High,Email,Closed,Infrastructure,Agent_01,32.0,89.0,8.0,1.0,0
+TKT0386,2026-10-22 17:43:56,,Medium,Security,Open,Service Desk,Agent_04,,,24.0,,0
+TKT0387,2026-06-13 00:58:02,,Unknown,Network,Pending,IT Support,Agent_01,,,,,0
+TKT0388,2026-03-31 21:28:50,2026-04-02 03:28:50,Low,Access Management,Closed,Service Desk,Agent_03,8.0,30.0,48.0,0.0,1
+TKT0389,2026-09-05 11:16:50,2026-09-06 04:16:50,Low,Network,Resolved,Network Operations,Agent_05,0.0,17.0,48.0,0.0,0
+TKT0390,2026-04-12 08:36:42,2026-04-14 16:36:42,Low,Security,Closed,Network Operations,Agent_02,15.61,56.0,48.0,0.0,1
+TKT0391,2026-03-20 17:25:07,2026-03-23 03:25:07,High,Security,Resolved,Application Support,Agent_06,0.0,58.0,8.0,0.0,0
+TKT0392,2026-06-07 20:58:17,,High,Software,Pending,Application Support,Agent_05,,,8.0,,0
+TKT0393,2026-02-16 13:40:31,2026-02-19 21:40:31,High,Security,Resolved,Network Operations,Agent_14,27.32,80.0,8.0,1.0,1
+TKT0394,2026-05-08 07:15:30,2026-05-08 14:15:30,High,Printer,Closed,Infrastructure,Agent_05,5.26,7.0,8.0,0.0,0
+TKT0395,2026-03-09 12:33:53,,Critical,Email,In Progress,Network Operations,Agent_02,,,4.0,,0
+TKT0396,2026-06-29 10:33:18,2026-06-30 15:33:18,High,Security,Closed,Network Operations,Agent_14,13.0,29.0,8.0,1.0,0
+TKT0397,2026-06-05 13:41:35,,Medium,Printer,Pending,Infrastructure,Agent_15,,,24.0,,0
+TKT0398,2026-01-30 02:55:52,2026-01-30 19:55:52,Critical,Network,Closed,Infrastructure,Agent_02,8.0,17.0,4.0,1.0,0
+TKT0399,2026-01-17 13:57:30,2026-01-19 16:57:30,Low,Network,Closed,IT Support,Agent_07,7.96,51.0,48.0,0.0,0
+TKT0400,2026-09-23 08:00:21,2026-09-25 18:00:21,Medium,Software,Closed,IT Support,Agent_10,24.0,58.0,24.0,0.0,0
+TKT0401,2026-08-29 11:08:37,2026-09-01 01:08:37,Medium,Printer,Closed,IT Support,Agent_05,8.0,62.0,24.0,0.0,0
+TKT0402,2026-05-29 17:57:40,2026-06-02 02:57:40,High,Hardware,Resolved,Service Desk,Agent_13,8.0,81.0,8.0,0.0,0
+TKT0403,2026-01-08 14:01:57,,Low,Security,Open,Application Support,Agent_06,,,48.0,,0
+TKT0404,2026-08-08 16:15:01,2026-08-09 21:15:01,Medium,Email,Closed,Infrastructure,Agent_01,0.0,29.0,24.0,0.0,0
+TKT0405,2026-07-03 04:25:01,2026-07-03 17:25:01,Medium,Security,Resolved,Network Operations,Agent_11,8.0,13.0,24.0,0.0,0
+TKT0406,2026-04-04 15:42:25,,High,Security,Open,Network Operations,Agent_10,,,8.0,,0
+TKT0407,2026-05-31 20:21:37,,Medium,Security,Pending,Service Desk,Agent_06,,,24.0,,0
+TKT0408,2026-10-14 15:38:17,2026-10-17 16:38:17,Medium,Access Management,Closed,Service Desk,Agent_04,17.36,73.0,24.0,0.0,0
+TKT0409,2026-07-11 03:53:08,2026-07-14 09:53:08,Medium,Hardware,Closed,IT Support,Agent_09,8.89,78.0,24.0,0.0,0
+TKT0410,2026-07-05 15:10:49,2026-07-06 14:10:49,Critical,Access Management,Closed,IT Support,Agent_01,5.18,23.0,4.0,1.0,0
+TKT0411,2026-02-27 08:46:32,,Medium,Hardware,Open,Infrastructure,Agent_02,,,24.0,,0
+TKT0412,2026-05-26 02:07:06,2026-05-27 20:07:06,Medium,Printer,Closed,Network Operations,Agent_12,16.0,42.0,24.0,0.0,0
+TKT0413,2026-06-19 15:54:30,2026-06-23 08:54:30,Low,Email,Resolved,Service Desk,Agent_13,9.09,89.0,48.0,0.0,0
+TKT0414,2026-05-19 13:51:18,,High,Access Management,Open,Infrastructure,Agent_03,,,8.0,,0
+TKT0415,2026-03-11 00:21:40,,Medium,Printer,Pending,Service Desk,Agent_01,,,24.0,,0
+TKT0416,2026-03-12 17:07:29,,Medium,Security,Pending,IT Support,Agent_15,,,24.0,,0
+TKT0417,2026-07-12 16:46:47,2026-07-13 14:46:47,High,Printer,Closed,IT Support,Agent_14,5.78,22.0,8.0,0.0,0
+TKT0418,2026-10-03 08:02:25,,Medium,Printer,In Progress,Network Operations,Agent_04,,,24.0,,0
+TKT0419,2026-09-27 04:52:09,,Critical,Software,Open,Application Support,Agent_08,,,4.0,,0
+TKT0420,2026-10-12 12:10:56,,Medium,Hardware,In Progress,Infrastructure,Agent_09,,,24.0,,0
+TKT0421,2026-05-26 18:29:34,,High,Email,Open,Network Operations,Agent_03,,,8.0,,0
+TKT0422,2026-06-25 06:18:13,2026-06-25 20:18:13,Critical,Security,Closed,Infrastructure,Agent_03,8.0,14.0,4.0,1.0,0
+TKT0423,2026-05-26 19:31:16,2026-05-29 11:31:16,High,Network,Resolved,Service Desk,Agent_15,18.52,64.0,8.0,1.0,1
+TKT0424,2026-07-07 11:25:58,,Medium,Email,Pending,Application Support,Agent_03,,,24.0,,0
+TKT0425,2026-01-21 19:10:32,,High,Hardware,Pending,Service Desk,Agent_05,,,8.0,,0
+TKT0426,2026-09-14 13:13:07,2026-09-17 04:13:07,High,Hardware,Closed,IT Support,Agent_06,19.78,63.0,8.0,1.0,0
+TKT0427,2026-01-02 11:33:49,,Medium,Software,In Progress,Network Operations,Agent_02,,,24.0,,0
+TKT0428,2026-01-10 23:52:26,2026-01-11 14:52:26,High,Unknown,Closed,Application Support,Agent_08,0.0,15.0,8.0,0.0,0
+TKT0429,2026-07-09 22:42:45,2026-07-11 22:42:45,Low,Software,Closed,Infrastructure,Agent_03,8.0,48.0,48.0,0.0,0
+TKT0430,2026-06-23 02:55:36,2026-06-26 03:55:36,Critical,Email,Closed,Network Operations,Agent_13,24.0,73.0,4.0,1.0,0
+TKT0431,2026-09-28 11:34:47,2026-10-01 15:34:47,Medium,Network,Resolved,Network Operations,Agent_09,28.0,76.0,24.0,1.0,0
+TKT0432,2026-01-24 16:24:34,2026-01-28 19:24:34,Low,Security,Resolved,Network Operations,Agent_08,24.0,99.0,48.0,0.0,1
+TKT0433,2026-04-27 01:30:12,,Critical,Security,Open,Service Desk,Agent_13,,,4.0,,0
+TKT0434,2026-08-10 22:37:48,2026-08-12 03:37:48,Medium,Access Management,Closed,Network Operations,Agent_03,8.0,29.0,24.0,0.0,1
+TKT0435,2026-01-17 13:46:05,2026-01-20 20:46:05,Medium,Printer,Closed,Infrastructure,Agent_15,16.0,79.0,24.0,0.0,1
+TKT0436,2026-10-10 09:05:28,2026-10-12 03:05:28,Low,Network,Closed,Service Desk,Agent_08,0.0,42.0,48.0,0.0,0
+TKT0437,2026-01-05 19:14:20,2026-01-08 01:14:20,Low,Access Management,Resolved,Network Operations,Agent_03,16.0,54.0,48.0,0.0,0
+TKT0438,2026-08-09 01:02:17,,Medium,Security,Pending,Service Desk,Agent_13,,,24.0,,0
+TKT0439,2026-02-09 05:17:56,2026-02-10 15:17:56,Low,Security,Resolved,Application Support,Agent_11,14.3,34.0,48.0,0.0,0
+TKT0440,2026-07-08 13:58:41,2026-07-11 21:58:41,Medium,Email,Closed,Application Support,Agent_01,19.02,80.0,24.0,0.0,0
+TKT0441,2026-06-03 17:03:20,2026-06-05 04:03:20,Low,Software,Resolved,Infrastructure,Agent_01,8.0,35.0,48.0,0.0,0
+TKT0442,2026-05-12 05:08:24,2026-05-16 21:08:24,Low,Software,Closed,Network Operations,Agent_03,32.0,112.0,48.0,0.0,1
+TKT0443,2026-04-27 16:40:50,,Low,Email,Open,Application Support,Agent_10,,,48.0,,0
+TKT0444,2026-09-08 17:00:25,2026-09-12 01:00:25,High,Email,Closed,IT Support,Agent_09,24.0,80.0,8.0,1.0,1
+TKT0445,2026-03-03 17:43:50,2026-03-06 13:43:50,Critical,Printer,Closed,IT Support,Agent_03,20.73,68.0,4.0,1.0,0
+TKT0446,2026-03-16 20:41:07,,Low,Hardware,In Progress,IT Support,Agent_15,,,48.0,,0
+TKT0447,2026-05-20 22:56:21,2026-05-24 08:56:21,Medium,Software,Closed,IT Support,Agent_04,16.0,82.0,24.0,0.0,0
+TKT0448,2026-05-25 15:38:30,2026-05-29 02:38:30,Medium,Email,Closed,Network Operations,Agent_14,25.36,83.0,24.0,1.0,1
+TKT0449,2026-04-11 10:53:06,2026-04-12 07:53:06,Medium,Printer,Closed,Network Operations,Agent_14,0.0,21.0,24.0,0.0,0
+TKT0450,2026-03-27 23:08:29,2026-03-28 02:08:29,Medium,Printer,Closed,IT Support,Agent_08,0.0,3.0,24.0,0.0,0
+TKT0451,2026-02-21 09:15:24,,Medium,Access Management,Open,Infrastructure,Agent_12,,,24.0,,0
+TKT0452,2026-10-03 11:47:26,,Medium,Email,In Progress,Infrastructure,Agent_04,,,24.0,,0
+TKT0453,2026-07-01 05:56:26,,Medium,Access Management,In Progress,IT Support,Agent_09,,,24.0,,0
+TKT0454,2026-09-15 05:36:00,2026-09-16 18:36:00,Low,Security,Closed,IT Support,Agent_08,16.0,37.0,48.0,0.0,0
+TKT0455,2026-01-25 19:00:16,2026-01-30 06:00:16,Medium,Software,Resolved,Infrastructure,Agent_04,32.0,107.0,24.0,1.0,1
+TKT0456,2026-02-28 05:26:32,,Medium,Hardware,In Progress,Service Desk,Agent_07,,,24.0,,0
+TKT0457,2026-09-14 12:35:19,,Medium,Hardware,Open,Infrastructure,Agent_15,,,24.0,,0
+TKT0458,2026-06-12 13:18:53,2026-06-13 14:18:53,Medium,Printer,Closed,Network Operations,Agent_11,3.69,25.0,24.0,0.0,0
+TKT0459,2026-07-27 15:09:37,,Medium,Email,In Progress,Infrastructure,Agent_14,,,24.0,,0
+TKT0460,,2026-03-09 10:23:25,Low,Access Management,Closed,Network Operations,Agent_11,,,48.0,,0
+TKT0461,2026-05-11 08:19:16,2026-05-13 14:19:16,Medium,Hardware,Closed,Infrastructure,Agent_05,21.32,54.0,24.0,0.0,0
+TKT0462,2026-08-16 09:54:52,2026-08-19 12:54:52,High,Security,Closed,Service Desk,Agent_02,19.91,75.0,8.0,1.0,0
+TKT0463,2026-07-03 09:24:23,2026-07-05 00:24:23,Low,Access Management,Closed,IT Support,Agent_14,7.59,39.0,48.0,0.0,0
+TKT0464,2026-02-28 13:21:25,2026-03-03 10:21:25,Unknown,Hardware,Closed,Network Operations,Agent_13,9.36,69.0,,,1
+TKT0465,2026-02-01 09:13:02,,Medium,Printer,Pending,IT Support,Agent_08,,,24.0,,0
+TKT0466,2026-04-17 05:27:52,2026-04-17 17:27:52,High,Security,Closed,Service Desk,Agent_07,8.0,12.0,8.0,0.0,0
+TKT0467,2026-09-04 00:31:54,,Medium,Email,Pending,Service Desk,Agent_04,,,24.0,,0
+TKT0468,2026-10-11 18:14:10,,Medium,Network,In Progress,Network Operations,Agent_01,,,24.0,,0
+TKT0469,2026-09-20 19:44:59,2026-09-22 11:44:59,Critical,Printer,Closed,IT Support,Agent_07,10.75,40.0,4.0,1.0,0
+TKT0470,2026-07-15 11:26:09,2026-07-17 22:26:09,Medium,Hardware,Closed,Service Desk,Agent_09,21.56,59.0,24.0,0.0,0
+TKT0471,2026-05-12 04:51:06,,Medium,Printer,Pending,Application Support,Agent_06,,,24.0,,0
+TKT0472,2026-10-19 07:35:02,2026-10-20 00:35:02,High,Security,Closed,IT Support,Agent_10,8.0,17.0,8.0,0.0,0
+TKT0473,2026-07-15 23:31:32,,High,Software,Open,Infrastructure,Agent_13,,,8.0,,0
+TKT0474,2026-07-27 16:04:36,,Medium,Access Management,Pending,IT Support,Agent_01,,,24.0,,0
+TKT0475,2026-09-25 20:56:01,2026-09-29 14:56:01,High,Email,Closed,Network Operations,Agent_12,13.93,90.0,8.0,1.0,0
+TKT0476,2026-09-24 07:33:37,2026-09-25 18:33:37,Medium,Software,Closed,Service Desk,Agent_12,16.0,35.0,24.0,0.0,0
+TKT0477,2026-02-23 06:27:24,2026-02-23 21:27:24,Medium,Network,Closed,Application Support,Agent_04,8.0,15.0,24.0,0.0,0
+TKT0478,2026-08-25 12:18:29,,High,Software,In Progress,Application Support,Agent_05,,,8.0,,0
+TKT0479,2026-03-04 06:47:25,,Critical,Email,In Progress,Infrastructure,Agent_04,,,4.0,,0
+TKT0480,2026-01-02 01:31:12,,Critical,Network,In Progress,Application Support,Agent_03,,,4.0,,0
+TKT0481,2026-02-04 23:37:52,,Low,Network,Open,Network Operations,Agent_08,,,48.0,,0
+TKT0482,2026-04-25 23:07:36,2026-04-27 13:07:36,High,Network,Closed,Infrastructure,Agent_07,4.13,38.0,8.0,0.0,0
+TKT0483,2026-10-14 19:41:36,,High,Security,Open,Network Operations,Agent_11,,,8.0,,0
+TKT0484,2026-09-09 08:19:42,,High,Software,In Progress,IT Support,Agent_06,,,8.0,,0
+TKT0485,2026-05-14 02:24:26,2026-05-16 04:24:26,High,Email,Closed,Application Support,Agent_11,16.0,50.0,8.0,1.0,0
+TKT0486,2026-03-06 18:29:25,,High,Printer,Open,Network Operations,Agent_02,,,8.0,,0
+TKT0487,2026-06-11 13:39:33,,Unknown,Email,Open,Service Desk,Agent_07,,,,,0
+TKT0488,2026-10-30 14:20:15,,Medium,Network,In Progress,Network Operations,Agent_08,,,24.0,,0
+TKT0489,2026-07-09 13:38:02,2026-07-11 06:38:02,High,Email,Closed,Service Desk,Agent_13,11.37,41.0,8.0,1.0,0
+TKT0490,2026-10-16 19:04:34,2026-10-20 01:04:34,Medium,Access Management,Closed,Service Desk,Agent_02,8.0,78.0,24.0,0.0,1
+TKT0491,2026-06-18 02:26:05,2026-06-20 04:26:05,Medium,Hardware,Closed,Service Desk,Agent_15,16.0,50.0,24.0,0.0,0
+TKT0492,2026-08-27 00:46:21,,Critical,Printer,Pending,Application Support,Agent_14,,,4.0,,0
+TKT0493,2026-03-06 05:40:33,2026-03-06 12:40:33,Critical,Unknown,Closed,Network Operations,Agent_09,3.68,7.0,4.0,0.0,0
+TKT0494,2026-09-07 20:09:07,2026-09-10 22:09:07,Medium,Security,Closed,IT Support,Agent_14,24.0,74.0,24.0,0.0,0
+TKT0495,2026-07-13 13:56:52,,Medium,Network,Pending,IT Support,Agent_07,,,24.0,,0
+TKT0496,2026-06-10 03:16:25,2026-06-13 11:16:25,Critical,Access Management,Closed,Infrastructure,Agent_15,24.0,80.0,4.0,1.0,0
+TKT0497,2026-07-17 10:03:04,2026-07-18 09:03:04,Medium,Printer,Resolved,Application Support,Agent_06,6.95,23.0,24.0,0.0,1
+TKT0498,2026-08-06 12:59:03,2026-08-08 22:59:03,Low,Access Management,Closed,IT Support,Agent_13,12.02,58.0,48.0,0.0,0
+TKT0499,2026-09-13 21:29:19,2026-09-15 11:29:19,High,Software,Closed,Service Desk,Agent_06,10.49,38.0,8.0,1.0,0
+TKT0500,2026-09-30 16:00:34,2026-10-03 01:00:34,High,Hardware,Closed,Service Desk,Agent_04,16.99,57.0,8.0,1.0,1
+TKT0501,2026-03-14 20:01:52,2026-03-15 21:01:52,High,Unknown,Closed,IT Support,Agent_13,0.0,25.0,8.0,0.0,0
+TKT0502,2026-06-10 23:08:37,,Critical,Printer,In Progress,Application Support,Agent_08,,,4.0,,0
+TKT0503,2026-09-13 17:15:40,2026-09-14 00:15:40,Medium,Access Management,Closed,Application Support,Agent_14,0.0,7.0,24.0,0.0,0
+TKT0504,2026-08-16 05:43:13,,Medium,Access Management,Open,Service Desk,Agent_03,,,24.0,,0
+TKT0505,2026-10-11 16:42:13,2026-10-13 10:42:13,Low,Network,Closed,Application Support,Agent_07,9.7,42.0,48.0,0.0,0
+TKT0506,2026-08-25 12:13:57,2026-08-27 02:13:57,Low,Security,Closed,Network Operations,Agent_03,12.77,38.0,48.0,0.0,0
+TKT0507,2026-06-10 07:03:59,2026-06-12 23:03:59,Medium,Printer,Closed,Network Operations,Agent_04,24.0,64.0,24.0,0.0,1
+TKT0508,2026-03-23 10:39:50,2026-03-27 04:39:50,Medium,Software,Resolved,Service Desk,Agent_09,30.34,90.0,24.0,1.0,1
+TKT0509,2026-09-27 15:27:23,2026-09-30 18:27:23,Medium,Printer,Closed,Application Support,Agent_11,24.0,75.0,24.0,0.0,0
+TKT0510,2026-10-18 10:38:30,2026-10-19 05:38:30,Low,Access Management,Closed,IT Support,Agent_07,0.0,19.0,48.0,0.0,1
+TKT0511,2026-02-26 10:32:35,2026-02-27 23:32:35,Critical,Network,Closed,Infrastructure,Agent_03,14.46,37.0,4.0,1.0,0
+TKT0512,2026-01-25 02:11:16,2026-01-27 12:11:16,Medium,Software,Closed,Service Desk,Agent_14,11.19,58.0,24.0,0.0,0
+TKT0513,2026-09-20 08:21:31,2026-09-21 15:21:31,Medium,Security,Closed,Infrastructure,Agent_12,6.36,31.0,24.0,0.0,0
+TKT0514,2026-09-16 01:31:44,2026-09-19 06:31:44,Critical,Email,Closed,IT Support,Agent_12,24.0,77.0,4.0,1.0,1
+TKT0515,2026-04-08 14:40:08,,High,Security,Open,Network Operations,Agent_15,,,8.0,,0
+TKT0516,2026-09-04 03:20:12,2026-09-07 09:20:12,Medium,Printer,Closed,Network Operations,Agent_05,8.34,78.0,24.0,0.0,0
+TKT0517,2026-06-24 07:15:29,2026-06-27 09:15:29,High,Printer,Closed,IT Support,Agent_07,24.0,74.0,8.0,1.0,1
+TKT0518,2026-04-19 09:30:52,2026-04-21 19:30:52,Medium,Hardware,Closed,IT Support,Agent_03,16.0,58.0,24.0,0.0,1
+TKT0519,2026-05-06 07:07:47,,Medium,Security,Pending,Infrastructure,Agent_08,,,24.0,,0
+TKT0520,2026-08-11 09:44:11,,Medium,Network,Open,Network Operations,Agent_09,,,24.0,,0
+TKT0521,2026-01-27 11:27:02,2026-01-29 08:27:02,Low,Hardware,Closed,Network Operations,Agent_11,13.55,45.0,48.0,0.0,0
+TKT0522,2026-05-09 21:22:42,2026-05-12 10:22:42,Medium,Software,Closed,IT Support,Agent_02,9.38,61.0,24.0,0.0,0
+TKT0523,2026-09-17 18:57:30,,Medium,Hardware,In Progress,Network Operations,Agent_01,,,24.0,,0
+TKT0524,2026-09-23 01:50:23,,Low,Email,In Progress,Infrastructure,Agent_09,,,48.0,,0
+TKT0525,2026-10-09 03:56:30,,High,Access Management,In Progress,Service Desk,Agent_08,,,8.0,,0
+TKT0526,2026-07-09 01:20:55,2026-07-09 23:20:55,Critical,Printer,Closed,Service Desk,Agent_01,8.0,22.0,4.0,1.0,0
+TKT0527,2026-09-01 11:26:23,2026-09-03 18:26:23,Critical,Printer,Resolved,IT Support,Agent_04,21.56,55.0,4.0,1.0,0
+TKT0528,2026-07-28 20:13:57,,Low,Printer,Open,Network Operations,Agent_01,,,48.0,,0
+TKT0529,2026-06-28 08:17:21,2026-06-29 17:17:21,Medium,Network,Closed,IT Support,Agent_10,8.0,33.0,24.0,0.0,0
+TKT0530,2026-03-30 09:48:39,2026-04-01 02:48:39,Low,Email,Closed,Application Support,Agent_11,15.19,41.0,48.0,0.0,0
+TKT0531,2026-02-15 22:41:22,,Medium,Printer,Open,Service Desk,Agent_01,,,24.0,,0
+TKT0532,2026-09-30 04:41:38,,Low,Software,Pending,Infrastructure,Agent_10,,,48.0,,0
+TKT0533,2026-02-03 14:17:13,2026-02-06 09:17:13,High,Email,Closed,Network Operations,Agent_03,19.0,67.0,8.0,1.0,1
+TKT0534,2026-10-18 00:15:03,,Medium,Security,In Progress,Network Operations,Agent_05,,,24.0,,0
+TKT0535,2026-09-21 00:47:29,,Low,Security,In Progress,Service Desk,Agent_14,,,48.0,,0
+TKT0536,2026-08-04 13:37:30,2026-08-07 12:37:30,High,Network,Closed,Infrastructure,Agent_04,23.0,71.0,8.0,1.0,0
+TKT0537,2026-10-18 14:37:46,2026-10-21 08:37:46,Medium,Printer,Closed,Network Operations,Agent_03,16.0,66.0,24.0,0.0,0
+TKT0538,2026-03-27 17:53:34,2026-03-30 18:53:34,Medium,Software,Closed,Service Desk,Agent_08,8.0,73.0,24.0,0.0,0
+TKT0539,2026-09-08 08:48:07,2026-09-11 11:48:07,Medium,Software,Resolved,Application Support,Agent_06,26.8,75.0,24.0,1.0,0
+TKT0540,2026-05-19 16:46:14,2026-05-20 17:46:14,High,Printer,Closed,Application Support,Agent_08,8.23,25.0,8.0,1.0,0
+TKT0541,2026-05-08 12:24:26,2026-05-10 11:24:26,Medium,Software,Resolved,Infrastructure,Agent_07,4.59,47.0,24.0,0.0,0
+TKT0542,2026-03-07 11:50:03,,Critical,Hardware,Open,Application Support,Agent_05,,,4.0,,0
+TKT0543,2026-05-20 14:39:08,2026-05-22 12:39:08,High,Printer,Closed,Application Support,Agent_09,14.0,46.0,8.0,1.0,0
+TKT0544,2026-02-12 06:23:37,2026-02-13 00:23:37,High,Access Management,Closed,Network Operations,Agent_05,8.0,18.0,8.0,0.0,0
+TKT0545,2026-10-12 21:07:52,,Low,Network,Open,Service Desk,Agent_11,,,48.0,,0
+TKT0546,2026-01-13 02:45:04,2026-01-13 07:45:04,Low,Access Management,Closed,Infrastructure,Agent_09,0.0,5.0,48.0,0.0,0
+TKT0547,2026-07-29 14:09:19,2026-08-01 18:09:19,Medium,Security,Closed,Network Operations,Agent_08,18.84,76.0,24.0,0.0,0
+TKT0548,2026-07-14 14:48:23,2026-07-17 21:48:23,Medium,Email,Closed,Network Operations,Agent_13,26.19,79.0,24.0,1.0,0
+TKT0549,2026-07-19 16:06:04,2026-07-21 11:06:04,High,Hardware,Closed,Infrastructure,Agent_01,10.1,43.0,8.0,1.0,1
+TKT0550,2026-03-26 23:32:31,2026-03-30 13:32:31,Low,Hardware,Closed,Service Desk,Agent_15,12.54,86.0,48.0,0.0,0
+TKT0551,2026-05-21 07:06:24,,Medium,Email,In Progress,Infrastructure,Agent_02,,,24.0,,0
+TKT0552,2026-10-01 07:17:50,,Low,Printer,In Progress,Service Desk,Agent_09,,,48.0,,0
+TKT0553,2026-08-10 10:16:40,2026-08-10 20:16:40,High,Printer,Closed,Infrastructure,Agent_07,6.72,10.0,8.0,0.0,0
+TKT0554,2026-03-28 13:34:17,,Medium,Software,Open,Application Support,Agent_15,,,24.0,,0
+TKT0555,2026-08-23 15:39:16,2026-08-27 02:39:16,Critical,Hardware,Closed,Network Operations,Agent_03,24.0,83.0,4.0,1.0,0
+TKT0556,2026-03-14 14:05:13,,High,Access Management,Open,Application Support,Agent_13,,,8.0,,0
+TKT0557,2026-05-09 05:55:04,2026-05-10 02:55:04,Medium,Email,Resolved,Application Support,Agent_01,0.0,21.0,24.0,0.0,0
+TKT0558,2026-04-05 15:10:18,2026-04-05 21:10:18,Critical,Access Management,Resolved,Service Desk,Agent_03,0.0,6.0,4.0,0.0,0
+TKT0559,2026-01-22 17:08:15,2026-01-26 03:08:15,High,Hardware,Closed,Infrastructure,Agent_02,8.0,82.0,8.0,0.0,0
+TKT0560,2026-03-26 02:47:49,,Medium,Email,In Progress,Application Support,Agent_10,,,24.0,,0
+TKT0561,2026-02-25 10:10:24,,Low,Unknown,Open,Infrastructure,Agent_03,,,48.0,,0
+TKT0562,2026-10-09 05:54:36,2026-10-11 07:54:36,Medium,Email,Resolved,Network Operations,Agent_02,8.0,50.0,24.0,0.0,0
+TKT0563,2026-01-07 10:22:29,,High,Security,In Progress,Network Operations,Agent_10,,,8.0,,0
+TKT0564,2026-02-07 09:34:04,2026-02-10 06:34:04,High,Access Management,Resolved,IT Support,Agent_08,8.0,69.0,8.0,0.0,1
+TKT0565,2026-09-14 01:59:04,2026-09-17 16:59:04,High,Access Management,Resolved,Application Support,Agent_09,31.98,87.0,8.0,1.0,0
+TKT0566,2026-06-13 09:03:33,2026-06-15 23:03:33,Medium,Network,Resolved,Application Support,Agent_06,8.0,62.0,24.0,0.0,0
+TKT0567,2026-08-17 18:19:33,,Low,Security,In Progress,Network Operations,Agent_05,,,48.0,,0
+TKT0568,2026-07-05 07:16:43,2026-07-07 12:16:43,Low,Security,Closed,Network Operations,Agent_01,11.28,53.0,48.0,0.0,0
+TKT0569,2026-10-03 09:44:46,2026-10-05 10:44:46,Medium,Network,Resolved,Network Operations,Agent_12,1.75,49.0,24.0,0.0,0
+TKT0570,2026-05-03 16:25:02,2026-05-05 02:25:02,Medium,Network,Closed,Application Support,Agent_10,8.0,34.0,24.0,0.0,0
+TKT0571,2026-05-23 00:02:59,2026-05-26 00:02:59,Medium,Printer,Closed,Network Operations,Agent_06,8.0,72.0,24.0,0.0,0
+TKT0572,2026-08-06 03:07:55,,Medium,Software,Pending,Application Support,Agent_12,,,24.0,,0
+TKT0573,2026-02-23 14:53:30,2026-02-27 08:53:30,Low,Printer,Closed,IT Support,Agent_04,26.11,90.0,48.0,0.0,0
+TKT0574,2026-07-17 10:06:18,,Medium,Software,Open,IT Support,Agent_03,,,24.0,,0
+TKT0575,2026-06-01 02:42:32,,Low,Network,Open,Service Desk,Agent_07,,,48.0,,0
+TKT0576,2026-02-04 05:31:50,2026-02-06 07:31:50,Critical,Hardware,Closed,Service Desk,Agent_11,16.0,50.0,4.0,1.0,0
+TKT0577,2026-07-22 08:07:25,2026-07-25 18:07:25,High,Access Management,Closed,Application Support,Agent_01,24.0,82.0,8.0,1.0,0
+TKT0578,2026-03-20 08:02:51,2026-03-23 13:02:51,Low,Security,Closed,Service Desk,Agent_12,12.05,77.0,48.0,0.0,0
+TKT0579,2026-03-31 23:19:47,2026-04-01 20:19:47,Medium,Printer,Closed,Infrastructure,Agent_13,8.0,21.0,24.0,0.0,0
+TKT0580,2026-06-05 02:59:30,2026-06-05 11:59:30,Unknown,Email,Closed,Service Desk,Agent_05,2.99,9.0,,,0
+TKT0581,2026-10-10 00:06:11,2026-10-12 21:06:11,Low,Access Management,Closed,Application Support,Agent_15,8.0,69.0,48.0,0.0,1
+TKT0582,2026-06-06 21:08:49,2026-06-07 07:08:49,Medium,Software,Closed,Infrastructure,Agent_06,0.0,10.0,24.0,0.0,0
+TKT0583,2026-02-15 10:36:10,,Low,Software,In Progress,Infrastructure,Agent_12,,,48.0,,0
+TKT0584,2026-06-21 22:54:10,2026-06-24 09:54:10,Low,Access Management,Closed,Application Support,Agent_15,16.9,59.0,48.0,0.0,0
+TKT0585,2026-08-16 21:37:10,2026-08-18 02:37:10,Low,Email,Closed,Network Operations,Agent_13,8.0,29.0,48.0,0.0,0
+TKT0586,2026-05-03 14:49:24,2026-05-05 00:49:24,Medium,Software,Closed,Infrastructure,Agent_02,8.0,34.0,24.0,0.0,0
+TKT0587,2026-06-04 22:18:10,2026-06-07 11:18:10,Unknown,Security,Closed,Infrastructure,Agent_04,8.0,61.0,,,0
+TKT0588,2026-08-11 19:23:21,2026-08-13 05:23:21,High,Printer,Resolved,Network Operations,Agent_14,8.0,34.0,8.0,0.0,1
+TKT0589,2026-04-14 01:45:26,,High,Hardware,In Progress,Network Operations,Agent_13,,,8.0,,0
+TKT0590,2026-02-11 10:24:58,2026-02-11 11:24:58,High,Network,Resolved,Service Desk,Agent_01,1.0,1.0,8.0,0.0,0
+TKT0591,2026-07-07 07:17:16,2026-07-11 03:17:16,Medium,Software,Closed,Network Operations,Agent_13,32.0,92.0,24.0,1.0,1
+TKT0592,2026-07-18 12:06:38,,High,Hardware,Open,Application Support,Agent_08,,,8.0,,0
+TKT0593,2026-07-30 00:19:21,2026-08-01 11:19:21,Critical,Software,Closed,Service Desk,Agent_08,16.0,59.0,4.0,1.0,0
+TKT0594,2026-05-03 14:04:58,2026-05-05 08:04:58,Medium,Network,Resolved,Infrastructure,Agent_10,8.0,42.0,24.0,0.0,0
+TKT0595,2026-04-11 20:35:11,2026-04-13 16:35:11,High,Software,Closed,Network Operations,Agent_08,7.59,44.0,8.0,0.0,0
+TKT0596,2026-06-14 15:26:02,,High,Printer,Open,Infrastructure,Agent_08,,,8.0,,0
+TKT0597,2026-03-11 20:41:20,2026-03-13 07:41:20,Medium,Access Management,Resolved,Network Operations,Agent_09,8.0,35.0,24.0,0.0,0
+TKT0598,2026-06-17 20:34:14,2026-06-20 11:34:14,Low,Hardware,Closed,Application Support,Agent_08,16.0,63.0,48.0,0.0,1
+TKT0599,2026-02-22 05:22:00,2026-02-24 20:22:00,Low,Security,Resolved,Infrastructure,Agent_05,16.0,63.0,48.0,0.0,0
+TKT0600,2026-08-07 07:30:36,2026-08-08 11:30:36,Low,Network,Closed,Application Support,Agent_14,8.0,28.0,48.0,0.0,0
+TKT0601,2026-09-02 14:44:28,2026-09-05 14:44:28,High,Printer,Closed,Infrastructure,Agent_01,18.26,72.0,8.0,1.0,0
+TKT0602,2026-06-09 21:53:23,2026-06-12 23:53:23,High,Security,Resolved,Service Desk,Agent_03,24.0,74.0,8.0,1.0,0
+TKT0603,2026-10-31 01:00:28,2026-11-02 11:00:28,High,Software,Resolved,IT Support,Agent_07,2.01,58.0,8.0,0.0,0
+TKT0604,2026-08-27 07:45:39,,High,Printer,Pending,Infrastructure,Agent_07,,,8.0,,0
+TKT0605,2026-09-03 03:53:40,,Medium,Email,In Progress,Infrastructure,Agent_04,,,24.0,,0
+TKT0606,2026-05-02 17:51:52,,Medium,Software,Open,Infrastructure,Agent_15,,,24.0,,0
+TKT0607,2026-06-22 18:45:12,,Low,Software,Open,Application Support,Agent_03,,,48.0,,0
+TKT0608,2026-03-13 09:56:36,,Low,Hardware,Open,IT Support,Agent_04,,,48.0,,0
+TKT0609,2026-03-06 19:43:05,2026-03-07 03:43:05,Medium,Network,Closed,Service Desk,Agent_13,0.0,8.0,24.0,0.0,1
+TKT0610,2026-02-02 07:57:26,2026-02-04 09:57:26,High,Access Management,Closed,Network Operations,Agent_04,16.96,50.0,8.0,1.0,0
+TKT0611,2026-10-14 10:52:01,2026-10-14 14:52:01,High,Printer,Closed,Infrastructure,Agent_14,4.0,4.0,8.0,0.0,0
+TKT0612,2026-05-07 07:05:45,,Low,Email,Pending,Service Desk,Agent_08,,,48.0,,0
+TKT0613,2026-02-22 11:21:43,2026-02-25 20:21:43,Low,Printer,Resolved,Service Desk,Agent_07,24.0,81.0,48.0,0.0,0
+TKT0614,2026-07-23 06:59:56,2026-07-24 12:59:56,Medium,Access Management,Closed,Application Support,Agent_05,12.0,30.0,24.0,0.0,0
+TKT0615,2026-05-23 01:20:51,2026-05-23 19:20:51,Medium,Hardware,Closed,Infrastructure,Agent_08,0.0,18.0,24.0,0.0,0
+TKT0616,2026-07-27 19:28:59,,Critical,Email,Pending,Application Support,Agent_13,,,4.0,,0
+TKT0617,2026-04-24 18:14:11,2026-04-27 18:14:11,Medium,Security,Closed,Application Support,Agent_04,8.0,72.0,24.0,0.0,0
+TKT0618,2026-03-05 09:46:55,2026-03-05 20:46:55,Medium,Printer,Closed,Network Operations,Agent_09,7.22,11.0,24.0,0.0,0
+TKT0619,2026-10-24 22:00:48,,Low,Access Management,Open,Service Desk,Agent_13,,,48.0,,0
+TKT0620,2026-04-15 09:36:10,2026-04-18 19:36:10,Medium,Security,Closed,Service Desk,Agent_08,23.4,82.0,24.0,0.0,0
+TKT0621,2026-04-16 16:28:26,2026-04-19 13:28:26,Medium,Email,Closed,Network Operations,Agent_02,8.53,69.0,24.0,0.0,0
+TKT0622,2026-04-20 13:29:53,2026-04-21 09:29:53,High,Printer,Closed,Application Support,Agent_04,4.0,20.0,8.0,0.0,0
+TKT0623,2026-05-13 18:51:31,,Medium,Security,Open,IT Support,Agent_06,,,24.0,,0
+TKT0624,2026-02-01 03:44:00,2026-02-04 01:44:00,Low,Hardware,Closed,Network Operations,Agent_04,16.0,70.0,48.0,0.0,0
+TKT0625,2026-04-08 02:54:34,2026-04-10 12:54:34,Low,Security,Closed,Network Operations,Agent_12,19.91,58.0,48.0,0.0,1
+TKT0626,2026-01-14 00:20:18,,High,Printer,Open,Application Support,Agent_07,,,8.0,,0
+TKT0627,2026-09-22 15:30:09,2026-09-25 14:30:09,Low,Software,Closed,IT Support,Agent_05,23.0,71.0,48.0,0.0,0
+TKT0628,2026-07-06 21:23:05,2026-07-08 01:23:05,Medium,Hardware,Closed,Network Operations,Agent_11,8.0,28.0,24.0,0.0,0
+TKT0629,2026-06-18 14:40:47,,Medium,Hardware,Open,Network Operations,Agent_01,,,24.0,,0
+TKT0630,2026-01-17 07:24:23,2026-01-17 19:24:23,Medium,Printer,Closed,Network Operations,Agent_08,0.0,12.0,24.0,0.0,0
+TKT0631,2026-02-05 11:55:27,,Medium,Software,Pending,IT Support,Agent_01,,,24.0,,0
+TKT0632,2026-05-19 01:39:53,2026-05-20 07:39:53,Medium,Printer,Resolved,Infrastructure,Agent_09,8.0,30.0,24.0,0.0,0
+TKT0633,2026-09-08 08:32:09,,Low,Security,In Progress,Application Support,Agent_06,,,48.0,,0
+TKT0634,2026-10-09 07:53:22,2026-10-12 05:53:22,High,Network,Closed,Network Operations,Agent_10,8.0,70.0,8.0,0.0,0
+TKT0635,2026-03-14 11:29:13,,Medium,Software,Open,Service Desk,Agent_15,,,24.0,,0
+TKT0636,2026-08-04 08:30:14,2026-08-07 06:30:14,High,Access Management,Closed,Application Support,Agent_01,24.0,70.0,8.0,1.0,0
+TKT0637,2026-10-29 08:04:44,,Medium,Email,Open,Infrastructure,Agent_13,,,24.0,,0
+TKT0638,2026-08-29 20:39:28,2026-09-01 12:39:28,High,Printer,Closed,Application Support,Agent_13,11.66,64.0,8.0,1.0,1
+TKT0639,2026-08-03 04:03:09,2026-08-03 17:03:09,High,Software,Closed,IT Support,Agent_01,8.0,13.0,8.0,0.0,0
+TKT0640,2026-02-20 09:35:01,2026-02-20 14:35:01,High,Network,Closed,Application Support,Agent_11,5.0,5.0,8.0,0.0,0
+TKT0641,2026-07-10 06:17:19,2026-07-13 12:17:19,Medium,Printer,Resolved,IT Support,Agent_01,11.29,78.0,24.0,0.0,0
+TKT0642,2026-03-23 01:34:48,2026-03-25 00:34:48,Medium,Security,Closed,Application Support,Agent_14,16.0,47.0,24.0,0.0,0
+TKT0643,2026-05-24 07:58:08,,Low,Network,In Progress,IT Support,Agent_14,,,48.0,,0
+TKT0644,2026-04-29 00:35:44,,Critical,Hardware,Pending,Network Operations,Agent_09,,,4.0,,0
+TKT0645,2026-05-30 15:32:45,2026-06-02 15:32:45,High,Access Management,Resolved,Service Desk,Agent_07,14.55,72.0,8.0,1.0,0
+TKT0646,2026-10-17 18:14:02,2026-10-21 08:14:02,High,Printer,Resolved,Application Support,Agent_15,16.0,86.0,8.0,1.0,0
+TKT0647,2026-02-10 10:18:16,2026-02-11 07:18:16,High,Hardware,Resolved,Service Desk,Agent_10,6.7,21.0,8.0,0.0,0
+TKT0648,2026-06-22 01:10:21,2026-06-25 19:10:21,Low,Software,Resolved,Application Support,Agent_14,32.0,90.0,48.0,0.0,1
+TKT0649,2026-10-09 21:34:37,2026-10-12 20:34:37,Medium,Hardware,Resolved,Infrastructure,Agent_06,8.0,71.0,24.0,0.0,0
+TKT0650,2026-06-25 16:42:21,2026-06-28 21:42:21,Medium,Email,Closed,Service Desk,Agent_03,8.29,77.0,24.0,0.0,0
+TKT0651,2026-04-28 05:22:05,2026-05-01 22:22:05,Critical,Hardware,Closed,Service Desk,Agent_09,32.0,89.0,4.0,1.0,0
+TKT0652,2026-08-05 01:18:25,2026-08-05 21:18:25,Medium,Access Management,Closed,Infrastructure,Agent_06,8.0,20.0,24.0,0.0,0
+TKT0653,2026-08-15 02:05:04,,High,Software,Open,Service Desk,Agent_15,,,8.0,,0
+TKT0654,2026-03-26 10:39:44,2026-03-30 03:39:44,Medium,Printer,Closed,IT Support,Agent_10,14.34,89.0,24.0,0.0,0
+TKT0655,2026-09-07 10:14:49,,Medium,Printer,Open,IT Support,Agent_15,,,24.0,,0
+TKT0656,2026-10-27 09:19:22,2026-10-29 15:19:22,Medium,Security,Closed,Service Desk,Agent_15,22.0,54.0,24.0,0.0,1
+TKT0657,2026-01-05 10:34:34,2026-01-07 03:34:34,Medium,Printer,Closed,Service Desk,Agent_03,14.42,41.0,24.0,0.0,0
+TKT0658,2026-05-07 22:17:29,2026-05-10 08:17:29,Medium,Hardware,Closed,Service Desk,Agent_09,8.0,58.0,24.0,0.0,0
+TKT0659,2026-02-04 23:38:02,,High,Software,Open,IT Support,Agent_08,,,8.0,,0
+TKT0660,2026-08-10 22:12:44,2026-08-13 06:12:44,Medium,Access Management,Closed,Network Operations,Agent_08,16.0,56.0,24.0,0.0,0
+TKT0661,2026-08-06 05:01:05,2026-08-09 01:01:05,High,Email,Resolved,Network Operations,Agent_04,16.0,68.0,8.0,1.0,0
+TKT0662,2026-01-28 19:46:13,2026-01-30 08:46:13,High,Email,Closed,Application Support,Agent_06,8.0,37.0,8.0,0.0,1
+TKT0663,2026-05-16 06:27:52,2026-05-17 04:27:52,High,Software,Resolved,Infrastructure,Agent_10,0.0,22.0,8.0,0.0,0
+TKT0664,2026-06-21 17:41:48,2026-06-25 09:41:48,Medium,Email,Closed,Network Operations,Agent_13,24.7,88.0,24.0,1.0,0
+TKT0665,2026-10-10 21:59:19,,Low,Network,Open,Network Operations,Agent_14,,,48.0,,0
+TKT0666,2026-04-22 17:25:09,,Critical,Printer,Open,IT Support,Agent_06,,,4.0,,0
+TKT0667,2026-03-23 04:06:36,2026-03-26 03:06:36,Medium,Hardware,Closed,Service Desk,Agent_12,24.0,71.0,24.0,0.0,0
+TKT0668,2026-02-24 21:27:12,2026-02-27 17:27:12,Medium,Printer,Closed,Infrastructure,Agent_03,24.0,68.0,24.0,0.0,0
+TKT0669,2026-01-24 08:15:58,2026-01-27 20:15:58,High,Security,Resolved,IT Support,Agent_02,16.0,84.0,8.0,1.0,0
+TKT0670,2026-05-31 22:26:07,,Medium,Printer,In Progress,IT Support,Agent_01,,,24.0,,0
+TKT0671,2026-04-24 14:15:22,2026-04-26 01:15:22,Low,Printer,Closed,Service Desk,Agent_09,2.74,35.0,48.0,0.0,1
+TKT0672,2026-02-04 04:24:43,,High,Access Management,Pending,IT Support,Agent_01,,,8.0,,0
+TKT0673,2026-04-07 01:51:42,2026-04-07 04:51:42,Low,Software,Closed,Infrastructure,Agent_06,0.0,3.0,48.0,0.0,0
+TKT0674,2026-08-31 19:34:30,2026-09-02 21:34:30,Medium,Access Management,Closed,Service Desk,Agent_05,16.0,50.0,24.0,0.0,0
+TKT0675,2026-03-29 14:34:59,2026-04-01 09:34:59,High,Email,Resolved,Service Desk,Agent_14,16.58,67.0,8.0,1.0,0
+TKT0676,2026-08-31 22:18:42,2026-09-04 04:18:42,Medium,Email,Closed,Application Support,Agent_09,24.0,78.0,24.0,0.0,0
+TKT0677,2026-02-21 04:12:19,2026-02-21 22:12:19,High,Hardware,Resolved,Infrastructure,Agent_12,0.0,18.0,8.0,0.0,0
+TKT0678,2026-10-01 20:20:50,2026-10-03 12:20:50,Low,Hardware,Closed,Network Operations,Agent_06,8.0,40.0,48.0,0.0,1
+TKT0679,2026-01-27 08:04:21,2026-01-28 03:04:21,Medium,Printer,Closed,Infrastructure,Agent_15,8.0,19.0,24.0,0.0,0
+TKT0680,2026-06-10 19:08:02,2026-06-15 05:08:02,Low,Software,Closed,Network Operations,Agent_13,16.0,106.0,48.0,0.0,1
+TKT0681,2026-03-14 23:40:05,2026-03-18 02:40:05,High,Hardware,Closed,Service Desk,Agent_04,16.0,75.0,8.0,1.0,1
+TKT0682,2026-08-20 14:29:04,2026-08-23 04:29:04,High,Printer,Closed,Service Desk,Agent_14,10.52,62.0,8.0,1.0,0
+TKT0683,2026-08-23 20:19:19,2026-08-26 14:19:19,Medium,Printer,Closed,Network Operations,Agent_04,21.32,66.0,24.0,0.0,1
+TKT0684,2026-01-13 12:24:04,,Medium,Network,Pending,Network Operations,Agent_13,,,24.0,,0
+TKT0685,2026-03-21 10:39:25,,Critical,Email,In Progress,Application Support,Agent_15,,,4.0,,0
+TKT0686,2026-04-06 20:11:31,2026-04-08 13:11:31,Medium,Security,Closed,Service Desk,Agent_12,12.19,41.0,24.0,0.0,0
+TKT0687,2026-08-11 02:48:55,2026-08-13 21:48:55,Medium,Access Management,Resolved,IT Support,Agent_08,24.0,67.0,24.0,0.0,0
+TKT0688,2026-06-27 10:37:14,,Low,Network,In Progress,Application Support,Agent_12,,,48.0,,0
+TKT0689,2026-01-16 05:51:05,,Medium,Access Management,Open,Infrastructure,Agent_08,,,24.0,,0
+TKT0690,2026-06-04 14:00:02,,Low,Security,In Progress,Infrastructure,Agent_10,,,48.0,,0
+TKT0691,2026-01-22 04:24:42,2026-01-24 21:24:42,Medium,Hardware,Closed,Network Operations,Agent_13,16.0,65.0,24.0,0.0,0
+TKT0692,2026-08-16 08:46:05,2026-08-18 18:46:05,Low,Printer,Resolved,IT Support,Agent_03,16.0,58.0,48.0,0.0,0
+TKT0693,2026-06-26 04:36:39,,Medium,Printer,In Progress,Infrastructure,Agent_06,,,24.0,,0
+TKT0694,2026-09-26 15:16:25,,Medium,Printer,Open,IT Support,Agent_02,,,24.0,,0
+TKT0695,2026-10-02 06:30:36,2026-10-05 00:30:36,Medium,Software,Closed,Network Operations,Agent_07,8.0,66.0,24.0,0.0,0
+TKT0696,2026-08-02 17:35:43,2026-08-06 06:35:43,Medium,Security,Closed,Network Operations,Agent_14,24.0,85.0,24.0,0.0,0
+TKT0697,2026-02-26 03:50:18,2026-02-28 13:50:18,High,Printer,Closed,Network Operations,Agent_02,16.0,58.0,8.0,1.0,0
+TKT0698,2026-02-21 02:19:51,2026-02-23 18:19:51,Low,Network,Resolved,Application Support,Agent_09,8.0,64.0,48.0,0.0,0
+TKT0699,2026-01-03 05:35:56,2026-01-05 16:35:56,Medium,Email,Closed,Application Support,Agent_02,7.6,59.0,24.0,0.0,0
+TKT0700,2026-08-22 11:44:40,,Medium,Hardware,In Progress,Service Desk,Agent_14,,,24.0,,0
+TKT0701,2026-03-22 15:19:21,2026-03-22 20:19:21,Critical,Hardware,Closed,Service Desk,Agent_14,0.0,5.0,4.0,0.0,0
+TKT0702,2026-08-23 07:01:41,2026-08-24 04:01:41,High,Network,Closed,Infrastructure,Agent_10,0.0,21.0,8.0,0.0,0
+TKT0703,2026-09-14 16:15:49,2026-09-17 19:15:49,Medium,Access Management,Resolved,Infrastructure,Agent_15,24.74,75.0,24.0,1.0,0
+TKT0704,2026-01-14 22:03:12,2026-01-15 21:03:12,High,Software,Closed,IT Support,Agent_05,8.0,23.0,8.0,0.0,1
+TKT0705,2026-07-02 20:19:51,,High,Printer,In Progress,Service Desk,Agent_04,,,8.0,,0
+TKT0706,2026-09-28 05:36:03,2026-10-01 01:36:03,High,Network,Closed,Application Support,Agent_12,24.0,68.0,8.0,1.0,0
+TKT0707,2026-09-25 10:43:23,,Medium,Security,Pending,Infrastructure,Agent_05,,,24.0,,0
+TKT0708,2026-07-24 01:00:04,2026-07-26 17:00:04,Medium,Access Management,Closed,Application Support,Agent_08,8.0,64.0,24.0,0.0,0
+TKT0709,2026-03-11 20:51:24,,Low,Hardware,Open,IT Support,Agent_01,,,48.0,,0
+TKT0710,2026-06-30 13:02:53,,Medium,Network,Open,Application Support,Agent_07,,,24.0,,0
+TKT0711,2026-01-18 16:01:04,,Medium,Access Management,Open,Network Operations,Agent_12,,,24.0,,0
+TKT0712,2026-04-20 08:57:04,2026-04-20 09:57:04,High,Network,Closed,Infrastructure,Agent_06,0.95,1.0,8.0,0.0,0
+TKT0713,2026-06-03 19:26:50,,Medium,Access Management,Pending,Infrastructure,Agent_14,,,24.0,,0
+TKT0714,2026-05-12 05:47:59,,Low,Email,In Progress,Network Operations,Agent_08,,,48.0,,0
+TKT0715,2026-03-02 08:18:18,2026-03-04 13:18:18,Medium,Security,Resolved,IT Support,Agent_14,20.3,53.0,24.0,0.0,0
+TKT0716,2026-07-22 08:45:16,2026-07-23 11:45:16,High,Printer,Resolved,Service Desk,Agent_11,10.75,27.0,8.0,1.0,0
+TKT0717,2026-05-09 19:50:52,2026-05-10 21:50:52,Low,Security,Closed,Service Desk,Agent_14,0.0,26.0,48.0,0.0,1
+TKT0718,2026-03-06 10:56:51,2026-03-08 02:56:51,Medium,Email,Closed,IT Support,Agent_05,6.05,40.0,24.0,0.0,0
+TKT0719,2026-06-10 17:32:38,2026-06-12 14:32:38,High,Hardware,Closed,Network Operations,Agent_02,13.54,45.0,8.0,1.0,1
+TKT0720,2026-05-26 07:56:34,2026-05-26 11:56:34,Low,Security,Closed,Service Desk,Agent_03,2.94,4.0,48.0,0.0,0
+TKT0721,2026-03-15 20:54:04,,Medium,Email,Open,Infrastructure,Agent_03,,,24.0,,0
+TKT0722,2026-10-26 20:05:11,,Low,Security,Pending,Network Operations,Agent_12,,,48.0,,0
+TKT0723,2026-01-15 04:41:39,,Medium,Printer,In Progress,IT Support,Agent_11,,,24.0,,0
+TKT0724,2026-08-19 19:09:42,2026-08-23 08:09:42,Low,Software,Closed,IT Support,Agent_10,16.0,85.0,48.0,0.0,0
+TKT0725,2026-10-22 13:40:29,2026-10-25 10:40:29,Medium,Hardware,Closed,Application Support,Agent_11,11.33,69.0,24.0,0.0,0
+TKT0726,2026-02-15 16:35:07,2026-02-18 16:35:07,High,Hardware,Closed,IT Support,Agent_04,23.59,72.0,8.0,1.0,0
+TKT0727,2026-07-30 16:44:02,2026-08-02 00:44:02,Medium,Software,Closed,Network Operations,Agent_02,8.27,56.0,24.0,0.0,1
+TKT0728,2026-05-01 22:14:57,2026-05-04 11:14:57,Medium,Software,Resolved,IT Support,Agent_02,2.25,61.0,24.0,0.0,0
+TKT0729,2026-05-29 23:24:28,2026-06-02 03:24:28,Critical,Email,Closed,Application Support,Agent_10,8.0,76.0,4.0,1.0,0
+TKT0730,2026-05-19 02:39:31,2026-05-21 23:39:31,Medium,Security,Closed,Application Support,Agent_10,24.0,69.0,24.0,0.0,0
+TKT0731,2026-02-21 04:25:15,,High,Security,In Progress,Infrastructure,Agent_11,,,8.0,,0
+TKT0732,2026-09-08 06:25:00,2026-09-11 22:25:00,Medium,Email,Closed,Application Support,Agent_03,32.0,88.0,24.0,1.0,1
+TKT0733,2026-09-29 16:52:51,,Low,Software,Open,Application Support,Agent_01,,,48.0,,0
+TKT0734,2026-01-26 09:14:52,2026-01-29 02:14:52,Medium,Software,Closed,Network Operations,Agent_09,23.75,65.0,24.0,0.0,1
+TKT0735,2026-02-09 23:23:51,,Medium,Printer,Open,IT Support,Agent_13,,,24.0,,0
+TKT0736,2026-04-28 07:56:42,2026-05-01 06:56:42,Medium,Email,Resolved,Network Operations,Agent_08,24.0,71.0,24.0,0.0,0
+TKT0737,2026-05-30 01:25:43,,Critical,Hardware,Open,Application Support,Agent_10,,,4.0,,0
+TKT0738,2026-05-13 21:32:34,2026-05-16 23:32:34,Unknown,Hardware,Closed,IT Support,Agent_10,16.0,74.0,,,0
+TKT0739,2026-08-20 11:49:34,2026-08-22 15:49:34,Medium,Access Management,Closed,Service Desk,Agent_02,13.17,52.0,24.0,0.0,0
+TKT0740,2026-09-24 05:24:14,,Low,Security,Open,IT Support,Agent_02,,,48.0,,0
+TKT0741,2026-03-26 12:17:19,,Low,Access Management,In Progress,Network Operations,Agent_11,,,48.0,,0
+TKT0742,2026-02-27 22:47:52,2026-03-01 01:47:52,Medium,Software,Closed,Infrastructure,Agent_05,0.0,27.0,24.0,0.0,0
+TKT0743,2026-08-10 11:21:40,2026-08-12 11:21:40,Low,Printer,Closed,IT Support,Agent_10,16.0,48.0,48.0,0.0,1
+TKT0744,2026-07-18 05:29:43,,Medium,Hardware,In Progress,Service Desk,Agent_01,,,24.0,,0
+TKT0745,2026-01-01 07:51:36,,Medium,Security,Pending,IT Support,Agent_04,,,24.0,,0
+TKT0746,,2026-06-19 16:52:48,Medium,Email,Resolved,Application Support,Agent_09,,,24.0,,0
+TKT0747,2026-03-24 00:40:35,2026-03-25 23:40:35,Medium,Email,Closed,Network Operations,Agent_05,16.0,47.0,24.0,0.0,0
+TKT0748,2026-09-18 05:28:06,2026-09-20 20:28:06,High,Network,Closed,Application Support,Agent_03,8.0,63.0,8.0,0.0,0
+TKT0749,2026-02-02 21:07:13,2026-02-06 15:07:13,High,Security,Closed,Application Support,Agent_10,30.12,90.0,8.0,1.0,0
+TKT0750,2026-03-11 19:49:58,2026-03-13 00:49:58,Medium,Email,Resolved,Network Operations,Agent_07,8.0,29.0,24.0,0.0,0
+TKT0751,2026-08-23 19:01:52,,Critical,Email,In Progress,Infrastructure,Agent_07,,,4.0,,0
+TKT0752,2026-08-01 02:38:18,,Medium,Network,Pending,Infrastructure,Agent_02,,,24.0,,0
+TKT0753,2026-08-14 08:29:49,2026-08-15 20:29:49,Medium,Printer,Closed,Service Desk,Agent_02,8.0,36.0,24.0,0.0,0
+TKT0754,2026-07-23 06:02:19,2026-07-26 20:02:19,Low,Network,Closed,Service Desk,Agent_13,16.0,86.0,48.0,0.0,0
+TKT0755,2026-08-14 02:31:43,,Medium,Network,In Progress,Application Support,Agent_08,,,24.0,,0
+TKT0756,2026-07-19 02:21:59,,Low,Access Management,Open,Infrastructure,Agent_05,,,48.0,,0
+TKT0757,2026-03-07 01:17:21,,Critical,Access Management,Open,Infrastructure,Agent_01,,,4.0,,0
+TKT0758,2026-09-02 09:30:05,2026-09-05 17:30:05,Medium,Unknown,Resolved,IT Support,Agent_05,23.5,80.0,24.0,0.0,0
+TKT0759,2026-07-08 06:17:32,2026-07-08 23:17:32,High,Access Management,Closed,Infrastructure,Agent_05,8.0,17.0,8.0,0.0,0
+TKT0760,2026-04-10 19:00:03,2026-04-12 13:00:03,Critical,Network,Resolved,Application Support,Agent_06,0.0,42.0,4.0,0.0,1
+TKT0761,2026-03-10 02:50:26,2026-03-10 07:50:26,High,Printer,Closed,IT Support,Agent_03,0.0,5.0,8.0,0.0,0
+TKT0762,2026-08-20 06:52:23,,Low,Hardware,In Progress,Application Support,Agent_04,,,48.0,,0
+TKT0763,2026-09-14 13:51:55,2026-09-16 10:51:55,Medium,Printer,Closed,Infrastructure,Agent_13,13.0,45.0,24.0,0.0,0
+TKT0764,2026-02-15 01:08:45,2026-02-17 22:08:45,Critical,Email,Closed,Application Support,Agent_11,16.0,69.0,4.0,1.0,0
+TKT0765,2026-10-02 00:44:29,2026-10-04 04:44:29,Medium,Software,Closed,Infrastructure,Agent_09,8.0,52.0,24.0,0.0,1
+TKT0766,2026-09-23 04:52:06,,Low,Network,In Progress,Application Support,Agent_10,,,48.0,,0
+TKT0767,2026-09-11 05:41:41,2026-09-14 17:41:41,Low,Software,Closed,Application Support,Agent_08,16.0,84.0,48.0,0.0,0
+TKT0768,2026-10-28 06:17:23,,Medium,Hardware,Open,Service Desk,Agent_06,,,24.0,,0
+TKT0769,2026-09-21 04:47:27,2026-09-21 13:47:27,Medium,Hardware,Closed,Application Support,Agent_02,4.79,9.0,24.0,0.0,0
+TKT0770,2026-07-23 23:49:04,2026-07-25 00:49:04,High,Email,Closed,IT Support,Agent_10,8.0,25.0,8.0,0.0,0
+TKT0771,2026-02-05 16:57:17,2026-02-09 06:57:17,Critical,Access Management,Resolved,IT Support,Agent_02,8.05,86.0,4.0,1.0,1
+TKT0772,2026-08-23 20:04:48,,High,Printer,Open,Network Operations,Agent_15,,,8.0,,0
+TKT0773,2026-02-13 01:09:03,2026-02-16 11:09:03,Medium,Software,Closed,Infrastructure,Agent_13,10.15,82.0,24.0,0.0,0
+TKT0774,2026-06-15 19:46:25,,Medium,Printer,Open,IT Support,Agent_05,,,24.0,,0
+TKT0775,2026-10-29 19:09:08,2026-10-31 05:09:08,Critical,Email,Closed,Application Support,Agent_02,8.0,34.0,4.0,1.0,0
+TKT0776,2026-07-10 23:10:45,2026-07-11 13:10:45,Low,Hardware,Resolved,Network Operations,Agent_09,0.0,14.0,48.0,0.0,0
+TKT0777,2026-10-26 12:52:17,2026-10-28 02:52:17,Medium,Access Management,Resolved,IT Support,Agent_02,12.13,38.0,24.0,0.0,1
+TKT0778,2026-01-28 08:17:25,,Medium,Software,Open,Network Operations,Agent_11,,,24.0,,0
+TKT0779,2026-09-06 16:21:26,2026-09-08 11:21:26,Critical,Network,Resolved,Application Support,Agent_10,10.36,43.0,4.0,1.0,0
+TKT0780,2026-01-02 10:31:17,2026-01-02 19:31:17,Medium,Security,Closed,Network Operations,Agent_01,6.48,9.0,24.0,0.0,0
+TKT0781,2026-05-30 07:05:24,,Low,Security,Open,Infrastructure,Agent_06,,,48.0,,0
+TKT0782,2026-09-22 19:10:10,2026-09-26 06:10:10,Medium,Network,Resolved,Infrastructure,Agent_02,24.0,83.0,24.0,0.0,1
+TKT0783,2026-06-28 12:08:57,2026-06-30 14:08:57,Low,Software,Resolved,Network Operations,Agent_05,13.15,50.0,48.0,0.0,0
+TKT0784,2026-09-28 06:05:34,2026-10-01 15:05:34,Medium,Network,Resolved,Application Support,Agent_12,30.09,81.0,24.0,1.0,0
+TKT0785,2026-03-15 13:56:13,2026-03-19 19:56:13,High,Hardware,Closed,Service Desk,Agent_11,32.0,102.0,8.0,1.0,1
+TKT0786,2026-04-30 12:15:34,,Medium,Security,Open,IT Support,Agent_06,,,24.0,,0
+TKT0787,2026-01-22 18:27:55,2026-01-26 06:27:55,Medium,Printer,Closed,Service Desk,Agent_08,8.0,84.0,24.0,0.0,0
+TKT0788,2026-09-21 08:08:36,2026-09-21 13:08:36,Low,Access Management,Closed,Application Support,Agent_11,4.14,5.0,48.0,0.0,0
+TKT0789,2026-01-08 09:40:48,2026-01-08 11:40:48,Medium,Access Management,Closed,IT Support,Agent_15,2.0,2.0,24.0,0.0,0
+TKT0790,2026-04-30 08:35:29,2026-04-30 17:35:29,Low,Network,Closed,IT Support,Agent_08,8.0,9.0,48.0,0.0,0
+TKT0791,2026-08-20 01:35:28,2026-08-23 16:35:28,Low,Hardware,Closed,Infrastructure,Agent_02,16.0,87.0,48.0,0.0,0
+TKT0792,2026-09-23 16:09:57,2026-09-25 12:09:57,Medium,Hardware,Closed,Infrastructure,Agent_02,12.0,44.0,24.0,0.0,1
+TKT0793,2026-02-16 21:25:46,2026-02-17 19:25:46,High,Security,Closed,Network Operations,Agent_15,8.0,22.0,8.0,0.0,0
+TKT0794,2026-08-15 00:30:03,,Critical,Network,Open,Network Operations,Agent_01,,,4.0,,0
+TKT0795,2026-07-09 02:51:57,2026-07-12 06:51:57,High,Network,Closed,Application Support,Agent_12,16.0,76.0,8.0,1.0,0
+TKT0796,2026-10-28 00:48:22,2026-10-30 10:48:22,Medium,Hardware,Closed,Network Operations,Agent_03,17.81,58.0,24.0,0.0,0
+TKT0797,2026-08-26 02:37:35,2026-08-29 11:37:35,Medium,Access Management,Closed,Infrastructure,Agent_07,24.0,81.0,24.0,0.0,0
+TKT0798,2026-01-02 18:35:45,2026-01-06 02:35:45,Medium,Hardware,Closed,Service Desk,Agent_09,8.0,80.0,24.0,0.0,0
+TKT0799,2026-03-27 03:48:06,2026-03-27 18:48:06,Medium,Printer,Resolved,Network Operations,Agent_11,8.0,15.0,24.0,0.0,0
+TKT0800,2026-07-04 05:50:53,2026-07-06 04:50:53,Medium,Hardware,Resolved,Infrastructure,Agent_04,0.0,47.0,24.0,0.0,0
+TKT0801,2026-06-18 19:26:00,,Unknown,Access Management,Open,IT Support,Agent_12,,,,,0
+TKT0802,2026-01-21 08:55:50,2026-01-21 23:55:50,Low,Hardware,Closed,Network Operations,Agent_12,8.0,15.0,48.0,0.0,0
+TKT0803,2026-06-22 18:01:52,2026-06-24 12:01:52,Medium,Software,Closed,IT Support,Agent_06,11.03,42.0,24.0,0.0,0
+TKT0804,2026-03-30 11:04:57,2026-03-31 16:04:57,High,Printer,Closed,Application Support,Agent_10,13.0,29.0,8.0,1.0,0
+TKT0805,2026-07-08 03:00:25,2026-07-09 15:00:25,Critical,Email,Closed,Network Operations,Agent_08,14.01,36.0,4.0,1.0,1
+TKT0806,2026-10-07 13:13:12,,High,Software,Pending,IT Support,Agent_12,,,8.0,,0
+TKT0807,2026-08-09 20:20:59,2026-08-10 18:20:59,Critical,Hardware,Closed,Network Operations,Agent_15,8.0,22.0,4.0,1.0,0
+TKT0808,2026-04-25 15:06:16,,Medium,Security,Open,Network Operations,Agent_10,,,24.0,,0
+TKT0809,2026-08-03 16:03:21,2026-08-04 20:03:21,Low,Network,Closed,Application Support,Agent_14,8.94,28.0,48.0,0.0,0
+TKT0810,2026-06-29 17:15:46,2026-07-02 01:15:46,High,Printer,Closed,Network Operations,Agent_15,16.0,56.0,8.0,1.0,1
+TKT0811,2026-08-18 19:42:40,,Low,Access Management,In Progress,IT Support,Agent_08,,,48.0,,0
+TKT0812,2026-10-12 20:29:40,2026-10-16 14:29:40,Low,Network,Closed,Application Support,Agent_08,29.49,90.0,48.0,0.0,0
+TKT0813,2026-04-04 09:43:46,2026-04-05 02:43:46,High,Security,Closed,Infrastructure,Agent_04,0.0,17.0,8.0,0.0,0
+TKT0814,2026-09-09 12:26:38,2026-09-11 23:26:38,Low,Network,Closed,Service Desk,Agent_01,20.56,59.0,48.0,0.0,0
+TKT0815,2026-06-26 15:25:24,,Medium,Hardware,In Progress,Infrastructure,Agent_11,,,24.0,,0
+TKT0816,2026-06-30 07:33:01,,Medium,Network,In Progress,Infrastructure,Agent_09,,,24.0,,0
+TKT0817,2026-01-13 16:55:05,2026-01-17 01:55:05,High,Security,Closed,IT Support,Agent_10,24.08,81.0,8.0,1.0,1
+TKT0818,2026-05-11 08:54:04,2026-05-11 19:54:04,Medium,Network,Closed,Infrastructure,Agent_08,8.0,11.0,24.0,0.0,1
+TKT0819,2026-08-29 10:44:31,2026-09-01 10:44:31,Critical,Software,Closed,Network Operations,Agent_06,9.74,72.0,4.0,1.0,0
+TKT0820,2026-04-03 16:13:04,2026-04-07 17:13:04,Medium,Printer,Closed,Infrastructure,Agent_06,16.78,97.0,24.0,0.0,1
+TKT0821,2026-04-14 19:57:20,2026-04-17 05:57:20,Medium,Email,Closed,Service Desk,Agent_09,16.0,58.0,24.0,0.0,0
+TKT0822,2026-02-17 15:44:05,2026-02-20 01:44:05,Medium,Access Management,Resolved,Service Desk,Agent_06,17.27,58.0,24.0,0.0,0
+TKT0823,2026-09-19 11:40:16,,Low,Security,Pending,Application Support,Agent_02,,,48.0,,0
+TKT0824,2026-02-01 03:14:32,2026-02-02 19:14:32,Medium,Hardware,Closed,Network Operations,Agent_08,8.0,40.0,24.0,0.0,1
+TKT0825,2026-02-28 10:44:37,,Low,Access Management,Pending,Service Desk,Agent_15,,,48.0,,0
+TKT0826,2026-02-21 06:35:03,2026-02-22 07:35:03,Medium,Email,Closed,IT Support,Agent_14,0.0,25.0,24.0,0.0,0
+TKT0827,2026-04-01 05:27:16,2026-04-04 17:27:16,Low,Access Management,Resolved,Infrastructure,Agent_08,24.0,84.0,48.0,0.0,0
+TKT0828,2026-08-19 10:29:25,,Medium,Access Management,In Progress,Service Desk,Agent_03,,,24.0,,0
+TKT0829,2026-04-30 00:44:25,2026-04-30 07:44:25,High,Software,Closed,Infrastructure,Agent_05,0.0,7.0,8.0,0.0,0
+TKT0830,2026-06-27 01:32:35,,Low,Access Management,Pending,Network Operations,Agent_03,,,48.0,,0
+TKT0831,2026-10-03 00:04:27,,Medium,Printer,Open,IT Support,Agent_06,,,24.0,,0
+TKT0832,2026-08-12 02:57:45,2026-08-12 07:57:45,High,Software,Closed,Infrastructure,Agent_06,0.0,5.0,8.0,0.0,0
+TKT0833,2026-02-27 10:56:24,,Medium,Access Management,Pending,IT Support,Agent_07,,,24.0,,0
+TKT0834,2026-07-13 22:54:10,,Low,Email,Pending,Service Desk,Agent_09,,,48.0,,0
+TKT0835,2026-05-09 15:45:33,2026-05-12 17:45:33,Medium,Software,Closed,Network Operations,Agent_13,16.0,74.0,24.0,0.0,0
+TKT0836,2026-08-08 12:20:22,2026-08-08 18:20:22,Medium,Email,Closed,Service Desk,Agent_02,0.0,6.0,24.0,0.0,0
+TKT0837,2026-04-30 15:32:03,,Critical,Access Management,In Progress,Infrastructure,Agent_01,,,4.0,,0
+TKT0838,2026-08-25 04:22:48,2026-08-26 16:22:48,Medium,Access Management,Resolved,Network Operations,Agent_01,15.38,36.0,24.0,0.0,0
+TKT0839,2026-02-02 11:06:39,2026-02-05 04:06:39,Medium,Unknown,Resolved,Application Support,Agent_06,21.89,65.0,24.0,0.0,1
+TKT0840,2026-08-23 05:58:09,,Medium,Network,In Progress,Application Support,Agent_06,,,24.0,,0
+TKT0841,2026-05-30 22:49:49,2026-06-02 22:49:49,Medium,Software,Closed,Network Operations,Agent_12,16.0,72.0,24.0,0.0,0
+TKT0842,2026-06-22 12:26:01,,Medium,Email,Open,Application Support,Agent_12,,,24.0,,0
+TKT0843,2026-06-10 20:33:57,2026-06-13 09:33:57,High,Access Management,Resolved,Service Desk,Agent_06,16.0,61.0,8.0,1.0,0
+TKT0844,2026-01-26 16:14:37,,Low,Access Management,Open,Infrastructure,Agent_07,,,48.0,,0
+TKT0845,2026-03-09 22:07:15,2026-03-11 11:07:15,Medium,Printer,Resolved,Infrastructure,Agent_09,10.12,37.0,24.0,0.0,1
+TKT0846,2026-07-10 12:35:21,2026-07-13 12:35:21,Critical,Security,Closed,Network Operations,Agent_01,8.0,72.0,4.0,1.0,0
+TKT0847,2026-01-01 22:48:16,,High,Software,Pending,IT Support,Agent_11,,,8.0,,0
+TKT0848,2026-09-16 14:45:47,2026-09-17 23:45:47,Low,Email,Closed,Infrastructure,Agent_08,10.24,33.0,48.0,0.0,1
+TKT0849,2026-01-26 21:55:13,2026-01-28 07:55:13,Medium,Software,Resolved,Application Support,Agent_12,8.0,34.0,24.0,0.0,0
+TKT0850,2026-02-16 10:36:02,2026-02-19 15:36:02,Medium,Printer,Resolved,Network Operations,Agent_06,29.0,77.0,24.0,1.0,1
+TKT0851,2026-06-29 01:14:28,2026-07-01 07:14:28,Low,Hardware,Closed,Infrastructure,Agent_01,16.0,54.0,48.0,0.0,0
+TKT0852,2026-04-23 13:39:20,,High,Printer,Pending,Network Operations,Agent_13,,,8.0,,0
+TKT0853,2026-02-06 16:53:04,2026-02-10 18:53:04,Medium,Hardware,Resolved,Infrastructure,Agent_11,16.12,98.0,24.0,0.0,1
+TKT0854,2026-09-29 01:31:43,2026-09-29 03:31:43,Unknown,Network,Resolved,Network Operations,Agent_09,0.0,2.0,,,0
+TKT0855,2026-04-20 07:00:13,2026-04-21 04:00:13,Unknown,Email,Closed,Service Desk,Agent_04,8.0,21.0,,,1
+TKT0856,2026-03-15 04:10:18,2026-03-19 00:10:18,Low,Access Management,Resolved,Service Desk,Agent_12,24.0,92.0,48.0,0.0,1
+TKT0857,2026-10-21 17:17:23,2026-10-22 10:17:23,Low,Email,Closed,Application Support,Agent_06,1.29,17.0,48.0,0.0,0
+TKT0858,2026-05-02 00:04:30,,Medium,Hardware,Open,Service Desk,Agent_13,,,24.0,,0
+TKT0859,2026-05-13 20:05:30,2026-05-14 13:05:30,High,Software,Closed,Network Operations,Agent_05,4.09,17.0,8.0,0.0,0
+TKT0860,2026-02-18 16:17:32,2026-02-19 02:17:32,High,Network,Closed,Application Support,Agent_13,0.71,10.0,8.0,0.0,0
+TKT0861,2026-06-17 11:31:04,2026-06-17 19:31:04,Critical,Network,Closed,IT Support,Agent_15,5.48,8.0,4.0,1.0,0
+TKT0862,2026-04-09 06:14:49,2026-04-09 22:14:49,Critical,Software,Resolved,Service Desk,Agent_04,8.0,16.0,4.0,1.0,0
+TKT0863,2026-08-17 04:51:26,2026-08-18 16:51:26,Low,Hardware,Resolved,Service Desk,Agent_06,15.86,36.0,48.0,0.0,0
+TKT0864,2026-05-17 18:46:20,,High,Access Management,Open,Service Desk,Agent_02,,,8.0,,0
+TKT0865,2026-02-08 11:43:54,2026-02-10 00:43:54,Low,Security,Closed,Service Desk,Agent_01,8.0,37.0,48.0,0.0,0
+TKT0866,2026-10-09 16:44:45,,High,Hardware,Pending,Infrastructure,Agent_12,,,8.0,,0
+TKT0867,2026-08-17 21:25:30,,High,Printer,Pending,Application Support,Agent_07,,,8.0,,0
+TKT0868,2026-03-25 05:10:42,2026-03-28 01:10:42,Medium,Email,Closed,Network Operations,Agent_08,24.0,68.0,24.0,0.0,1
+TKT0869,2026-10-24 00:54:20,2026-10-26 16:54:20,Medium,Software,Resolved,IT Support,Agent_07,7.91,64.0,24.0,0.0,0
+TKT0870,2026-04-21 03:27:00,2026-04-23 20:27:00,Medium,Printer,Closed,Infrastructure,Agent_14,24.0,65.0,24.0,0.0,1
+TKT0871,2026-06-16 04:53:30,,High,Network,In Progress,Infrastructure,Agent_03,,,8.0,,0
+TKT0872,2026-01-05 23:10:21,2026-01-09 12:10:21,Low,Email,Resolved,IT Support,Agent_02,27.17,85.0,48.0,0.0,0
+TKT0873,2026-02-25 16:16:57,2026-02-26 14:16:57,Medium,Printer,Resolved,IT Support,Agent_06,6.0,22.0,24.0,0.0,0
+TKT0874,2026-03-19 07:37:10,,Medium,Access Management,In Progress,Application Support,Agent_12,,,24.0,,0
+TKT0875,2026-07-13 20:02:36,,High,Printer,Open,Application Support,Agent_06,,,8.0,,0
+TKT0876,2026-07-04 19:01:20,,Medium,Email,Pending,Application Support,Agent_02,,,24.0,,0
+TKT0877,2026-02-17 10:53:38,2026-02-18 23:53:38,High,Email,Closed,IT Support,Agent_08,14.11,37.0,8.0,1.0,1
+TKT0878,2026-09-21 08:25:10,2026-09-22 23:25:10,Critical,Hardware,Closed,Service Desk,Agent_02,16.0,39.0,4.0,1.0,0
+TKT0879,2026-10-23 05:18:41,2026-10-24 07:18:41,Critical,Security,Closed,Application Support,Agent_08,8.0,26.0,4.0,1.0,0
+TKT0880,2026-07-16 01:01:41,,High,Software,Open,IT Support,Agent_07,,,8.0,,0
+TKT0881,2026-02-16 06:24:37,,Medium,Software,In Progress,IT Support,Agent_03,,,24.0,,0
+TKT0882,2026-08-05 04:30:29,2026-08-07 12:30:29,Medium,Security,Closed,Infrastructure,Agent_12,19.51,56.0,24.0,0.0,0
+TKT0883,2026-06-01 02:29:34,2026-06-04 18:29:34,Medium,Network,Resolved,Service Desk,Agent_10,32.0,88.0,24.0,1.0,0
+TKT0884,2026-07-02 11:01:28,2026-07-05 03:01:28,Medium,Security,Closed,Application Support,Agent_10,13.98,64.0,24.0,0.0,0
+TKT0885,2026-09-20 17:19:23,2026-09-21 10:19:23,Medium,Software,Closed,Infrastructure,Agent_13,1.32,17.0,24.0,0.0,0
+TKT0886,2026-10-16 04:28:25,,Medium,Security,In Progress,Application Support,Agent_06,,,24.0,,0
+TKT0887,2026-05-19 18:53:35,2026-05-21 10:53:35,Medium,Network,Resolved,Service Desk,Agent_02,9.89,40.0,24.0,0.0,0
+TKT0888,,2026-09-26 22:32:36,Critical,Software,Closed,Application Support,Agent_11,,,4.0,,0
+TKT0889,2026-06-14 01:44:02,2026-06-14 04:44:02,Medium,Email,Closed,Application Support,Agent_10,0.0,3.0,24.0,0.0,0
+TKT0890,2026-06-01 13:52:01,,Medium,Network,Open,Network Operations,Agent_06,,,24.0,,0
+TKT0891,2026-07-12 21:52:19,2026-07-14 20:52:19,Medium,Security,Resolved,Application Support,Agent_04,16.0,47.0,24.0,0.0,0
+TKT0892,2026-07-12 23:55:32,2026-07-14 21:55:32,Medium,Unknown,Closed,Infrastructure,Agent_10,16.0,46.0,24.0,0.0,1
+TKT0893,2026-06-06 03:09:59,,Low,Access Management,Open,Service Desk,Agent_02,,,48.0,,0
+TKT0894,2026-08-18 20:34:42,2026-08-19 23:34:42,Medium,Network,Resolved,Infrastructure,Agent_13,8.0,27.0,24.0,0.0,0
+TKT0895,2026-01-30 18:32:16,2026-02-02 16:32:16,Medium,Software,Closed,Network Operations,Agent_07,7.54,70.0,24.0,0.0,0
+TKT0896,2026-06-06 05:43:00,2026-06-06 08:43:00,High,Access Management,Closed,Service Desk,Agent_14,0.0,3.0,8.0,0.0,0
+TKT0897,2026-03-14 10:40:08,2026-03-16 18:40:08,Medium,Hardware,Resolved,Service Desk,Agent_13,8.0,56.0,24.0,0.0,1
+TKT0898,2026-08-27 14:49:51,,Low,Email,Pending,Service Desk,Agent_04,,,48.0,,0
+TKT0899,2026-05-22 11:17:09,2026-05-24 19:17:09,Medium,Hardware,Closed,Infrastructure,Agent_14,5.71,56.0,24.0,0.0,0
+TKT0900,2026-01-26 00:30:29,2026-01-27 06:30:29,Medium,Security,Closed,Service Desk,Agent_04,8.0,30.0,24.0,0.0,1
+TKT0901,2026-06-07 14:56:41,2026-06-09 06:56:41,High,Hardware,Closed,Application Support,Agent_09,8.0,40.0,8.0,0.0,0
+TKT0902,2026-06-19 09:03:12,2026-06-20 19:03:12,Medium,Network,Closed,Service Desk,Agent_03,7.95,34.0,24.0,0.0,0
+TKT0903,2026-09-08 05:15:13,2026-09-08 16:15:13,Low,Printer,Closed,Service Desk,Agent_05,7.25,11.0,48.0,0.0,0
+TKT0904,2026-01-25 16:37:27,,Low,Email,In Progress,IT Support,Agent_07,,,48.0,,0
+TKT0905,2026-10-09 06:21:15,2026-10-12 01:21:15,Low,Hardware,Closed,Service Desk,Agent_13,8.0,67.0,48.0,0.0,0
+TKT0906,2026-07-23 23:46:45,2026-07-25 16:46:45,High,Network,Closed,Service Desk,Agent_12,8.0,41.0,8.0,0.0,0
+TKT0907,2026-06-01 10:36:13,2026-06-02 00:36:13,Low,Printer,Closed,Network Operations,Agent_05,6.4,14.0,48.0,0.0,0
+TKT0908,2026-06-20 16:12:27,2026-06-24 10:12:27,Medium,Security,Resolved,IT Support,Agent_06,17.21,90.0,24.0,0.0,0
+TKT0909,2026-07-31 22:42:44,2026-08-01 17:42:44,Medium,Printer,Closed,Application Support,Agent_12,0.0,19.0,24.0,0.0,0
+TKT0910,2026-05-23 19:34:42,2026-05-27 10:34:42,Low,Network,Resolved,Network Operations,Agent_05,17.58,87.0,48.0,0.0,1
+TKT0911,2026-08-03 15:47:50,,Medium,Unknown,Pending,IT Support,Agent_09,,,24.0,,0
+TKT0912,2026-04-02 19:14:20,2026-04-05 00:14:20,Low,Email,Closed,Network Operations,Agent_05,8.0,53.0,48.0,0.0,1
+TKT0913,2026-03-23 16:56:39,,Low,Hardware,In Progress,Application Support,Agent_13,,,48.0,,0
+TKT0914,2026-01-14 03:48:00,,High,Network,In Progress,Application Support,Agent_15,,,8.0,,0
+TKT0915,2026-05-10 05:11:44,2026-05-12 22:11:44,Medium,Security,Closed,Infrastructure,Agent_07,16.0,65.0,24.0,0.0,0
+TKT0916,2026-08-22 20:07:38,,Medium,Unknown,Open,IT Support,Agent_11,,,24.0,,0
+TKT0917,2026-09-07 04:04:32,,High,Email,Open,Network Operations,Agent_11,,,8.0,,0
+TKT0918,2026-04-29 15:54:34,2026-05-03 03:54:34,Medium,Network,Closed,Service Desk,Agent_11,17.09,84.0,24.0,0.0,0
+TKT0919,2026-06-09 08:25:27,2026-06-11 00:25:27,Low,Software,Closed,Service Desk,Agent_14,16.0,40.0,48.0,0.0,1
+TKT0920,2026-05-08 05:16:15,2026-05-10 06:16:15,Low,Hardware,Closed,Network Operations,Agent_01,8.0,49.0,48.0,0.0,0
+TKT0921,2026-01-09 22:05:48,2026-01-12 10:05:48,Low,Printer,Resolved,Network Operations,Agent_05,1.1,60.0,48.0,0.0,0
+TKT0922,2026-09-30 08:13:39,2026-10-01 04:13:39,Unknown,Network,Closed,Infrastructure,Agent_03,8.0,20.0,,,0
+TKT0923,2026-08-09 07:05:13,2026-08-12 22:05:13,High,Printer,Resolved,Application Support,Agent_02,24.0,87.0,8.0,1.0,0
+TKT0924,2026-03-29 04:20:31,,Medium,Hardware,Pending,Infrastructure,Agent_12,,,24.0,,0
+TKT0925,2026-07-11 21:58:51,,Medium,Email,In Progress,Infrastructure,Agent_12,,,24.0,,0
+TKT0926,2026-09-20 23:51:20,2026-09-22 09:51:20,High,Hardware,Closed,Service Desk,Agent_08,8.86,34.0,8.0,1.0,0
+TKT0927,2026-04-07 10:29:28,2026-04-08 04:29:28,Medium,Printer,Resolved,Infrastructure,Agent_12,6.51,18.0,24.0,0.0,0
+TKT0928,2026-06-04 09:28:42,2026-06-05 18:28:42,Medium,Printer,Closed,IT Support,Agent_09,15.52,33.0,24.0,0.0,0
+TKT0929,2026-01-23 19:36:40,2026-01-27 09:36:40,Critical,Hardware,Closed,IT Support,Agent_01,8.61,86.0,4.0,1.0,0
+TKT0930,2026-04-09 12:15:12,2026-04-10 05:15:12,Medium,Email,Closed,IT Support,Agent_10,4.75,17.0,24.0,0.0,0
+TKT0931,2026-03-11 15:52:13,2026-03-12 08:52:13,High,Access Management,Closed,Infrastructure,Agent_12,1.13,17.0,8.0,0.0,0
+TKT0932,2026-07-25 23:54:29,2026-07-28 15:54:29,Medium,Software,Closed,Infrastructure,Agent_15,14.91,64.0,24.0,0.0,0
+TKT0933,2026-06-17 00:41:32,2026-06-19 19:41:32,High,Software,Resolved,Infrastructure,Agent_07,24.0,67.0,8.0,1.0,0
+TKT0934,2026-03-06 01:45:38,,Medium,Email,Open,Application Support,Agent_01,,,24.0,,0
+TKT0935,2026-03-15 08:51:41,2026-03-17 20:51:41,High,Hardware,Closed,IT Support,Agent_15,16.0,60.0,8.0,1.0,0
+TKT0936,2026-07-12 04:54:10,,Critical,Software,Pending,Application Support,Agent_02,,,4.0,,0
+TKT0937,2026-10-07 12:41:10,2026-10-08 12:41:10,Low,Network,Closed,Service Desk,Agent_14,8.0,24.0,48.0,0.0,0
+TKT0938,2026-04-16 22:36:05,2026-04-19 18:36:05,Medium,Printer,Resolved,Service Desk,Agent_03,8.0,68.0,24.0,0.0,0
+TKT0939,2026-06-11 17:18:22,,Low,Hardware,Open,Infrastructure,Agent_01,,,48.0,,0
+TKT0940,2026-04-21 09:41:35,2026-04-23 03:41:35,Medium,Printer,Closed,IT Support,Agent_02,15.31,42.0,24.0,0.0,0
+TKT0941,2026-06-28 17:41:02,2026-07-01 22:41:02,Low,Printer,Closed,IT Support,Agent_06,24.0,77.0,48.0,0.0,0
+TKT0942,2026-01-18 00:41:01,2026-01-21 01:41:01,Medium,Email,Closed,Network Operations,Agent_14,16.0,73.0,24.0,0.0,0
+TKT0943,2026-01-19 21:45:05,2026-01-22 20:45:05,Low,Software,Closed,Application Support,Agent_02,24.0,71.0,48.0,0.0,0
+TKT0944,2026-06-04 21:37:50,,High,Hardware,Pending,IT Support,Agent_14,,,8.0,,0
+TKT0945,2026-03-22 20:46:35,2026-03-23 16:46:35,High,Security,Closed,Infrastructure,Agent_08,7.78,20.0,8.0,0.0,0
+TKT0946,2026-06-17 21:52:21,,Medium,Software,In Progress,IT Support,Agent_14,,,24.0,,0
+TKT0947,2026-05-23 16:56:45,2026-05-26 17:56:45,Medium,Email,Closed,Application Support,Agent_02,16.0,73.0,24.0,0.0,0
+TKT0948,2026-10-21 19:00:13,2026-10-22 07:00:13,Medium,Software,Resolved,IT Support,Agent_09,0.0,12.0,24.0,0.0,0
+TKT0949,2026-05-13 17:17:34,2026-05-16 09:17:34,Low,Printer,Closed,Service Desk,Agent_02,16.0,64.0,48.0,0.0,0
+TKT0950,2026-04-23 21:32:54,,Medium,Network,In Progress,Network Operations,Agent_11,,,24.0,,0
+TKT0951,2026-04-27 16:00:41,2026-04-28 02:00:41,Low,Access Management,Closed,Service Desk,Agent_02,0.99,10.0,48.0,0.0,0
+TKT0952,2026-07-18 07:37:03,2026-07-19 16:37:03,Medium,Network,Closed,Infrastructure,Agent_10,0.0,33.0,24.0,0.0,0
+TKT0953,2026-02-01 18:08:51,2026-02-02 18:08:51,Low,Network,Closed,IT Support,Agent_02,8.0,24.0,48.0,0.0,0
+TKT0954,2026-06-11 15:44:44,2026-06-15 05:44:44,Low,Software,Closed,Service Desk,Agent_13,9.25,86.0,48.0,0.0,0
+TKT0955,2026-04-13 22:40:20,,Medium,Security,Open,Service Desk,Agent_05,,,24.0,,0
+TKT0956,2026-09-19 12:37:28,2026-09-20 10:37:28,High,Access Management,Closed,Application Support,Agent_08,0.0,22.0,8.0,0.0,0
+TKT0957,2026-09-26 16:06:05,,Medium,Printer,Pending,Infrastructure,Agent_10,,,24.0,,0
+TKT0958,2026-08-28 12:28:42,,Medium,Printer,Pending,Infrastructure,Agent_02,,,24.0,,0
+TKT0959,2026-02-18 13:55:06,2026-02-18 17:55:06,High,Hardware,Closed,Application Support,Agent_11,3.08,4.0,8.0,0.0,0
+TKT0960,2026-02-26 08:56:06,,Medium,Email,In Progress,Network Operations,Agent_02,,,24.0,,0
+TKT0961,2026-04-27 20:45:28,2026-04-28 16:45:28,Low,Hardware,Closed,Application Support,Agent_08,7.76,20.0,48.0,0.0,0
+TKT0962,2026-01-08 14:56:38,2026-01-10 17:56:38,Low,Access Management,Closed,Infrastructure,Agent_01,10.06,51.0,48.0,0.0,0
+TKT0963,2026-02-09 20:53:36,2026-02-12 23:53:36,Medium,Printer,Closed,Service Desk,Agent_05,24.0,75.0,24.0,0.0,0
+TKT0964,2026-01-15 09:01:31,2026-01-18 00:01:31,Medium,Email,Closed,IT Support,Agent_09,15.97,63.0,24.0,0.0,0
+TKT0965,2026-01-08 09:16:33,2026-01-10 15:16:33,Medium,Software,Resolved,Application Support,Agent_02,15.72,54.0,24.0,0.0,0
+TKT0966,2026-07-12 03:45:57,2026-07-13 00:45:57,Medium,Printer,Closed,Network Operations,Agent_08,0.0,21.0,24.0,0.0,0
+TKT0967,2026-05-14 12:53:23,2026-05-18 17:53:23,Medium,Access Management,Closed,Application Support,Agent_03,20.11,101.0,24.0,0.0,1
+TKT0968,2026-04-24 22:37:50,,Medium,Email,Pending,Infrastructure,Agent_13,,,24.0,,0
+TKT0969,2026-07-03 10:23:11,2026-07-03 22:23:11,Low,Security,Closed,Application Support,Agent_03,6.61,12.0,48.0,0.0,0
+TKT0970,2026-03-09 07:11:24,2026-03-10 22:11:24,High,Access Management,Closed,Network Operations,Agent_09,16.0,39.0,8.0,1.0,0
+TKT0971,2026-01-19 06:31:53,,Low,Software,In Progress,Network Operations,Agent_14,,,48.0,,0
+TKT0972,2026-07-15 12:45:48,2026-07-16 04:45:48,Critical,Network,Closed,Network Operations,Agent_08,4.24,16.0,4.0,1.0,0
+TKT0973,2026-04-11 03:04:35,2026-04-14 03:04:35,Low,Security,Closed,Network Operations,Agent_14,8.0,72.0,48.0,0.0,0
+TKT0974,2026-09-26 00:31:47,2026-09-28 11:31:47,Low,Access Management,Resolved,IT Support,Agent_02,2.53,59.0,48.0,0.0,0
+TKT0975,2026-10-31 13:31:42,,Medium,Security,In Progress,IT Support,Agent_09,,,24.0,,0
+TKT0976,2026-02-10 22:30:09,,High,Network,In Progress,Infrastructure,Agent_12,,,8.0,,0
+TKT0977,2026-06-21 11:14:42,,Low,Email,Open,Infrastructure,Agent_06,,,48.0,,0
+TKT0978,2026-02-23 12:07:56,2026-02-23 13:07:56,High,Hardware,Closed,Application Support,Agent_06,1.0,1.0,8.0,0.0,0
+TKT0979,2026-04-22 08:46:51,2026-04-24 07:46:51,Medium,Network,Closed,Network Operations,Agent_03,16.0,47.0,24.0,0.0,0
+TKT0980,2026-10-20 12:23:28,,Low,Email,Open,Application Support,Agent_15,,,48.0,,0
+TKT0981,2026-06-08 23:02:21,2026-06-11 08:02:21,Low,Security,Closed,IT Support,Agent_12,16.0,57.0,48.0,0.0,0
+TKT0982,2026-07-20 22:02:21,2026-07-21 20:02:21,Low,Network,Closed,IT Support,Agent_07,8.0,22.0,48.0,0.0,0
+TKT0983,2026-10-22 20:11:09,2026-10-26 09:11:09,Critical,Printer,Closed,Infrastructure,Agent_07,8.19,85.0,4.0,1.0,0
+TKT0984,2026-06-06 02:56:16,2026-06-07 19:56:16,Low,Printer,Resolved,Infrastructure,Agent_01,0.0,41.0,48.0,0.0,0
+TKT0985,2026-04-19 15:44:43,,Low,Access Management,Pending,Network Operations,Agent_15,,,48.0,,0
+TKT0986,2026-07-31 10:24:41,2026-08-03 22:24:41,Medium,Access Management,Resolved,Application Support,Agent_13,14.59,84.0,24.0,0.0,0
+TKT0987,2026-03-18 14:55:46,2026-03-19 07:55:46,Low,Network,Closed,Service Desk,Agent_05,2.07,17.0,48.0,0.0,0
+TKT0988,2026-03-25 00:09:00,2026-03-25 21:09:00,High,Access Management,Closed,IT Support,Agent_15,8.0,21.0,8.0,0.0,0
+TKT0989,2026-07-29 16:32:13,,Medium,Hardware,In Progress,Service Desk,Agent_02,,,24.0,,0
+TKT0990,2026-10-12 06:36:20,2026-10-12 13:36:20,Critical,Software,Closed,IT Support,Agent_08,4.61,7.0,4.0,1.0,0
+TKT0991,2026-04-26 17:11:55,2026-05-01 10:11:55,Medium,Network,Closed,Service Desk,Agent_14,33.2,113.0,24.0,1.0,1
+TKT0992,2026-08-20 06:55:05,2026-08-23 08:55:05,High,Software,Closed,Network Operations,Agent_12,16.0,74.0,8.0,1.0,0
+TKT0993,2026-05-27 16:05:58,2026-05-29 15:05:58,Medium,Hardware,Closed,IT Support,Agent_03,15.0,47.0,24.0,0.0,0
+TKT0994,2026-10-04 08:58:10,2026-10-05 01:58:10,Medium,Email,Closed,Network Operations,Agent_08,0.0,17.0,24.0,0.0,0
+TKT0995,2026-01-31 07:41:24,2026-02-02 10:41:24,Medium,Access Management,Closed,Service Desk,Agent_08,1.69,51.0,24.0,0.0,0
+TKT0996,2026-09-05 04:14:52,2026-09-07 16:14:52,Medium,Email,Resolved,Network Operations,Agent_09,7.25,60.0,24.0,0.0,1
+TKT0997,2026-02-19 08:52:52,2026-02-22 04:52:52,Medium,Email,Closed,Network Operations,Agent_08,16.0,68.0,24.0,0.0,0
+TKT0998,2026-07-03 19:59:37,,Critical,Hardware,Pending,Service Desk,Agent_14,,,4.0,,0
+TKT0999,2026-06-08 16:36:47,2026-06-09 08:36:47,High,Software,Resolved,Infrastructure,Agent_05,0.39,16.0,8.0,0.0,0
+TKT1000,2026-05-26 10:13:04,2026-05-29 14:13:04,Medium,Email,Closed,IT Support,Agent_15,28.0,76.0,24.0,1.0,0
